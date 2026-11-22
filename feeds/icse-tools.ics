@@ -75,11 +75,11 @@ URL:https://conf.researchr.org/home/icse-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:icse-2027-icpc-tool-demonstration-r1-submission@se-conferences
-DTSTAMP:20261018T073307Z
-LAST-MODIFIED:20261018T073307Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
+DTSTAMP:20261122T103039Z
+LAST-MODIFIED:20261122T103039Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
 SUMMARY:ICSE 2027 — ICPC Tool Demonstration: submission deadline
 DESCRIPTION:Track: ICPC Tool Demonstration\nDeadline: 23:59 AoE (UTC-12)\nL
  ocation: Dublin\, Ireland\nInfo: https://conf.researchr.org/home/icse-2027

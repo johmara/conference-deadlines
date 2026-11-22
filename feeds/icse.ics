@@ -7,18 +7,6 @@ X-WR-CALNAME:ICSE deadlines
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:icse-2027-msr-technical-papers-r1-abstract@se-conferences
-DTSTAMP:20261018T073307Z
-LAST-MODIFIED:20261018T073307Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261021
-SUMMARY:ICSE 2027 — MSR Technical Papers: abstract deadline
-DESCRIPTION:Track: MSR Technical Papers\nDeadline: 23:59 AoE (UTC-12)\nLoca
- tion: Dublin\, Ireland\nInfo: https://conf.researchr.org/home/icse-2027
-URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
 UID:icse-2027-chase-research-track-r1-abstract@se-conferences
 DTSTAMP:20261021T083159Z
 LAST-MODIFIED:20261021T083159Z
@@ -459,18 +447,6 @@ DESCRIPTION:Track: Q-SE\nDeadline: 23:59 AoE (UTC-12)\nLocation: Dublin\, I
 URL:https://conf.researchr.org/home/icse-2027
 END:VEVENT
 BEGIN:VEVENT
-UID:icse-2027-raise-r1-abstract@se-conferences
-DTSTAMP:20261101T095416Z
-LAST-MODIFIED:20261101T095416Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261114
-SUMMARY:ICSE 2027 — RAISE: abstract deadline
-DESCRIPTION:Track: RAISE\nDeadline: 23:59 AoE (UTC-12)\nLocation: Dublin\, 
- Ireland\nInfo: https://conf.researchr.org/home/icse-2027
-URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
 UID:icse-2027-recode-r1-submission@se-conferences
 DTSTAMP:20261018T073307Z
 LAST-MODIFIED:20261018T073307Z
@@ -480,18 +456,6 @@ DTEND;VALUE=DATE:20261114
 SUMMARY:ICSE 2027 — ReCode: submission deadline
 DESCRIPTION:Track: ReCode\nDeadline: 23:59 AoE (UTC-12)\nLocation: Dublin\,
   Ireland\nInfo: https://conf.researchr.org/home/icse-2027
-URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
-UID:icse-2027-serp4iot-r1-submission@se-conferences
-DTSTAMP:20261018T073307Z
-LAST-MODIFIED:20261018T073307Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261114
-SUMMARY:ICSE 2027 — SERP4IoT: submission deadline
-DESCRIPTION:Track: SERP4IoT\nDeadline: 23:59 AoE (UTC-12)\nLocation: Dublin
- \, Ireland\nInfo: https://conf.researchr.org/home/icse-2027
 URL:https://conf.researchr.org/home/icse-2027
 END:VEVENT
 BEGIN:VEVENT
@@ -507,18 +471,6 @@ SUMMARY:ICSE 2027 — SRC - ACM Student Research Competition: submission de
 DESCRIPTION:Track: SRC - ACM Student Research Competition\nDeadline: 23:59 
  AoE (UTC-12)\nLocation: Dublin\, Ireland\nInfo: https://conf.researchr.org
  /home/icse-2027
-URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
-UID:icse-2027-swebok-r1-submission@se-conferences
-DTSTAMP:20261018T073307Z
-LAST-MODIFIED:20261018T073307Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261114
-SUMMARY:ICSE 2027 — SWEBOK: submission deadline
-DESCRIPTION:Track: SWEBOK\nDeadline: 23:59 AoE (UTC-12)\nLocation: Dublin\,
-  Ireland\nInfo: https://conf.researchr.org/home/icse-2027
 URL:https://conf.researchr.org/home/icse-2027
 END:VEVENT
 BEGIN:VEVENT
@@ -597,18 +549,6 @@ SUMMARY:ICSE 2027 — ICPC Early Research Achievements (ERA): abstract dead
 DESCRIPTION:Track: ICPC Early Research Achievements (ERA)\nDeadline: 23:59 
  AoE (UTC-12)\nLocation: Dublin\, Ireland\nInfo: https://conf.researchr.org
  /home/icse-2027
-URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
-UID:icse-2027-icpc-tool-demonstration-r1-submission@se-conferences
-DTSTAMP:20261018T073307Z
-LAST-MODIFIED:20261018T073307Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-SUMMARY:ICSE 2027 — ICPC Tool Demonstration: submission deadline
-DESCRIPTION:Track: ICPC Tool Demonstration\nDeadline: 23:59 AoE (UTC-12)\nL
- ocation: Dublin\, Ireland\nInfo: https://conf.researchr.org/home/icse-2027
 URL:https://conf.researchr.org/home/icse-2027
 END:VEVENT
 BEGIN:VEVENT
@@ -768,6 +708,18 @@ DESCRIPTION:Track: SE4ALL\nDeadline: 23:59 AoE (UTC-12)\nLocation: Dublin\,
 URL:https://conf.researchr.org/home/icse-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:icse-2027-serp4iot-r1-submission@se-conferences
+DTSTAMP:20261122T103039Z
+LAST-MODIFIED:20261122T103039Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:ICSE 2027 — SERP4IoT: submission deadline
+DESCRIPTION:Track: SERP4IoT\nDeadline: 23:59 AoE (UTC-12)\nLocation: Dublin
+ \, Ireland\nInfo: https://conf.researchr.org/home/icse-2027
+URL:https://conf.researchr.org/home/icse-2027
+END:VEVENT
+BEGIN:VEVENT
 UID:icse-2027-cause-r1-submission@se-conferences
 DTSTAMP:20261018T073307Z
 LAST-MODIFIED:20261018T073307Z
@@ -804,6 +756,18 @@ DESCRIPTION:Track: MSR  Awards\nDeadline: 23:59 AoE (UTC-12)\nLocation: Dub
 URL:https://conf.researchr.org/home/icse-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:icse-2027-swebok-r1-submission@se-conferences
+DTSTAMP:20261122T103039Z
+LAST-MODIFIED:20261122T103039Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:ICSE 2027 — SWEBOK: submission deadline
+DESCRIPTION:Track: SWEBOK\nDeadline: 23:59 AoE (UTC-12)\nLocation: Dublin\,
+  Ireland\nInfo: https://conf.researchr.org/home/icse-2027
+URL:https://conf.researchr.org/home/icse-2027
+END:VEVENT
+BEGIN:VEVENT
 UID:icse-2027-icpc-early-research-achievements-era-r1-submission@se-confere
  nces
 DTSTAMP:20261018T073307Z
@@ -816,6 +780,18 @@ SUMMARY:ICSE 2027 — ICPC Early Research Achievements (ERA): submission de
 DESCRIPTION:Track: ICPC Early Research Achievements (ERA)\nDeadline: 23:59 
  AoE (UTC-12)\nLocation: Dublin\, Ireland\nInfo: https://conf.researchr.org
  /home/icse-2027
+URL:https://conf.researchr.org/home/icse-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:icse-2027-icpc-tool-demonstration-r1-submission@se-conferences
+DTSTAMP:20261122T103039Z
+LAST-MODIFIED:20261122T103039Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:ICSE 2027 — ICPC Tool Demonstration: submission deadline
+DESCRIPTION:Track: ICPC Tool Demonstration\nDeadline: 23:59 AoE (UTC-12)\nL
+ ocation: Dublin\, Ireland\nInfo: https://conf.researchr.org/home/icse-2027
 URL:https://conf.researchr.org/home/icse-2027
 END:VEVENT
 BEGIN:VEVENT
@@ -923,6 +899,19 @@ DESCRIPTION:Track: MSR Mining Challenge\nDeadline: 23:59 AoE (UTC-12)\nLoca
 URL:https://conf.researchr.org/home/icse-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:icse-2027-se-in-the-global-south-seigs-r1-submission@se-conferences
+DTSTAMP:20261122T103039Z
+LAST-MODIFIED:20261122T103039Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:ICSE 2027 — SE in the Global South (SEiGS): submission deadline
+DESCRIPTION:Track: SE in the Global South (SEiGS)\nDeadline: 23:59 AoE (UTC
+ -12)\nLocation: Dublin\, Ireland\nInfo: https://conf.researchr.org/home/ic
+ se-2027
+URL:https://conf.researchr.org/home/icse-2027
+END:VEVENT
+BEGIN:VEVENT
 UID:icse-2027-student-volunteers-r1-submission@se-conferences
 DTSTAMP:20261018T073307Z
 LAST-MODIFIED:20261018T073307Z
@@ -932,6 +921,19 @@ DTEND;VALUE=DATE:20270109
 SUMMARY:ICSE 2027 — Student Volunteers: submission deadline
 DESCRIPTION:Track: Student Volunteers\nDeadline: 23:59 AoE (UTC-12)\nLocati
  on: Dublin\, Ireland\nInfo: https://conf.researchr.org/home/icse-2027
+URL:https://conf.researchr.org/home/icse-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:icse-2027-cain-journal-first-track-r1-submission@se-conferences
+DTSTAMP:20261122T103039Z
+LAST-MODIFIED:20261122T103039Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:ICSE 2027 — CAIN Journal-First Track: submission deadline
+DESCRIPTION:Track: CAIN Journal-First Track\nDeadline: 23:59 AoE (UTC-12)\n
+ Location: Dublin\, Ireland\nInfo: https://conf.researchr.org/home/icse-202
+ 7
 URL:https://conf.researchr.org/home/icse-2027
 END:VEVENT
 BEGIN:VEVENT

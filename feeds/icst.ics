@@ -82,6 +82,30 @@ DESCRIPTION:Track: Registered Reports\nDeadline: 23:59 AoE (UTC-12)\nLocati
 URL:https://conf.researchr.org/home/icst-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:icst-2027-secute-r1-submission@se-conferences
+DTSTAMP:20261122T103039Z
+LAST-MODIFIED:20261122T103039Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:ICST 2027 — SECUTE: submission deadline
+DESCRIPTION:Track: SECUTE\nDeadline: 23:59 AoE (UTC-12)\nLocation: San Seba
+ stian\, Basque Country\nInfo: https://conf.researchr.org/home/icst-2027
+URL:https://conf.researchr.org/home/icst-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:icst-2027-a-most-r1-submission@se-conferences
+DTSTAMP:20261122T103039Z
+LAST-MODIFIED:20261122T103039Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:ICST 2027 — A-MOST: submission deadline
+DESCRIPTION:Track: A-MOST\nDeadline: 23:59 AoE (UTC-12)\nLocation: San Seba
+ stian\, Basque Country\nInfo: https://conf.researchr.org/home/icst-2027
+URL:https://conf.researchr.org/home/icst-2027
+END:VEVENT
+BEGIN:VEVENT
 UID:icst-2027-asta-r1-submission@se-conferences
 DTSTAMP:20261108T094252Z
 LAST-MODIFIED:20261108T094252Z

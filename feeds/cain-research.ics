@@ -7,19 +7,6 @@ X-WR-CALNAME:CAIN deadlines — Research
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:cain-2027-msr-technical-papers-r1-abstract@se-conferences
-DTSTAMP:20261108T094252Z
-LAST-MODIFIED:20261108T094252Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261021
-SUMMARY:CAIN 2027 — MSR Technical Papers: abstract deadline
-DESCRIPTION:Track: MSR Technical Papers\nDeadline: 23:59 AoE (UTC-12)\nLoca
- tion: May in Dublin\, Ireland at the Convention Centre\nInfo: https://conf
- .researchr.org/home/icse-2027
-URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
 UID:cain-2027-chase-research-track-r1-abstract@se-conferences
 DTSTAMP:20261108T094252Z
 LAST-MODIFIED:20261108T094252Z

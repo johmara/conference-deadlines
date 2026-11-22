@@ -4,7 +4,7 @@
   <id>https://johan.martinson.phd/conference-deadlines/feeds/icst.atom</id>
   <link rel="self" href="https://johan.martinson.phd/conference-deadlines/feeds/icst.atom"/>
   <link rel="alternate" href="https://johan.martinson.phd/conference-deadlines/"/>
-  <updated>2026-11-15T10:09:43Z</updated>
+  <updated>2026-11-22T10:30:39Z</updated>
   <entry>
     <title>New: 2027-01-13 — ICST 2027 — Education: submission deadline</title>
     <id>https://johan.martinson.phd/conference-deadlines/deadline/icst-2027-education-r1-submission@se-conferences/2027-01-13</id>
@@ -50,6 +50,28 @@ Location: San Sebastian, Basque Country
 Info: https://conf.researchr.org/home/icst-2027</summary>
   </entry>
   <entry>
+    <title>New: 2027-02-01 — ICST 2027 — SECUTE: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/icst-2027-secute-r1-submission@se-conferences/2027-02-01</id>
+    <link href="https://conf.researchr.org/home/icst-2027"/>
+    <updated>2026-11-22T10:30:39Z</updated>
+    <summary type="text">Deadline: 2027-02-01 (23:59 AoE)
+Track: SECUTE
+Deadline: 23:59 AoE (UTC-12)
+Location: San Sebastian, Basque Country
+Info: https://conf.researchr.org/home/icst-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-02-04 — ICST 2027 — A-MOST: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/icst-2027-a-most-r1-submission@se-conferences/2027-02-04</id>
+    <link href="https://conf.researchr.org/home/icst-2027"/>
+    <updated>2026-11-22T10:30:39Z</updated>
+    <summary type="text">Deadline: 2027-02-04 (23:59 AoE)
+Track: A-MOST
+Deadline: 23:59 AoE (UTC-12)
+Location: San Sebastian, Basque Country
+Info: https://conf.researchr.org/home/icst-2027</summary>
+  </entry>
+  <entry>
     <title>New: 2027-02-04 — ICST 2027 — ASTA: submission deadline</title>
     <id>https://johan.martinson.phd/conference-deadlines/deadline/icst-2027-asta-r1-submission@se-conferences/2027-02-04</id>
     <link href="https://conf.researchr.org/home/icst-2027"/>
@@ -72,7 +94,7 @@ Location: San Sebastian, Basque Country
 Info: https://conf.researchr.org/home/icst-2027</summary>
   </entry>
   <entry>
-    <title>New: 2027-02-04 — ICST 2027 — ITEQS: submission deadline</title>
+    <title>2027-02-04 — ICST 2027 — ITEQS: submission deadline</title>
     <id>https://johan.martinson.phd/conference-deadlines/deadline/icst-2027-iteqs-r1-submission@se-conferences/2027-02-04</id>
     <link href="https://conf.researchr.org/home/icst-2027"/>
     <updated>2026-11-01T09:54:16Z</updated>
@@ -105,7 +127,7 @@ Location: San Sebastian, Basque Country
 Info: https://conf.researchr.org/home/icst-2027</summary>
   </entry>
   <entry>
-    <title>New: 2027-02-12 — ICST 2027 — Testing Tools and Data Showcase: submission deadline</title>
+    <title>2027-02-12 — ICST 2027 — Testing Tools and Data Showcase: submission deadline</title>
     <id>https://johan.martinson.phd/conference-deadlines/deadline/icst-2027-testing-tools-and-data-showcase-r1-submission@se-conferences/2027-02-12</id>
     <link href="https://conf.researchr.org/home/icst-2027"/>
     <updated>2026-11-01T09:54:16Z</updated>
