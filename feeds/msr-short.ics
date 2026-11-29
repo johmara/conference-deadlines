@@ -7,21 +7,6 @@ X-WR-CALNAME:MSR deadlines — Short/NIER
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:msr-2027-new-ideas-and-emerging-results-nier-r1-submission@se-conferenc
- es
-DTSTAMP:20261018T073312Z
-LAST-MODIFIED:20261018T073312Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261023
-DTEND;VALUE=DATE:20261024
-SUMMARY:MSR 2027 — New Ideas and Emerging Results (NIER): submission dead
- line
-DESCRIPTION:Track: New Ideas and Emerging Results (NIER)\nDeadline: 23:59 A
- oE (UTC-12)\nLocation: May in Dublin\, Ireland at the Convention Centre\nI
- nfo: https://conf.researchr.org/home/icse-2027
-URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
 UID:msr-2027-cain-industry-track-r1-submission@se-conferences
 DTSTAMP:20261018T073312Z
 LAST-MODIFIED:20261018T073312Z

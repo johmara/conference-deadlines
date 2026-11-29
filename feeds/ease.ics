@@ -137,6 +137,18 @@ DESCRIPTION:Track: Tutorials\nDeadline: 23:59 AoE (UTC-12)\nLocation: Hanoi
 URL:https://conf.researchr.org/home/ease-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:ease-2027-journal-first-r1-submission@se-conferences
+DTSTAMP:20261129T111454Z
+LAST-MODIFIED:20261129T111454Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:EASE 2027 — Journal First: submission deadline
+DESCRIPTION:Track: Journal First\nDeadline: 23:59 AoE (UTC-12)\nLocation: H
+ anoi\, Vietnam\nInfo: https://conf.researchr.org/home/ease-2027
+URL:https://conf.researchr.org/home/ease-2027
+END:VEVENT
+BEGIN:VEVENT
 UID:ease-2027-doctoral-symposium-r1-submission@se-conferences
 DTSTAMP:20261018T073302Z
 LAST-MODIFIED:20261018T073302Z

@@ -4,7 +4,7 @@
   <id>https://johan.martinson.phd/conference-deadlines/feeds/ease.atom</id>
   <link rel="self" href="https://johan.martinson.phd/conference-deadlines/feeds/ease.atom"/>
   <link rel="alternate" href="https://johan.martinson.phd/conference-deadlines/"/>
-  <updated>2026-11-01T09:54:16Z</updated>
+  <updated>2026-11-29T11:14:54Z</updated>
   <entry>
     <title>2026-12-02 — EASE 2027 — Workshops: submission deadline</title>
     <id>https://johan.martinson.phd/conference-deadlines/deadline/ease-2027-workshops-r1-submission@se-conferences/2026-12-02</id>
@@ -111,6 +111,17 @@ Info: https://conf.researchr.org/home/ease-2027</summary>
     <updated>2026-10-18T07:33:02Z</updated>
     <summary type="text">Deadline: 2027-03-01 (23:59 AoE)
 Track: Tutorials
+Deadline: 23:59 AoE (UTC-12)
+Location: Hanoi, Vietnam
+Info: https://conf.researchr.org/home/ease-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-03-06 — EASE 2027 — Journal First: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/ease-2027-journal-first-r1-submission@se-conferences/2027-03-06</id>
+    <link href="https://conf.researchr.org/home/ease-2027"/>
+    <updated>2026-11-29T11:14:54Z</updated>
+    <summary type="text">Deadline: 2027-03-06 (23:59 AoE)
+Track: Journal First
 Deadline: 23:59 AoE (UTC-12)
 Location: Hanoi, Vietnam
 Info: https://conf.researchr.org/home/ease-2027</summary>

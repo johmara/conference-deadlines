@@ -223,6 +223,13 @@
   "prev_day": null,
   "seq": 0
  },
+ "ase-2027-research-papers-r1-abstract@se-conferences": {
+  "changed_at": "2026-11-29T11:14:54Z",
+  "day": "2027-03-04",
+  "new": true,
+  "prev_day": null,
+  "seq": 0
+ },
  "ase-2027-research-papers-r1-submission@se-conferences": {
   "changed_at": "2026-11-22T10:30:39Z",
   "day": "2027-03-10",
@@ -272,649 +279,40 @@
   "prev_day": null,
   "seq": 0
  },
- "cain-2027-agent-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-20",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
+ "cain-2027-doctoral-symposium-r1-submission@se-conferences": {
+  "changed_at": "2026-11-29T11:14:54Z",
+  "day": "2026-11-06",
+  "new": false,
+  "prev_day": "2026-11-14",
+  "seq": 2
  },
- "cain-2027-agentverify-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-01",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-agentverify-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
+ "cain-2027-industry-track-r1-submission@se-conferences": {
+  "changed_at": "2026-11-29T11:14:54Z",
   "day": "2026-11-06",
   "new": true,
   "prev_day": null,
   "seq": 0
  },
- "cain-2027-aiperf-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-13",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-amplify-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-13",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-artifact-evaluation-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2027-01-22",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-ast-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-30",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-cain-doctoral-symposium-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-06",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-cain-industry-track-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-06",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-cain-journal-first-track-r1-submission@se-conferences": {
-  "changed_at": "2026-11-22T10:30:39Z",
+ "cain-2027-journal-first-track-r1-submission@se-conferences": {
+  "changed_at": "2026-11-29T11:14:54Z",
   "day": "2027-01-11",
   "new": true,
   "prev_day": null,
   "seq": 0
  },
- "cain-2027-cain-posters-and-demos-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
+ "cain-2027-posters-and-demos-r1-submission@se-conferences": {
+  "changed_at": "2026-11-29T11:14:54Z",
   "day": "2026-11-06",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-cain-research-track-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-30",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-case2space-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-13",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-cause-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-23",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-chase-doctoral-and-early-career-symposium-decs-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2027-01-28",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-chase-research-track-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-23",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-chase-research-track-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-30",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-designing-r1-submission@se-conferences": {
-  "changed_at": "2026-11-15T10:09:43Z",
-  "day": "2026-11-20",
-  "new": false,
-  "prev_day": "2026-11-13",
-  "seq": 1
- },
- "cain-2027-doctoral-symposium-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2027-01-26",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-doctoral-symposium-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-14",
-  "new": false,
-  "prev_day": "2026-11-06",
-  "seq": 1
- },
- "cain-2027-dtwise-r1-submission@se-conferences": {
-  "changed_at": "2026-11-15T10:09:43Z",
-  "day": "2026-11-20",
-  "new": false,
-  "prev_day": "2026-11-13",
-  "seq": 1
- },
- "cain-2027-encycris-r1-submission@se-conferences": {
-  "changed_at": "2026-11-15T10:09:43Z",
-  "day": "2026-11-20",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-forge-data-and-benchmarking-track-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-15",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-forge-research-papers-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-25",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-forge-research-papers-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-30",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-formalise-artifact-track-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-30",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-formalise-artifact-track-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-06",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-formalise-research-track-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-30",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-formalise-research-track-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-06",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-greens-r1-submission@se-conferences": {
-  "changed_at": "2026-11-15T10:09:43Z",
-  "day": "2026-11-20",
-  "new": false,
-  "prev_day": "2026-11-13",
-  "seq": 1
- },
- "cain-2027-hugs-r1-submission@se-conferences": {
-  "changed_at": "2026-11-15T10:09:43Z",
-  "day": "2026-11-20",
-  "new": false,
-  "prev_day": "2026-11-13",
-  "seq": 1
- },
- "cain-2027-icpc-early-research-achievements-era-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-19",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-icpc-early-research-achievements-era-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-26",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-icpc-journal-first-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2027-01-16",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-icpc-replications-and-negative-results-rene-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-12-11",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-icpc-replications-and-negative-results-rene-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-12-18",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-icpc-research-track-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-29",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-icpc-research-track-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-05",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-icpc-tool-demonstration-r1-submission@se-conferences": {
-  "changed_at": "2026-11-22T10:30:39Z",
-  "day": "2026-11-26",
-  "new": false,
-  "prev_day": "2026-11-19",
-  "seq": 1
- },
- "cain-2027-icse-2027-competitions-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-06-26",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-industry-challenge-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-07-17",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-iwsib-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-23",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-journal-first-papers-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-30",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-mo2re-r1-submission@se-conferences": {
-  "changed_at": "2026-11-15T10:09:43Z",
-  "day": "2026-11-20",
-  "new": false,
-  "prev_day": "2026-11-13",
-  "seq": 1
- },
- "cain-2027-mobilesoft-research-track-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-12-04",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-msr-awards-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-23",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-msr-data-and-tool-showcase-track-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-05",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-msr-data-and-tool-showcase-track-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-10",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-msr-industry-track-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-12-18",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-msr-junior-pc-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-09-15",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-msr-mining-challenge-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-12-18",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-msr-mining-challenge-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-08-03",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-msr-registered-reports-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-13",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-msr-registered-reports-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-20",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-msr-technical-papers-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-20",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-msr-technical-papers-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-23",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-new-ideas-and-emerging-results-nier-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-23",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-nlbse-r1-submission@se-conferences": {
-  "changed_at": "2026-11-15T10:09:43Z",
-  "day": "2026-11-20",
-  "new": false,
-  "prev_day": "2026-11-13",
-  "seq": 1
- },
- "cain-2027-q-se-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-13",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-raise-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-20",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-recode-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-13",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-research-track-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-06-23",
   "new": true,
   "prev_day": null,
   "seq": 0
  },
  "cain-2027-research-track-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-06-30",
+  "changed_at": "2026-11-29T11:14:54Z",
+  "day": "2026-10-30",
   "new": false,
-  "prev_day": "2026-10-30",
-  "seq": 1
- },
- "cain-2027-responsiblese-r1-submission@se-conferences": {
-  "changed_at": "2026-11-15T10:09:43Z",
-  "day": "2026-11-20",
-  "new": false,
-  "prev_day": "2026-11-13",
-  "seq": 1
- },
- "cain-2027-se-in-practice-seip-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-23",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-se-in-society-seis-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-23",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-se-in-the-global-south-seigs-r1-submission@se-conferences": {
-  "changed_at": "2026-11-22T10:30:39Z",
-  "day": "2027-01-05",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-se4all-r1-submission@se-conferences": {
-  "changed_at": "2026-11-15T10:09:43Z",
-  "day": "2026-11-20",
-  "new": false,
-  "prev_day": "2026-11-13",
-  "seq": 1
- },
- "cain-2027-seams-artifact-track-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-12-01",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-seams-artifact-track-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-12-07",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-seams-community-debate-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2027-01-15",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-seams-journal-first-track-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2027-01-15",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-seams-research-track-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-23",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-serp4iot-r1-submission@se-conferences": {
-  "changed_at": "2026-11-22T10:30:39Z",
-  "day": "2026-11-20",
-  "new": false,
-  "prev_day": "2026-11-13",
-  "seq": 1
- },
- "cain-2027-sers-r1-submission@se-conferences": {
-  "changed_at": "2026-11-15T10:09:43Z",
-  "day": "2026-11-19",
-  "new": false,
-  "prev_day": "2026-11-13",
-  "seq": 1
- },
- "cain-2027-shadow-pc-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-09-29",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-software-engineering-education-and-training-seet-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-23",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-src-acm-student-research-competition-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-13",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-student-volunteers-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2027-01-08",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-swebok-r1-submission@se-conferences": {
-  "changed_at": "2026-11-22T10:30:39Z",
-  "day": "2026-11-23",
-  "new": false,
-  "prev_day": "2026-11-13",
-  "seq": 1
- },
- "cain-2027-techdebt-industry-track-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2027-01-22",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-techdebt-journal-first-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2027-01-15",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-techdebt-technical-papers-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-26",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-techdebt-technical-papers-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-02",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-techdebt-tool-track-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2027-01-31",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-tool-demonstration-and-data-showcase-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-23",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-trustedsoftwair-r1-submission@se-conferences": {
-  "changed_at": "2026-11-15T10:09:43Z",
-  "day": "2026-11-17",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-tutorials-and-technical-briefings-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-27",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-tutorials-and-technical-briefings-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-23",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-uise-r1-submission@se-conferences": {
-  "changed_at": "2026-11-15T10:09:43Z",
-  "day": "2026-11-18",
-  "new": false,
-  "prev_day": "2026-11-13",
-  "seq": 1
- },
- "cain-2027-workshops-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-06-12",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "cain-2027-wsese-r1-submission@se-conferences": {
-  "changed_at": "2026-11-15T10:09:43Z",
-  "day": "2026-11-13",
-  "new": false,
-  "prev_day": "2026-11-27",
-  "seq": 1
+  "prev_day": "2026-06-30",
+  "seq": 2
  },
  "ease-2026-ai-models-data-r1-submission@se-conferences": {
   "changed_at": "2026-10-18T07:33:02Z",
@@ -1088,6 +486,13 @@
   "changed_at": "2026-10-18T07:33:02Z",
   "day": "2027-03-01",
   "new": false,
+  "prev_day": null,
+  "seq": 0
+ },
+ "ease-2027-journal-first-r1-submission@se-conferences": {
+  "changed_at": "2026-11-29T11:14:54Z",
+  "day": "2027-03-06",
+  "new": true,
   "prev_day": null,
   "seq": 0
  },
@@ -2253,55 +1658,6 @@
   "prev_day": null,
   "seq": 0
  },
- "fse-2027-ideas-visions-and-reflections-r1-submission@se-conferences": {
-  "changed_at": "2026-11-22T10:30:39Z",
-  "day": "2027-02-12",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "fse-2027-industry-papers-r1-submission@se-conferences": {
-  "changed_at": "2026-11-22T10:30:39Z",
-  "day": "2027-01-23",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "fse-2027-journal-first-paper-r1-submission@se-conferences": {
-  "changed_at": "2026-11-22T10:30:39Z",
-  "day": "2027-02-25",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "fse-2027-research-papers-r1-submission@se-conferences": {
-  "changed_at": "2026-11-22T10:30:39Z",
-  "day": "2026-10-02",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "fse-2027-software-engineering-education-r1-submission@se-conferences": {
-  "changed_at": "2026-11-22T10:30:39Z",
-  "day": "2027-01-29",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "fse-2027-tool-demonstrations-r1-submission@se-conferences": {
-  "changed_at": "2026-11-22T10:30:39Z",
-  "day": "2027-01-26",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "fse-2027-workshops-r1-submission@se-conferences": {
-  "changed_at": "2026-11-22T10:30:39Z",
-  "day": "2026-10-15",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
  "gpce-2026-gpce-2026-r1-submission@se-conferences": {
   "changed_at": "2026-10-18T07:33:05Z",
   "day": "2026-03-12",
@@ -2365,649 +1721,61 @@
   "prev_day": null,
   "seq": 0
  },
- "icpc-2027-agent-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-20",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-agentverify-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-01",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-agentverify-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-06",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-aiperf-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-13",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-amplify-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-13",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-artifact-evaluation-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2027-01-22",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-ast-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-30",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-cain-doctoral-symposium-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-06",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-cain-industry-track-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-06",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-cain-journal-first-track-r1-submission@se-conferences": {
-  "changed_at": "2026-11-22T10:30:39Z",
-  "day": "2027-01-11",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-cain-posters-and-demos-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-06",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-cain-research-track-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-30",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-case2space-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-13",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-cause-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-23",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-chase-doctoral-and-early-career-symposium-decs-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2027-01-28",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-chase-research-track-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-23",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-chase-research-track-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-30",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-designing-r1-submission@se-conferences": {
-  "changed_at": "2026-11-15T10:09:43Z",
-  "day": "2026-11-20",
-  "new": false,
-  "prev_day": "2026-11-13",
-  "seq": 1
- },
- "icpc-2027-doctoral-symposium-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2027-01-26",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-doctoral-symposium-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-14",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-dtwise-r1-submission@se-conferences": {
-  "changed_at": "2026-11-15T10:09:43Z",
-  "day": "2026-11-20",
-  "new": false,
-  "prev_day": "2026-11-13",
-  "seq": 1
- },
- "icpc-2027-encycris-r1-submission@se-conferences": {
-  "changed_at": "2026-11-15T10:09:43Z",
-  "day": "2026-11-20",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-forge-data-and-benchmarking-track-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-15",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-forge-research-papers-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-25",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-forge-research-papers-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-30",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-formalise-artifact-track-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-30",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-formalise-artifact-track-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-06",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-formalise-research-track-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-30",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-formalise-research-track-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-06",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-greens-r1-submission@se-conferences": {
-  "changed_at": "2026-11-15T10:09:43Z",
-  "day": "2026-11-20",
-  "new": false,
-  "prev_day": "2026-11-13",
-  "seq": 1
- },
- "icpc-2027-hugs-r1-submission@se-conferences": {
-  "changed_at": "2026-11-15T10:09:43Z",
-  "day": "2026-11-20",
-  "new": false,
-  "prev_day": "2026-11-13",
-  "seq": 1
- },
- "icpc-2027-icpc-early-research-achievements-era-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
+ "icpc-2027-early-research-achievements-era-r1-abstract@se-conferences": {
+  "changed_at": "2026-11-29T11:14:54Z",
   "day": "2026-11-19",
   "new": true,
   "prev_day": null,
   "seq": 0
  },
- "icpc-2027-icpc-early-research-achievements-era-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
+ "icpc-2027-early-research-achievements-era-r1-submission@se-conferences": {
+  "changed_at": "2026-11-29T11:14:54Z",
   "day": "2026-11-26",
   "new": true,
   "prev_day": null,
   "seq": 0
  },
- "icpc-2027-icpc-journal-first-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
+ "icpc-2027-journal-first-r1-submission@se-conferences": {
+  "changed_at": "2026-11-29T11:14:54Z",
   "day": "2027-01-16",
   "new": true,
   "prev_day": null,
   "seq": 0
  },
- "icpc-2027-icpc-replications-and-negative-results-rene-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
+ "icpc-2027-replications-and-negative-results-rene-r1-abstract@se-conferences": {
+  "changed_at": "2026-11-29T11:14:54Z",
   "day": "2026-12-11",
   "new": true,
   "prev_day": null,
   "seq": 0
  },
- "icpc-2027-icpc-replications-and-negative-results-rene-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
+ "icpc-2027-replications-and-negative-results-rene-r1-submission@se-conferences": {
+  "changed_at": "2026-11-29T11:14:54Z",
   "day": "2026-12-18",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-icpc-research-track-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-29",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-icpc-research-track-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-05",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-icpc-tool-demonstration-r1-submission@se-conferences": {
-  "changed_at": "2026-11-22T10:30:39Z",
-  "day": "2026-11-26",
-  "new": false,
-  "prev_day": "2026-11-19",
-  "seq": 1
- },
- "icpc-2027-icse-2027-competitions-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-06-26",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-industry-challenge-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-07-17",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-iwsib-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-23",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-journal-first-papers-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-30",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-mo2re-r1-submission@se-conferences": {
-  "changed_at": "2026-11-15T10:09:43Z",
-  "day": "2026-11-20",
-  "new": false,
-  "prev_day": "2026-11-13",
-  "seq": 1
- },
- "icpc-2027-mobilesoft-research-track-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-12-04",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-msr-awards-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-23",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-msr-data-and-tool-showcase-track-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-05",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-msr-data-and-tool-showcase-track-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-10",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-msr-industry-track-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-12-18",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-msr-junior-pc-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-09-15",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-msr-mining-challenge-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-12-18",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-msr-mining-challenge-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-08-03",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-msr-registered-reports-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-13",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-msr-registered-reports-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-20",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-msr-technical-papers-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-20",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-msr-technical-papers-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-23",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-new-ideas-and-emerging-results-nier-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-23",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-nlbse-r1-submission@se-conferences": {
-  "changed_at": "2026-11-15T10:09:43Z",
-  "day": "2026-11-20",
-  "new": false,
-  "prev_day": "2026-11-13",
-  "seq": 1
- },
- "icpc-2027-q-se-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-13",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-raise-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-20",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-recode-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-13",
   "new": true,
   "prev_day": null,
   "seq": 0
  },
  "icpc-2027-research-track-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-06-23",
+  "changed_at": "2026-11-29T11:14:54Z",
+  "day": "2026-10-29",
   "new": false,
-  "prev_day": "2026-10-29",
-  "seq": 2
+  "prev_day": "2026-06-23",
+  "seq": 3
  },
  "icpc-2027-research-track-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-06-30",
+  "changed_at": "2026-11-29T11:14:54Z",
+  "day": "2026-11-05",
   "new": false,
-  "prev_day": "2026-11-05",
-  "seq": 2
+  "prev_day": "2026-06-30",
+  "seq": 3
  },
- "icpc-2027-responsiblese-r1-submission@se-conferences": {
-  "changed_at": "2026-11-15T10:09:43Z",
-  "day": "2026-11-20",
-  "new": false,
-  "prev_day": "2026-11-13",
-  "seq": 1
- },
- "icpc-2027-se-in-practice-seip-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-23",
+ "icpc-2027-tool-demonstration-r1-submission@se-conferences": {
+  "changed_at": "2026-11-29T11:14:54Z",
+  "day": "2026-11-26",
   "new": true,
   "prev_day": null,
   "seq": 0
- },
- "icpc-2027-se-in-society-seis-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-23",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-se-in-the-global-south-seigs-r1-submission@se-conferences": {
-  "changed_at": "2026-11-22T10:30:39Z",
-  "day": "2027-01-05",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-se4all-r1-submission@se-conferences": {
-  "changed_at": "2026-11-15T10:09:43Z",
-  "day": "2026-11-20",
-  "new": false,
-  "prev_day": "2026-11-13",
-  "seq": 1
- },
- "icpc-2027-seams-artifact-track-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-12-01",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-seams-artifact-track-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-12-07",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-seams-community-debate-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2027-01-15",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-seams-journal-first-track-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2027-01-15",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-seams-research-track-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-23",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-serp4iot-r1-submission@se-conferences": {
-  "changed_at": "2026-11-22T10:30:39Z",
-  "day": "2026-11-20",
-  "new": false,
-  "prev_day": "2026-11-13",
-  "seq": 1
- },
- "icpc-2027-sers-r1-submission@se-conferences": {
-  "changed_at": "2026-11-15T10:09:43Z",
-  "day": "2026-11-19",
-  "new": false,
-  "prev_day": "2026-11-13",
-  "seq": 1
- },
- "icpc-2027-shadow-pc-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-09-29",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-software-engineering-education-and-training-seet-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-23",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-src-acm-student-research-competition-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-13",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-student-volunteers-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2027-01-08",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-swebok-r1-submission@se-conferences": {
-  "changed_at": "2026-11-22T10:30:39Z",
-  "day": "2026-11-23",
-  "new": false,
-  "prev_day": "2026-11-13",
-  "seq": 1
- },
- "icpc-2027-techdebt-industry-track-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2027-01-22",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-techdebt-journal-first-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2027-01-15",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-techdebt-technical-papers-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-26",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-techdebt-technical-papers-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-02",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-techdebt-tool-track-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2027-01-31",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-tool-demonstration-and-data-showcase-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-23",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-trustedsoftwair-r1-submission@se-conferences": {
-  "changed_at": "2026-11-15T10:09:43Z",
-  "day": "2026-11-17",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-tutorials-and-technical-briefings-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-11-27",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-tutorials-and-technical-briefings-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-10-23",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-uise-r1-submission@se-conferences": {
-  "changed_at": "2026-11-15T10:09:43Z",
-  "day": "2026-11-18",
-  "new": false,
-  "prev_day": "2026-11-13",
-  "seq": 1
- },
- "icpc-2027-workshops-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2026-06-12",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icpc-2027-wsese-r1-submission@se-conferences": {
-  "changed_at": "2026-11-15T10:09:43Z",
-  "day": "2026-11-13",
-  "new": false,
-  "prev_day": "2026-11-27",
-  "seq": 1
  },
  "icsa-2026-artifacts-evaluation-r1-submission@se-conferences": {
   "changed_at": "2026-10-18T07:33:06Z",
@@ -4375,11 +3143,11 @@
   "seq": 1
  },
  "icse-2027-seams-artifact-track-r1-abstract@se-conferences": {
-  "changed_at": "2026-10-18T07:33:07Z",
-  "day": "2026-12-01",
+  "changed_at": "2026-11-29T11:14:54Z",
+  "day": "2026-12-05",
   "new": false,
-  "prev_day": null,
-  "seq": 0
+  "prev_day": "2026-12-01",
+  "seq": 1
  },
  "icse-2027-seams-artifact-track-r1-submission@se-conferences": {
   "changed_at": "2026-10-18T07:33:07Z",
@@ -4836,129 +3604,10 @@
   "prev_day": null,
   "seq": 0
  },
- "icst-2027-a-most-r1-submission@se-conferences": {
-  "changed_at": "2026-11-22T10:30:39Z",
+ "icst-2027-asta-2027-r1-submission@se-conferences": {
+  "changed_at": "2026-11-29T11:14:54Z",
   "day": "2027-02-04",
   "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icst-2027-asta-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2027-02-04",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icst-2027-cciw-r1-submission@se-conferences": {
-  "changed_at": "2026-11-15T10:09:43Z",
-  "day": "2027-02-04",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icst-2027-challenge-competition-track-r1-submission@se-conferences": {
-  "changed_at": "2026-10-18T07:33:09Z",
-  "day": "2026-10-02",
-  "new": false,
-  "prev_day": null,
-  "seq": 0
- },
- "icst-2027-doctoral-symposium-r1-submission@se-conferences": {
-  "changed_at": "2026-10-18T07:33:09Z",
-  "day": "2027-03-19",
-  "new": false,
-  "prev_day": null,
-  "seq": 0
- },
- "icst-2027-education-r1-submission@se-conferences": {
-  "changed_at": "2026-11-15T10:09:43Z",
-  "day": "2027-01-13",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icst-2027-industry-r1-submission@se-conferences": {
-  "changed_at": "2026-10-18T07:33:09Z",
-  "day": "2027-01-21",
-  "new": false,
-  "prev_day": null,
-  "seq": 0
- },
- "icst-2027-iteqs-r1-submission@se-conferences": {
-  "changed_at": "2026-11-01T09:54:16Z",
-  "day": "2027-02-04",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icst-2027-iwct-r1-submission@se-conferences": {
-  "changed_at": "2026-11-08T09:42:52Z",
-  "day": "2027-02-04",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icst-2027-journal-first-papers-r1-submission@se-conferences": {
-  "changed_at": "2026-10-18T07:33:09Z",
-  "day": "2027-03-05",
-  "new": false,
-  "prev_day": null,
-  "seq": 0
- },
- "icst-2027-new-ideas-and-emerging-results-r1-submission@se-conferences": {
-  "changed_at": "2026-10-18T07:33:09Z",
-  "day": "2027-01-13",
-  "new": false,
-  "prev_day": null,
-  "seq": 0
- },
- "icst-2027-registered-reports-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-15T10:09:43Z",
-  "day": "2027-01-28",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icst-2027-registered-reports-r1-submission@se-conferences": {
-  "changed_at": "2026-11-15T10:09:43Z",
-  "day": "2027-02-04",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icst-2027-research-papers-r1-submission@se-conferences": {
-  "changed_at": "2026-10-18T07:33:09Z",
-  "day": "2026-11-02",
-  "new": false,
-  "prev_day": null,
-  "seq": 0
- },
- "icst-2027-secute-r1-submission@se-conferences": {
-  "changed_at": "2026-11-22T10:30:39Z",
-  "day": "2027-02-01",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icst-2027-testing-tools-and-data-showcase-r1-submission@se-conferences": {
-  "changed_at": "2026-11-01T09:54:16Z",
-  "day": "2027-02-12",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "icst-2027-tutorials-r1-submission@se-conferences": {
-  "changed_at": "2026-10-18T07:33:09Z",
-  "day": "2027-02-25",
-  "new": false,
-  "prev_day": null,
-  "seq": 0
- },
- "icst-2027-workshops-r1-submission@se-conferences": {
-  "changed_at": "2026-10-18T07:33:09Z",
-  "day": "2026-10-30",
-  "new": false,
   "prev_day": null,
   "seq": 0
  },
@@ -5901,11 +4550,11 @@
   "seq": 1
  },
  "msr-2027-seams-artifact-track-r1-abstract@se-conferences": {
-  "changed_at": "2026-10-18T07:33:12Z",
-  "day": "2026-12-01",
+  "changed_at": "2026-11-29T11:14:54Z",
+  "day": "2026-12-05",
   "new": false,
-  "prev_day": null,
-  "seq": 0
+  "prev_day": "2026-12-01",
+  "seq": 1
  },
  "msr-2027-seams-artifact-track-r1-submission@se-conferences": {
   "changed_at": "2026-10-18T07:33:12Z",
@@ -6684,22 +5333,8 @@
   "prev_day": null,
   "seq": 0
  },
- "variability-2027-research-papers-r1-abstract@se-conferences": {
-  "changed_at": "2026-11-22T10:30:39Z",
-  "day": "2027-03-12",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "variability-2027-research-papers-r1-submission@se-conferences": {
-  "changed_at": "2026-11-22T10:30:39Z",
-  "day": "2027-03-19",
-  "new": true,
-  "prev_day": null,
-  "seq": 0
- },
- "variability-2027-variability-call-for-papers-r1-submission@se-conferences": {
-  "changed_at": "2026-11-22T10:30:39Z",
+ "variability-2027-call-for-papers-r1-submission@se-conferences": {
+  "changed_at": "2026-11-29T11:14:54Z",
   "day": "2027-01-07",
   "new": true,
   "prev_day": null,

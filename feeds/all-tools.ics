@@ -7,104 +7,6 @@ X-WR-CALNAME:SE Conference Deadlines — Tools
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:cain-2027-tool-demonstration-and-data-showcase-r1-submission@se-confere
- nces
-DTSTAMP:20261108T094252Z
-LAST-MODIFIED:20261108T094252Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261023
-DTEND;VALUE=DATE:20261024
-SUMMARY:CAIN 2027 — Tool Demonstration and Data Showcase: submission dead
- line
-DESCRIPTION:Track: Tool Demonstration and Data Showcase\nDeadline: 23:59 Ao
- E (UTC-12)\nLocation: May in Dublin\, Ireland at the Convention Centre\nIn
- fo: https://conf.researchr.org/home/icse-2027
-URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
-UID:icpc-2027-tool-demonstration-and-data-showcase-r1-submission@se-confere
- nces
-DTSTAMP:20261108T094252Z
-LAST-MODIFIED:20261108T094252Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261023
-DTEND;VALUE=DATE:20261024
-SUMMARY:ICPC 2027 — Tool Demonstration and Data Showcase: submission dead
- line
-DESCRIPTION:Track: Tool Demonstration and Data Showcase\nDeadline: 23:59 Ao
- E (UTC-12)\nLocation: May in Dublin\, Ireland at the Convention Centre\nIn
- fo: https://conf.researchr.org/home/icse-2027
-URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
-UID:icse-2027-tool-demonstration-and-data-showcase-r1-submission@se-confere
- nces
-DTSTAMP:20261018T073307Z
-LAST-MODIFIED:20261018T073307Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261023
-DTEND;VALUE=DATE:20261024
-SUMMARY:ICSE 2027 — Tool Demonstration and Data Showcase: submission dead
- line
-DESCRIPTION:Track: Tool Demonstration and Data Showcase\nDeadline: 23:59 Ao
- E (UTC-12)\nLocation: Dublin\, Ireland\nInfo: https://conf.researchr.org/h
- ome/icse-2027
-URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
-UID:msr-2027-tool-demonstration-and-data-showcase-r1-submission@se-conferen
- ces
-DTSTAMP:20261018T073312Z
-LAST-MODIFIED:20261018T073312Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261023
-DTEND;VALUE=DATE:20261024
-SUMMARY:MSR 2027 — Tool Demonstration and Data Showcase: submission deadl
- ine
-DESCRIPTION:Track: Tool Demonstration and Data Showcase\nDeadline: 23:59 Ao
- E (UTC-12)\nLocation: May in Dublin\, Ireland at the Convention Centre\nIn
- fo: https://conf.researchr.org/home/icse-2027
-URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
-UID:saner-2027-tool-demo-track-r1-submission@se-conferences
-DTSTAMP:20261018T073312Z
-LAST-MODIFIED:20261018T073312Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261023
-DTEND;VALUE=DATE:20261024
-SUMMARY:SANER 2027 — Tool Demo Track: submission deadline
-DESCRIPTION:Track: Tool Demo Track\nDeadline: 23:59 AoE (UTC-12)\nLocation:
-  Richmond\, VA\, USA\nInfo: https://conf.researchr.org/home/saner-2027
-URL:https://conf.researchr.org/home/saner-2027
-END:VEVENT
-BEGIN:VEVENT
-UID:cain-2027-formalise-artifact-track-r1-abstract@se-conferences
-DTSTAMP:20261108T094252Z
-LAST-MODIFIED:20261108T094252Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261031
-SUMMARY:CAIN 2027 — FormaliSE Artifact Track: abstract deadline
-DESCRIPTION:Track: FormaliSE Artifact Track\nDeadline: 23:59 AoE (UTC-12)\n
- Location: May in Dublin\, Ireland at the Convention Centre\nInfo: https://
- conf.researchr.org/home/icse-2027
-URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
-UID:icpc-2027-formalise-artifact-track-r1-abstract@se-conferences
-DTSTAMP:20261108T094252Z
-LAST-MODIFIED:20261108T094252Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261031
-SUMMARY:ICPC 2027 — FormaliSE Artifact Track: abstract deadline
-DESCRIPTION:Track: FormaliSE Artifact Track\nDeadline: 23:59 AoE (UTC-12)\n
- Location: May in Dublin\, Ireland at the Convention Centre\nInfo: https://
- conf.researchr.org/home/icse-2027
-URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
 UID:icse-2027-formalise-artifact-track-r1-abstract@se-conferences
 DTSTAMP:20261018T073307Z
 LAST-MODIFIED:20261018T073307Z
@@ -128,32 +30,6 @@ SUMMARY:MSR 2027 — FormaliSE Artifact Track: abstract deadline
 DESCRIPTION:Track: FormaliSE Artifact Track\nDeadline: 23:59 AoE (UTC-12)\n
  Location: May in Dublin\, Ireland at the Convention Centre\nInfo: https://
  conf.researchr.org/home/icse-2027
-URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
-UID:cain-2027-msr-data-and-tool-showcase-track-r1-abstract@se-conferences
-DTSTAMP:20261108T094252Z
-LAST-MODIFIED:20261108T094252Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261106
-SUMMARY:CAIN 2027 — MSR Data and Tool Showcase Track: abstract deadline
-DESCRIPTION:Track: MSR Data and Tool Showcase Track\nDeadline: 23:59 AoE (U
- TC-12)\nLocation: May in Dublin\, Ireland at the Convention Centre\nInfo: 
- https://conf.researchr.org/home/icse-2027
-URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
-UID:icpc-2027-msr-data-and-tool-showcase-track-r1-abstract@se-conferences
-DTSTAMP:20261108T094252Z
-LAST-MODIFIED:20261108T094252Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261106
-SUMMARY:ICPC 2027 — MSR Data and Tool Showcase Track: abstract deadline
-DESCRIPTION:Track: MSR Data and Tool Showcase Track\nDeadline: 23:59 AoE (U
- TC-12)\nLocation: May in Dublin\, Ireland at the Convention Centre\nInfo: 
- https://conf.researchr.org/home/icse-2027
 URL:https://conf.researchr.org/home/icse-2027
 END:VEVENT
 BEGIN:VEVENT
@@ -183,32 +59,6 @@ DESCRIPTION:Track: MSR Data and Tool Showcase Track\nDeadline: 23:59 AoE (U
 URL:https://conf.researchr.org/home/icse-2027
 END:VEVENT
 BEGIN:VEVENT
-UID:cain-2027-formalise-artifact-track-r1-submission@se-conferences
-DTSTAMP:20261108T094252Z
-LAST-MODIFIED:20261108T094252Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261106
-DTEND;VALUE=DATE:20261107
-SUMMARY:CAIN 2027 — FormaliSE Artifact Track: submission deadline
-DESCRIPTION:Track: FormaliSE Artifact Track\nDeadline: 23:59 AoE (UTC-12)\n
- Location: May in Dublin\, Ireland at the Convention Centre\nInfo: https://
- conf.researchr.org/home/icse-2027
-URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
-UID:icpc-2027-formalise-artifact-track-r1-submission@se-conferences
-DTSTAMP:20261108T094252Z
-LAST-MODIFIED:20261108T094252Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261106
-DTEND;VALUE=DATE:20261107
-SUMMARY:ICPC 2027 — FormaliSE Artifact Track: submission deadline
-DESCRIPTION:Track: FormaliSE Artifact Track\nDeadline: 23:59 AoE (UTC-12)\n
- Location: May in Dublin\, Ireland at the Convention Centre\nInfo: https://
- conf.researchr.org/home/icse-2027
-URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
 UID:icse-2027-formalise-artifact-track-r1-submission@se-conferences
 DTSTAMP:20261018T073307Z
 LAST-MODIFIED:20261018T073307Z
@@ -232,32 +82,6 @@ SUMMARY:MSR 2027 — FormaliSE Artifact Track: submission deadline
 DESCRIPTION:Track: FormaliSE Artifact Track\nDeadline: 23:59 AoE (UTC-12)\n
  Location: May in Dublin\, Ireland at the Convention Centre\nInfo: https://
  conf.researchr.org/home/icse-2027
-URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
-UID:cain-2027-msr-data-and-tool-showcase-track-r1-submission@se-conferences
-DTSTAMP:20261108T094252Z
-LAST-MODIFIED:20261108T094252Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261111
-SUMMARY:CAIN 2027 — MSR Data and Tool Showcase Track: submission deadline
-DESCRIPTION:Track: MSR Data and Tool Showcase Track\nDeadline: 23:59 AoE (U
- TC-12)\nLocation: May in Dublin\, Ireland at the Convention Centre\nInfo: 
- https://conf.researchr.org/home/icse-2027
-URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
-UID:icpc-2027-msr-data-and-tool-showcase-track-r1-submission@se-conferences
-DTSTAMP:20261108T094252Z
-LAST-MODIFIED:20261108T094252Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261111
-SUMMARY:ICPC 2027 — MSR Data and Tool Showcase Track: submission deadline
-DESCRIPTION:Track: MSR Data and Tool Showcase Track\nDeadline: 23:59 AoE (U
- TC-12)\nLocation: May in Dublin\, Ireland at the Convention Centre\nInfo: 
- https://conf.researchr.org/home/icse-2027
 URL:https://conf.researchr.org/home/icse-2027
 END:VEVENT
 BEGIN:VEVENT
@@ -287,30 +111,16 @@ DESCRIPTION:Track: MSR Data and Tool Showcase Track\nDeadline: 23:59 AoE (U
 URL:https://conf.researchr.org/home/icse-2027
 END:VEVENT
 BEGIN:VEVENT
-UID:cain-2027-icpc-tool-demonstration-r1-submission@se-conferences
-DTSTAMP:20261122T103039Z
-LAST-MODIFIED:20261122T103039Z
-SEQUENCE:1
+UID:icpc-2027-tool-demonstration-r1-submission@se-conferences
+DTSTAMP:20261129T111454Z
+LAST-MODIFIED:20261129T111454Z
+SEQUENCE:0
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
-SUMMARY:CAIN 2027 — ICPC Tool Demonstration: submission deadline
-DESCRIPTION:Track: ICPC Tool Demonstration\nDeadline: 23:59 AoE (UTC-12)\nL
- ocation: May in Dublin\, Ireland at the Convention Centre\nInfo: https://c
- onf.researchr.org/home/icse-2027
-URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
-UID:icpc-2027-icpc-tool-demonstration-r1-submission@se-conferences
-DTSTAMP:20261122T103039Z
-LAST-MODIFIED:20261122T103039Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-SUMMARY:ICPC 2027 — ICPC Tool Demonstration: submission deadline
-DESCRIPTION:Track: ICPC Tool Demonstration\nDeadline: 23:59 AoE (UTC-12)\nL
- ocation: May in Dublin\, Ireland at the Convention Centre\nInfo: https://c
- onf.researchr.org/home/icse-2027
-URL:https://conf.researchr.org/home/icse-2027
+SUMMARY:ICPC 2027 — Tool Demonstration: submission deadline
+DESCRIPTION:Track: Tool Demonstration\nDeadline: 23:59 AoE (UTC-12)\nLocati
+ on: Dublin\, Ireland\nInfo: https://conf.researchr.org/home/icpc-2027
+URL:https://conf.researchr.org/home/icpc-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:icse-2027-icpc-tool-demonstration-r1-submission@se-conferences
@@ -338,38 +148,12 @@ DESCRIPTION:Track: ICPC Tool Demonstration\nDeadline: 23:59 AoE (UTC-12)\nL
 URL:https://conf.researchr.org/home/icse-2027
 END:VEVENT
 BEGIN:VEVENT
-UID:cain-2027-seams-artifact-track-r1-abstract@se-conferences
-DTSTAMP:20261108T094252Z
-LAST-MODIFIED:20261108T094252Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:CAIN 2027 — SEAMS Artifact Track: abstract deadline
-DESCRIPTION:Track: SEAMS Artifact Track\nDeadline: 23:59 AoE (UTC-12)\nLoca
- tion: May in Dublin\, Ireland at the Convention Centre\nInfo: https://conf
- .researchr.org/home/icse-2027
-URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
-UID:icpc-2027-seams-artifact-track-r1-abstract@se-conferences
-DTSTAMP:20261108T094252Z
-LAST-MODIFIED:20261108T094252Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:ICPC 2027 — SEAMS Artifact Track: abstract deadline
-DESCRIPTION:Track: SEAMS Artifact Track\nDeadline: 23:59 AoE (UTC-12)\nLoca
- tion: May in Dublin\, Ireland at the Convention Centre\nInfo: https://conf
- .researchr.org/home/icse-2027
-URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
 UID:icse-2027-seams-artifact-track-r1-abstract@se-conferences
-DTSTAMP:20261018T073307Z
-LAST-MODIFIED:20261018T073307Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
+DTSTAMP:20261129T111454Z
+LAST-MODIFIED:20261129T111454Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 SUMMARY:ICSE 2027 — SEAMS Artifact Track: abstract deadline
 DESCRIPTION:Track: SEAMS Artifact Track\nDeadline: 23:59 AoE (UTC-12)\nLoca
  tion: Dublin\, Ireland\nInfo: https://conf.researchr.org/home/icse-2027
@@ -377,38 +161,12 @@ URL:https://conf.researchr.org/home/icse-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:msr-2027-seams-artifact-track-r1-abstract@se-conferences
-DTSTAMP:20261018T073312Z
-LAST-MODIFIED:20261018T073312Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
+DTSTAMP:20261129T111454Z
+LAST-MODIFIED:20261129T111454Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 SUMMARY:MSR 2027 — SEAMS Artifact Track: abstract deadline
-DESCRIPTION:Track: SEAMS Artifact Track\nDeadline: 23:59 AoE (UTC-12)\nLoca
- tion: May in Dublin\, Ireland at the Convention Centre\nInfo: https://conf
- .researchr.org/home/icse-2027
-URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
-UID:cain-2027-seams-artifact-track-r1-submission@se-conferences
-DTSTAMP:20261108T094252Z
-LAST-MODIFIED:20261108T094252Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:CAIN 2027 — SEAMS Artifact Track: submission deadline
-DESCRIPTION:Track: SEAMS Artifact Track\nDeadline: 23:59 AoE (UTC-12)\nLoca
- tion: May in Dublin\, Ireland at the Convention Centre\nInfo: https://conf
- .researchr.org/home/icse-2027
-URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
-UID:icpc-2027-seams-artifact-track-r1-submission@se-conferences
-DTSTAMP:20261108T094252Z
-LAST-MODIFIED:20261108T094252Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:ICPC 2027 — SEAMS Artifact Track: submission deadline
 DESCRIPTION:Track: SEAMS Artifact Track\nDeadline: 23:59 AoE (UTC-12)\nLoca
  tion: May in Dublin\, Ireland at the Convention Centre\nInfo: https://conf
  .researchr.org/home/icse-2027
@@ -465,32 +223,6 @@ DESCRIPTION:Track: Software Architecture Showcase\nDeadline: 23:59 AoE (UTC
 URL:https://conf.researchr.org/home/icsa-2027
 END:VEVENT
 BEGIN:VEVENT
-UID:cain-2027-artifact-evaluation-r1-submission@se-conferences
-DTSTAMP:20261108T094252Z
-LAST-MODIFIED:20261108T094252Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270122
-DTEND;VALUE=DATE:20270123
-SUMMARY:CAIN 2027 — Artifact Evaluation: submission deadline
-DESCRIPTION:Track: Artifact Evaluation\nDeadline: 23:59 AoE (UTC-12)\nLocat
- ion: May in Dublin\, Ireland at the Convention Centre\nInfo: https://conf.
- researchr.org/home/icse-2027
-URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
-UID:icpc-2027-artifact-evaluation-r1-submission@se-conferences
-DTSTAMP:20261108T094252Z
-LAST-MODIFIED:20261108T094252Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270122
-DTEND;VALUE=DATE:20270123
-SUMMARY:ICPC 2027 — Artifact Evaluation: submission deadline
-DESCRIPTION:Track: Artifact Evaluation\nDeadline: 23:59 AoE (UTC-12)\nLocat
- ion: May in Dublin\, Ireland at the Convention Centre\nInfo: https://conf.
- researchr.org/home/icse-2027
-URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
 UID:icse-2027-artifact-evaluation-r1-submission@se-conferences
 DTSTAMP:20261018T073307Z
 LAST-MODIFIED:20261018T073307Z
@@ -516,18 +248,6 @@ DESCRIPTION:Track: Artifact Evaluation\nDeadline: 23:59 AoE (UTC-12)\nLocat
 URL:https://conf.researchr.org/home/icse-2027
 END:VEVENT
 BEGIN:VEVENT
-UID:fse-2027-tool-demonstrations-r1-submission@se-conferences
-DTSTAMP:20261122T103039Z
-LAST-MODIFIED:20261122T103039Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270126
-DTEND;VALUE=DATE:20270127
-SUMMARY:FSE 2027 — Tool Demonstrations: submission deadline
-DESCRIPTION:Track: Tool Demonstrations\nDeadline: 23:59 AoE (UTC-12)\nLocat
- ion: Shenzhen\, China\nInfo: https://conf.researchr.org/home/fse-2027
-URL:https://conf.researchr.org/home/fse-2027
-END:VEVENT
-BEGIN:VEVENT
 UID:ssbse-2027-tool-demonstrations-r1-submission@se-conferences
 DTSTAMP:20261115T100943Z
 LAST-MODIFIED:20261115T100943Z
@@ -538,32 +258,6 @@ SUMMARY:SSBSE 2027 — Tool Demonstrations: submission deadline
 DESCRIPTION:Track: Tool Demonstrations\nDeadline: 23:59 AoE (UTC-12)\nLocat
  ion: Shenzhen\, China\nInfo: https://conf.researchr.org/home/fse-2027
 URL:https://conf.researchr.org/home/fse-2027
-END:VEVENT
-BEGIN:VEVENT
-UID:cain-2027-techdebt-tool-track-r1-submission@se-conferences
-DTSTAMP:20261108T094252Z
-LAST-MODIFIED:20261108T094252Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
-SUMMARY:CAIN 2027 — TechDebt Tool Track: submission deadline
-DESCRIPTION:Track: TechDebt Tool Track\nDeadline: 23:59 AoE (UTC-12)\nLocat
- ion: May in Dublin\, Ireland at the Convention Centre\nInfo: https://conf.
- researchr.org/home/icse-2027
-URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
-UID:icpc-2027-techdebt-tool-track-r1-submission@se-conferences
-DTSTAMP:20261108T094252Z
-LAST-MODIFIED:20261108T094252Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
-SUMMARY:ICPC 2027 — TechDebt Tool Track: submission deadline
-DESCRIPTION:Track: TechDebt Tool Track\nDeadline: 23:59 AoE (UTC-12)\nLocat
- ion: May in Dublin\, Ireland at the Convention Centre\nInfo: https://conf.
- researchr.org/home/icse-2027
-URL:https://conf.researchr.org/home/icse-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:icse-2027-techdebt-tool-track-r1-submission@se-conferences
@@ -589,18 +283,5 @@ DESCRIPTION:Track: TechDebt Tool Track\nDeadline: 23:59 AoE (UTC-12)\nLocat
  ion: May in Dublin\, Ireland at the Convention Centre\nInfo: https://conf.
  researchr.org/home/icse-2027
 URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
-UID:icst-2027-testing-tools-and-data-showcase-r1-submission@se-conferences
-DTSTAMP:20261101T095416Z
-LAST-MODIFIED:20261101T095416Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270212
-DTEND;VALUE=DATE:20270213
-SUMMARY:ICST 2027 — Testing Tools and Data Showcase: submission deadline
-DESCRIPTION:Track: Testing Tools and Data Showcase\nDeadline: 23:59 AoE (UT
- C-12)\nLocation: San Sebastian\, Basque Country\nInfo: https://conf.resear
- chr.org/home/icst-2027
-URL:https://conf.researchr.org/home/icst-2027
 END:VEVENT
 END:VCALENDAR
