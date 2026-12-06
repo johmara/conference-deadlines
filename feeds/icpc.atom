@@ -4,29 +4,7 @@
   <id>https://johan.martinson.phd/conference-deadlines/feeds/icpc.atom</id>
   <link rel="self" href="https://johan.martinson.phd/conference-deadlines/feeds/icpc.atom"/>
   <link rel="alternate" href="https://johan.martinson.phd/conference-deadlines/"/>
-  <updated>2026-11-29T11:14:54Z</updated>
-  <entry>
-    <title>New: 2026-11-26 — ICPC 2027 — Early Research Achievements (ERA): submission deadline</title>
-    <id>https://johan.martinson.phd/conference-deadlines/deadline/icpc-2027-early-research-achievements-era-r1-submission@se-conferences/2026-11-26</id>
-    <link href="https://conf.researchr.org/home/icpc-2027"/>
-    <updated>2026-11-29T11:14:54Z</updated>
-    <summary type="text">Deadline: 2026-11-26 (23:59 AoE)
-Track: Early Research Achievements (ERA)
-Deadline: 23:59 AoE (UTC-12)
-Location: Dublin, Ireland
-Info: https://conf.researchr.org/home/icpc-2027</summary>
-  </entry>
-  <entry>
-    <title>New: 2026-11-26 — ICPC 2027 — Tool Demonstration: submission deadline</title>
-    <id>https://johan.martinson.phd/conference-deadlines/deadline/icpc-2027-tool-demonstration-r1-submission@se-conferences/2026-11-26</id>
-    <link href="https://conf.researchr.org/home/icpc-2027"/>
-    <updated>2026-11-29T11:14:54Z</updated>
-    <summary type="text">Deadline: 2026-11-26 (23:59 AoE)
-Track: Tool Demonstration
-Deadline: 23:59 AoE (UTC-12)
-Location: Dublin, Ireland
-Info: https://conf.researchr.org/home/icpc-2027</summary>
-  </entry>
+  <updated>2026-12-06T11:10:38Z</updated>
   <entry>
     <title>New: 2026-12-11 — ICPC 2027 — Replications and Negative Results (RENE): abstract deadline</title>
     <id>https://johan.martinson.phd/conference-deadlines/deadline/icpc-2027-replications-and-negative-results-rene-r1-abstract@se-conferences/2026-12-11</id>
@@ -56,6 +34,17 @@ Info: https://conf.researchr.org/home/icpc-2027</summary>
     <updated>2026-11-29T11:14:54Z</updated>
     <summary type="text">Deadline: 2027-01-16 (23:59 AoE)
 Track: Journal First
+Deadline: 23:59 AoE (UTC-12)
+Location: Dublin, Ireland
+Info: https://conf.researchr.org/home/icpc-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-01-29 — ICPC 2027 — Vaclav Rajlich Early Career Achievement Award: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/icpc-2027-vaclav-rajlich-early-career-achievement-award-r1-submission@se-conferences/2027-01-29</id>
+    <link href="https://conf.researchr.org/home/icpc-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-01-29 (23:59 AoE)
+Track: Vaclav Rajlich Early Career Achievement Award
 Deadline: 23:59 AoE (UTC-12)
 Location: Dublin, Ireland
 Info: https://conf.researchr.org/home/icpc-2027</summary>

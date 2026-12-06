@@ -7,18 +7,6 @@ X-WR-CALNAME:ICPC deadlines
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:icpc-2027-research-track-r1-submission@se-conferences
-DTSTAMP:20261129T111454Z
-LAST-MODIFIED:20261129T111454Z
-SEQUENCE:3
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261106
-SUMMARY:ICPC 2027 — Research Track: submission deadline
-DESCRIPTION:Track: Research Track\nDeadline: 23:59 AoE (UTC-12)\nLocation: 
- Dublin\, Ireland\nInfo: https://conf.researchr.org/home/icpc-2027
-URL:https://conf.researchr.org/home/icpc-2027
-END:VEVENT
-BEGIN:VEVENT
 UID:icpc-2027-early-research-achievements-era-r1-abstract@se-conferences
 DTSTAMP:20261129T111454Z
 LAST-MODIFIED:20261129T111454Z
@@ -97,6 +85,21 @@ DTEND;VALUE=DATE:20270117
 SUMMARY:ICPC 2027 — Journal First: submission deadline
 DESCRIPTION:Track: Journal First\nDeadline: 23:59 AoE (UTC-12)\nLocation: D
  ublin\, Ireland\nInfo: https://conf.researchr.org/home/icpc-2027
+URL:https://conf.researchr.org/home/icpc-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:icpc-2027-vaclav-rajlich-early-career-achievement-award-r1-submission@s
+ e-conferences
+DTSTAMP:20261206T111038Z
+LAST-MODIFIED:20261206T111038Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:ICPC 2027 — Vaclav Rajlich Early Career Achievement Award: submis
+ sion deadline
+DESCRIPTION:Track: Vaclav Rajlich Early Career Achievement Award\nDeadline:
+  23:59 AoE (UTC-12)\nLocation: Dublin\, Ireland\nInfo: https://conf.resear
+ chr.org/home/icpc-2027
 URL:https://conf.researchr.org/home/icpc-2027
 END:VEVENT
 END:VCALENDAR

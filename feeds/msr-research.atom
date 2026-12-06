@@ -4,35 +4,14 @@
   <id>https://johan.martinson.phd/conference-deadlines/feeds/msr-research.atom</id>
   <link rel="self" href="https://johan.martinson.phd/conference-deadlines/feeds/msr-research.atom"/>
   <link rel="alternate" href="https://johan.martinson.phd/conference-deadlines/"/>
-  <updated>2026-11-08T09:42:52Z</updated>
+  <updated>2026-12-06T11:10:38Z</updated>
   <entry>
-    <title>2026-11-26 — MSR 2027 — ICPC Early Research Achievements (ERA): submission deadline</title>
-    <id>https://johan.martinson.phd/conference-deadlines/deadline/msr-2027-icpc-early-research-achievements-era-r1-submission@se-conferences/2026-11-26</id>
+    <title>Moved: 2026-12-11 — MSR 2027 — MOBILESoft Research Track: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/msr-2027-mobilesoft-research-track-r1-submission@se-conferences/2026-12-11</id>
     <link href="https://conf.researchr.org/home/icse-2027"/>
-    <updated>2026-10-18T07:33:12Z</updated>
-    <summary type="text">Deadline: 2026-11-26 (23:59 AoE)
-Track: ICPC Early Research Achievements (ERA)
-Deadline: 23:59 AoE (UTC-12)
-Location: May in Dublin, Ireland at the Convention Centre
-Info: https://conf.researchr.org/home/icse-2027</summary>
-  </entry>
-  <entry>
-    <title>2026-11-27 — MSR 2027 — Tutorials and Technical Briefings: abstract deadline</title>
-    <id>https://johan.martinson.phd/conference-deadlines/deadline/msr-2027-tutorials-and-technical-briefings-r1-abstract@se-conferences/2026-11-27</id>
-    <link href="https://conf.researchr.org/home/icse-2027"/>
-    <updated>2026-10-18T07:33:12Z</updated>
-    <summary type="text">Deadline: 2026-11-27 (23:59 AoE)
-Track: Tutorials and Technical Briefings
-Deadline: 23:59 AoE (UTC-12)
-Location: May in Dublin, Ireland at the Convention Centre
-Info: https://conf.researchr.org/home/icse-2027</summary>
-  </entry>
-  <entry>
-    <title>2026-12-04 — MSR 2027 — MOBILESoft Research Track: submission deadline</title>
-    <id>https://johan.martinson.phd/conference-deadlines/deadline/msr-2027-mobilesoft-research-track-r1-submission@se-conferences/2026-12-04</id>
-    <link href="https://conf.researchr.org/home/icse-2027"/>
-    <updated>2026-11-08T09:42:52Z</updated>
-    <summary type="text">Deadline: 2026-12-04 (23:59 AoE)
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Moved from 2026-12-04 to 2026-12-11.
+Deadline: 2026-12-11 (23:59 AoE)
 Track: MOBILESoft Research Track
 Deadline: 23:59 AoE (UTC-12)
 Location: May in Dublin, Ireland at the Convention Centre

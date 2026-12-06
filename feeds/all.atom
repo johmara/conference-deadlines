@@ -4,187 +4,7 @@
   <id>https://johan.martinson.phd/conference-deadlines/feeds/all.atom</id>
   <link rel="self" href="https://johan.martinson.phd/conference-deadlines/feeds/all.atom"/>
   <link rel="alternate" href="https://johan.martinson.phd/conference-deadlines/"/>
-  <updated>2026-11-29T11:14:54Z</updated>
-  <entry>
-    <title>2026-11-23 — ICSE 2027 — CauSE: submission deadline</title>
-    <id>https://johan.martinson.phd/conference-deadlines/deadline/icse-2027-cause-r1-submission@se-conferences/2026-11-23</id>
-    <link href="https://conf.researchr.org/home/icse-2027"/>
-    <updated>2026-10-18T07:33:07Z</updated>
-    <summary type="text">Deadline: 2026-11-23 (23:59 AoE)
-Track: CauSE
-Deadline: 23:59 AoE (UTC-12)
-Location: Dublin, Ireland
-Info: https://conf.researchr.org/home/icse-2027</summary>
-  </entry>
-  <entry>
-    <title>2026-11-23 — ICSE 2027 — IWSiB: submission deadline</title>
-    <id>https://johan.martinson.phd/conference-deadlines/deadline/icse-2027-iwsib-r1-submission@se-conferences/2026-11-23</id>
-    <link href="https://conf.researchr.org/home/icse-2027"/>
-    <updated>2026-10-18T07:33:07Z</updated>
-    <summary type="text">Deadline: 2026-11-23 (23:59 AoE)
-Track: IWSiB
-Deadline: 23:59 AoE (UTC-12)
-Location: Dublin, Ireland
-Info: https://conf.researchr.org/home/icse-2027</summary>
-  </entry>
-  <entry>
-    <title>2026-11-23 — ICSE 2027 — MSR  Awards: submission deadline</title>
-    <id>https://johan.martinson.phd/conference-deadlines/deadline/icse-2027-msr-awards-r1-submission@se-conferences/2026-11-23</id>
-    <link href="https://conf.researchr.org/home/icse-2027"/>
-    <updated>2026-10-18T07:33:07Z</updated>
-    <summary type="text">Deadline: 2026-11-23 (23:59 AoE)
-Track: MSR  Awards
-Deadline: 23:59 AoE (UTC-12)
-Location: Dublin, Ireland
-Info: https://conf.researchr.org/home/icse-2027</summary>
-  </entry>
-  <entry>
-    <title>Moved: 2026-11-23 — ICSE 2027 — SWEBOK: submission deadline</title>
-    <id>https://johan.martinson.phd/conference-deadlines/deadline/icse-2027-swebok-r1-submission@se-conferences/2026-11-23</id>
-    <link href="https://conf.researchr.org/home/icse-2027"/>
-    <updated>2026-11-22T10:30:39Z</updated>
-    <summary type="text">Moved from 2026-11-13 to 2026-11-23.
-Deadline: 2026-11-23 (23:59 AoE)
-Track: SWEBOK
-Deadline: 23:59 AoE (UTC-12)
-Location: Dublin, Ireland
-Info: https://conf.researchr.org/home/icse-2027</summary>
-  </entry>
-  <entry>
-    <title>2026-11-23 — MSR 2027 — CauSE: submission deadline</title>
-    <id>https://johan.martinson.phd/conference-deadlines/deadline/msr-2027-cause-r1-submission@se-conferences/2026-11-23</id>
-    <link href="https://conf.researchr.org/home/icse-2027"/>
-    <updated>2026-10-18T07:33:12Z</updated>
-    <summary type="text">Deadline: 2026-11-23 (23:59 AoE)
-Track: CauSE
-Deadline: 23:59 AoE (UTC-12)
-Location: May in Dublin, Ireland at the Convention Centre
-Info: https://conf.researchr.org/home/icse-2027</summary>
-  </entry>
-  <entry>
-    <title>2026-11-23 — MSR 2027 — IWSiB: submission deadline</title>
-    <id>https://johan.martinson.phd/conference-deadlines/deadline/msr-2027-iwsib-r1-submission@se-conferences/2026-11-23</id>
-    <link href="https://conf.researchr.org/home/icse-2027"/>
-    <updated>2026-10-18T07:33:12Z</updated>
-    <summary type="text">Deadline: 2026-11-23 (23:59 AoE)
-Track: IWSiB
-Deadline: 23:59 AoE (UTC-12)
-Location: May in Dublin, Ireland at the Convention Centre
-Info: https://conf.researchr.org/home/icse-2027</summary>
-  </entry>
-  <entry>
-    <title>2026-11-23 — MSR 2027 — MSR  Awards: submission deadline</title>
-    <id>https://johan.martinson.phd/conference-deadlines/deadline/msr-2027-msr-awards-r1-submission@se-conferences/2026-11-23</id>
-    <link href="https://conf.researchr.org/home/icse-2027"/>
-    <updated>2026-10-18T07:33:12Z</updated>
-    <summary type="text">Deadline: 2026-11-23 (23:59 AoE)
-Track: MSR  Awards
-Deadline: 23:59 AoE (UTC-12)
-Location: May in Dublin, Ireland at the Convention Centre
-Info: https://conf.researchr.org/home/icse-2027</summary>
-  </entry>
-  <entry>
-    <title>Moved: 2026-11-23 — MSR 2027 — SWEBOK: submission deadline</title>
-    <id>https://johan.martinson.phd/conference-deadlines/deadline/msr-2027-swebok-r1-submission@se-conferences/2026-11-23</id>
-    <link href="https://conf.researchr.org/home/icse-2027"/>
-    <updated>2026-11-22T10:30:39Z</updated>
-    <summary type="text">Moved from 2026-11-13 to 2026-11-23.
-Deadline: 2026-11-23 (23:59 AoE)
-Track: SWEBOK
-Deadline: 23:59 AoE (UTC-12)
-Location: May in Dublin, Ireland at the Convention Centre
-Info: https://conf.researchr.org/home/icse-2027</summary>
-  </entry>
-  <entry>
-    <title>New: 2026-11-26 — ICPC 2027 — Early Research Achievements (ERA): submission deadline</title>
-    <id>https://johan.martinson.phd/conference-deadlines/deadline/icpc-2027-early-research-achievements-era-r1-submission@se-conferences/2026-11-26</id>
-    <link href="https://conf.researchr.org/home/icpc-2027"/>
-    <updated>2026-11-29T11:14:54Z</updated>
-    <summary type="text">Deadline: 2026-11-26 (23:59 AoE)
-Track: Early Research Achievements (ERA)
-Deadline: 23:59 AoE (UTC-12)
-Location: Dublin, Ireland
-Info: https://conf.researchr.org/home/icpc-2027</summary>
-  </entry>
-  <entry>
-    <title>New: 2026-11-26 — ICPC 2027 — Tool Demonstration: submission deadline</title>
-    <id>https://johan.martinson.phd/conference-deadlines/deadline/icpc-2027-tool-demonstration-r1-submission@se-conferences/2026-11-26</id>
-    <link href="https://conf.researchr.org/home/icpc-2027"/>
-    <updated>2026-11-29T11:14:54Z</updated>
-    <summary type="text">Deadline: 2026-11-26 (23:59 AoE)
-Track: Tool Demonstration
-Deadline: 23:59 AoE (UTC-12)
-Location: Dublin, Ireland
-Info: https://conf.researchr.org/home/icpc-2027</summary>
-  </entry>
-  <entry>
-    <title>2026-11-26 — ICSE 2027 — ICPC Early Research Achievements (ERA): submission deadline</title>
-    <id>https://johan.martinson.phd/conference-deadlines/deadline/icse-2027-icpc-early-research-achievements-era-r1-submission@se-conferences/2026-11-26</id>
-    <link href="https://conf.researchr.org/home/icse-2027"/>
-    <updated>2026-10-18T07:33:07Z</updated>
-    <summary type="text">Deadline: 2026-11-26 (23:59 AoE)
-Track: ICPC Early Research Achievements (ERA)
-Deadline: 23:59 AoE (UTC-12)
-Location: Dublin, Ireland
-Info: https://conf.researchr.org/home/icse-2027</summary>
-  </entry>
-  <entry>
-    <title>Moved: 2026-11-26 — ICSE 2027 — ICPC Tool Demonstration: submission deadline</title>
-    <id>https://johan.martinson.phd/conference-deadlines/deadline/icse-2027-icpc-tool-demonstration-r1-submission@se-conferences/2026-11-26</id>
-    <link href="https://conf.researchr.org/home/icse-2027"/>
-    <updated>2026-11-22T10:30:39Z</updated>
-    <summary type="text">Moved from 2026-11-19 to 2026-11-26.
-Deadline: 2026-11-26 (23:59 AoE)
-Track: ICPC Tool Demonstration
-Deadline: 23:59 AoE (UTC-12)
-Location: Dublin, Ireland
-Info: https://conf.researchr.org/home/icse-2027</summary>
-  </entry>
-  <entry>
-    <title>2026-11-26 — MSR 2027 — ICPC Early Research Achievements (ERA): submission deadline</title>
-    <id>https://johan.martinson.phd/conference-deadlines/deadline/msr-2027-icpc-early-research-achievements-era-r1-submission@se-conferences/2026-11-26</id>
-    <link href="https://conf.researchr.org/home/icse-2027"/>
-    <updated>2026-10-18T07:33:12Z</updated>
-    <summary type="text">Deadline: 2026-11-26 (23:59 AoE)
-Track: ICPC Early Research Achievements (ERA)
-Deadline: 23:59 AoE (UTC-12)
-Location: May in Dublin, Ireland at the Convention Centre
-Info: https://conf.researchr.org/home/icse-2027</summary>
-  </entry>
-  <entry>
-    <title>Moved: 2026-11-26 — MSR 2027 — ICPC Tool Demonstration: submission deadline</title>
-    <id>https://johan.martinson.phd/conference-deadlines/deadline/msr-2027-icpc-tool-demonstration-r1-submission@se-conferences/2026-11-26</id>
-    <link href="https://conf.researchr.org/home/icse-2027"/>
-    <updated>2026-11-22T10:30:39Z</updated>
-    <summary type="text">Moved from 2026-11-19 to 2026-11-26.
-Deadline: 2026-11-26 (23:59 AoE)
-Track: ICPC Tool Demonstration
-Deadline: 23:59 AoE (UTC-12)
-Location: May in Dublin, Ireland at the Convention Centre
-Info: https://conf.researchr.org/home/icse-2027</summary>
-  </entry>
-  <entry>
-    <title>2026-11-27 — ICSE 2027 — Tutorials and Technical Briefings: abstract deadline</title>
-    <id>https://johan.martinson.phd/conference-deadlines/deadline/icse-2027-tutorials-and-technical-briefings-r1-abstract@se-conferences/2026-11-27</id>
-    <link href="https://conf.researchr.org/home/icse-2027"/>
-    <updated>2026-10-18T07:33:07Z</updated>
-    <summary type="text">Deadline: 2026-11-27 (23:59 AoE)
-Track: Tutorials and Technical Briefings
-Deadline: 23:59 AoE (UTC-12)
-Location: Dublin, Ireland
-Info: https://conf.researchr.org/home/icse-2027</summary>
-  </entry>
-  <entry>
-    <title>2026-11-27 — MSR 2027 — Tutorials and Technical Briefings: abstract deadline</title>
-    <id>https://johan.martinson.phd/conference-deadlines/deadline/msr-2027-tutorials-and-technical-briefings-r1-abstract@se-conferences/2026-11-27</id>
-    <link href="https://conf.researchr.org/home/icse-2027"/>
-    <updated>2026-10-18T07:33:12Z</updated>
-    <summary type="text">Deadline: 2026-11-27 (23:59 AoE)
-Track: Tutorials and Technical Briefings
-Deadline: 23:59 AoE (UTC-12)
-Location: May in Dublin, Ireland at the Convention Centre
-Info: https://conf.researchr.org/home/icse-2027</summary>
-  </entry>
+  <updated>2026-12-06T11:10:38Z</updated>
   <entry>
     <title>2026-12-02 — EASE 2027 — Workshops: submission deadline</title>
     <id>https://johan.martinson.phd/conference-deadlines/deadline/ease-2027-workshops-r1-submission@se-conferences/2026-12-02</id>
@@ -197,23 +17,23 @@ Location: Hanoi, Vietnam
 Info: https://conf.researchr.org/home/ease-2027</summary>
   </entry>
   <entry>
-    <title>2026-12-04 — ICSE 2027 — MOBILESoft Research Track: submission deadline</title>
-    <id>https://johan.martinson.phd/conference-deadlines/deadline/icse-2027-mobilesoft-research-track-r1-submission@se-conferences/2026-12-04</id>
+    <title>New: 2026-12-05 — CAIN 2027 — SEAMS Artifact Track: abstract deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/cain-2027-seams-artifact-track-r1-abstract@se-conferences/2026-12-05</id>
     <link href="https://conf.researchr.org/home/icse-2027"/>
-    <updated>2026-11-08T09:42:52Z</updated>
-    <summary type="text">Deadline: 2026-12-04 (23:59 AoE)
-Track: MOBILESoft Research Track
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2026-12-05 (23:59 AoE)
+Track: SEAMS Artifact Track
 Deadline: 23:59 AoE (UTC-12)
-Location: Dublin, Ireland
+Location: May in Dublin, Ireland at the Convention Centre
 Info: https://conf.researchr.org/home/icse-2027</summary>
   </entry>
   <entry>
-    <title>2026-12-04 — MSR 2027 — MOBILESoft Research Track: submission deadline</title>
-    <id>https://johan.martinson.phd/conference-deadlines/deadline/msr-2027-mobilesoft-research-track-r1-submission@se-conferences/2026-12-04</id>
+    <title>New: 2026-12-05 — FORGE 2027 — SEAMS Artifact Track: abstract deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/forge-2027-seams-artifact-track-r1-abstract@se-conferences/2026-12-05</id>
     <link href="https://conf.researchr.org/home/icse-2027"/>
-    <updated>2026-11-08T09:42:52Z</updated>
-    <summary type="text">Deadline: 2026-12-04 (23:59 AoE)
-Track: MOBILESoft Research Track
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2026-12-05 (23:59 AoE)
+Track: SEAMS Artifact Track
 Deadline: 23:59 AoE (UTC-12)
 Location: May in Dublin, Ireland at the Convention Centre
 Info: https://conf.researchr.org/home/icse-2027</summary>
@@ -243,6 +63,28 @@ Location: May in Dublin, Ireland at the Convention Centre
 Info: https://conf.researchr.org/home/icse-2027</summary>
   </entry>
   <entry>
+    <title>New: 2026-12-07 — CAIN 2027 — SEAMS Artifact Track: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/cain-2027-seams-artifact-track-r1-submission@se-conferences/2026-12-07</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2026-12-07 (23:59 AoE)
+Track: SEAMS Artifact Track
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2026-12-07 — FORGE 2027 — SEAMS Artifact Track: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/forge-2027-seams-artifact-track-r1-submission@se-conferences/2026-12-07</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2026-12-07 (23:59 AoE)
+Track: SEAMS Artifact Track
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
+  </entry>
+  <entry>
     <title>2026-12-07 — ICSE 2027 — SEAMS Artifact Track: submission deadline</title>
     <id>https://johan.martinson.phd/conference-deadlines/deadline/icse-2027-seams-artifact-track-r1-submission@se-conferences/2026-12-07</id>
     <link href="https://conf.researchr.org/home/icse-2027"/>
@@ -265,7 +107,7 @@ Location: May in Dublin, Ireland at the Convention Centre
 Info: https://conf.researchr.org/home/icse-2027</summary>
   </entry>
   <entry>
-    <title>New: 2026-12-08 — SANER 2027 — Journal First Track: submission deadline</title>
+    <title>2026-12-08 — SANER 2027 — Journal First Track: submission deadline</title>
     <id>https://johan.martinson.phd/conference-deadlines/deadline/saner-2027-journal-first-track-r1-submission@se-conferences/2026-12-08</id>
     <link href="https://conf.researchr.org/home/saner-2027"/>
     <updated>2026-11-15T10:09:43Z</updated>
@@ -274,6 +116,50 @@ Track: Journal First Track
 Deadline: 23:59 AoE (UTC-12)
 Location: Richmond, VA, USA
 Info: https://conf.researchr.org/home/saner-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2026-12-11 — CAIN 2027 — ICPC Replications and Negative Results (RENE): abstract deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/cain-2027-icpc-replications-and-negative-results-rene-r1-abstract@se-conferences/2026-12-11</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2026-12-11 (23:59 AoE)
+Track: ICPC Replications and Negative Results (RENE)
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2026-12-11 — CAIN 2027 — MOBILESoft Research Track: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/cain-2027-mobilesoft-research-track-r1-submission@se-conferences/2026-12-11</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2026-12-11 (23:59 AoE)
+Track: MOBILESoft Research Track
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2026-12-11 — FORGE 2027 — ICPC Replications and Negative Results (RENE): abstract deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/forge-2027-icpc-replications-and-negative-results-rene-r1-abstract@se-conferences/2026-12-11</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2026-12-11 (23:59 AoE)
+Track: ICPC Replications and Negative Results (RENE)
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2026-12-11 — FORGE 2027 — MOBILESoft Research Track: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/forge-2027-mobilesoft-research-track-r1-submission@se-conferences/2026-12-11</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2026-12-11 (23:59 AoE)
+Track: MOBILESoft Research Track
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
   </entry>
   <entry>
     <title>New: 2026-12-11 — ICPC 2027 — Replications and Negative Results (RENE): abstract deadline</title>
@@ -298,12 +184,36 @@ Location: Dublin, Ireland
 Info: https://conf.researchr.org/home/icse-2027</summary>
   </entry>
   <entry>
+    <title>Moved: 2026-12-11 — ICSE 2027 — MOBILESoft Research Track: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/icse-2027-mobilesoft-research-track-r1-submission@se-conferences/2026-12-11</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Moved from 2026-12-04 to 2026-12-11.
+Deadline: 2026-12-11 (23:59 AoE)
+Track: MOBILESoft Research Track
+Deadline: 23:59 AoE (UTC-12)
+Location: Dublin, Ireland
+Info: https://conf.researchr.org/home/icse-2027</summary>
+  </entry>
+  <entry>
     <title>2026-12-11 — MSR 2027 — ICPC Replications and Negative Results (RENE): abstract deadline</title>
     <id>https://johan.martinson.phd/conference-deadlines/deadline/msr-2027-icpc-replications-and-negative-results-rene-r1-abstract@se-conferences/2026-12-11</id>
     <link href="https://conf.researchr.org/home/icse-2027"/>
     <updated>2026-10-18T07:33:12Z</updated>
     <summary type="text">Deadline: 2026-12-11 (23:59 AoE)
 Track: ICPC Replications and Negative Results (RENE)
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
+  </entry>
+  <entry>
+    <title>Moved: 2026-12-11 — MSR 2027 — MOBILESoft Research Track: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/msr-2027-mobilesoft-research-track-r1-submission@se-conferences/2026-12-11</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Moved from 2026-12-04 to 2026-12-11.
+Deadline: 2026-12-11 (23:59 AoE)
+Track: MOBILESoft Research Track
 Deadline: 23:59 AoE (UTC-12)
 Location: May in Dublin, Ireland at the Convention Centre
 Info: https://conf.researchr.org/home/icse-2027</summary>
@@ -318,6 +228,72 @@ Track: New and Emerging Ideas
 Deadline: 23:59 AoE (UTC-12)
 Location: Sydney, Australia
 Info: https://conf.researchr.org/home/icsa-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2026-12-18 — CAIN 2027 — ICPC Replications and Negative Results (RENE): submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/cain-2027-icpc-replications-and-negative-results-rene-r1-submission@se-conferences/2026-12-18</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2026-12-18 (23:59 AoE)
+Track: ICPC Replications and Negative Results (RENE)
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2026-12-18 — CAIN 2027 — MSR Industry Track: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/cain-2027-msr-industry-track-r1-submission@se-conferences/2026-12-18</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2026-12-18 (23:59 AoE)
+Track: MSR Industry Track
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2026-12-18 — CAIN 2027 — MSR Mining Challenge: abstract deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/cain-2027-msr-mining-challenge-r1-abstract@se-conferences/2026-12-18</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2026-12-18 (23:59 AoE)
+Track: MSR Mining Challenge
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2026-12-18 — FORGE 2027 — ICPC Replications and Negative Results (RENE): submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/forge-2027-icpc-replications-and-negative-results-rene-r1-submission@se-conferences/2026-12-18</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2026-12-18 (23:59 AoE)
+Track: ICPC Replications and Negative Results (RENE)
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2026-12-18 — FORGE 2027 — MSR Industry Track: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/forge-2027-msr-industry-track-r1-submission@se-conferences/2026-12-18</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2026-12-18 (23:59 AoE)
+Track: MSR Industry Track
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2026-12-18 — FORGE 2027 — MSR Mining Challenge: abstract deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/forge-2027-msr-mining-challenge-r1-abstract@se-conferences/2026-12-18</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2026-12-18 (23:59 AoE)
+Track: MSR Mining Challenge
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
   </entry>
   <entry>
     <title>New: 2026-12-18 — ICPC 2027 — Replications and Negative Results (RENE): submission deadline</title>
@@ -474,6 +450,28 @@ Location: Sydney, Australia
 Info: https://conf.researchr.org/home/icsa-2027</summary>
   </entry>
   <entry>
+    <title>New: 2027-01-05 — CAIN 2027 — SE in the Global South (SEiGS): submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/cain-2027-se-in-the-global-south-seigs-r1-submission@se-conferences/2027-01-05</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-01-05 (23:59 AoE)
+Track: SE in the Global South (SEiGS)
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-01-05 — FORGE 2027 — SE in the Global South (SEiGS): submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/forge-2027-se-in-the-global-south-seigs-r1-submission@se-conferences/2027-01-05</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-01-05 (23:59 AoE)
+Track: SE in the Global South (SEiGS)
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
+  </entry>
+  <entry>
     <title>New: 2027-01-05 — ICSE 2027 — SE in the Global South (SEiGS): submission deadline</title>
     <id>https://johan.martinson.phd/conference-deadlines/deadline/icse-2027-se-in-the-global-south-seigs-r1-submission@se-conferences/2027-01-05</id>
     <link href="https://conf.researchr.org/home/icse-2027"/>
@@ -517,6 +515,28 @@ Deadline: 23:59 AoE (UTC-12)
 Info: https://conf.researchr.org/home/variability-2027</summary>
   </entry>
   <entry>
+    <title>New: 2027-01-08 — CAIN 2027 — Student Volunteers: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/cain-2027-student-volunteers-r1-submission@se-conferences/2027-01-08</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-01-08 (23:59 AoE)
+Track: Student Volunteers
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-01-08 — FORGE 2027 — Student Volunteers: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/forge-2027-student-volunteers-r1-submission@se-conferences/2027-01-08</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-01-08 (23:59 AoE)
+Track: Student Volunteers
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
+  </entry>
+  <entry>
     <title>2027-01-08 — ICSE 2027 — Student Volunteers: submission deadline</title>
     <id>https://johan.martinson.phd/conference-deadlines/deadline/icse-2027-student-volunteers-r1-submission@se-conferences/2027-01-08</id>
     <link href="https://conf.researchr.org/home/icse-2027"/>
@@ -549,15 +569,26 @@ Location: May in Dublin, Ireland at the Convention Centre
 Info: https://conf.researchr.org/home/icse-2027</summary>
   </entry>
   <entry>
-    <title>New: 2027-01-11 — CAIN 2027 — Journal-First Track: submission deadline</title>
-    <id>https://johan.martinson.phd/conference-deadlines/deadline/cain-2027-journal-first-track-r1-submission@se-conferences/2027-01-11</id>
-    <link href="https://conf.researchr.org/home/cain-2027"/>
-    <updated>2026-11-29T11:14:54Z</updated>
+    <title>New: 2027-01-11 — CAIN 2027 — CAIN Journal-First Track: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/cain-2027-cain-journal-first-track-r1-submission@se-conferences/2027-01-11</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
     <summary type="text">Deadline: 2027-01-11 (23:59 AoE)
-Track: Journal-First Track
+Track: CAIN Journal-First Track
 Deadline: 23:59 AoE (UTC-12)
-Location: Dublin, Ireland
-Info: https://conf.researchr.org/home/cain-2027</summary>
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-01-11 — FORGE 2027 — CAIN Journal-First Track: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/forge-2027-cain-journal-first-track-r1-submission@se-conferences/2027-01-11</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-01-11 (23:59 AoE)
+Track: CAIN Journal-First Track
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
   </entry>
   <entry>
     <title>New: 2027-01-11 — ICSE 2027 — CAIN Journal-First Track: submission deadline</title>
@@ -592,6 +623,61 @@ Location: May in Dublin, Ireland at the Convention Centre
 Info: https://conf.researchr.org/home/icse-2027</summary>
   </entry>
   <entry>
+    <title>New: 2027-01-13 — ICST 2027 — Education: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/icst-2027-education-r1-submission@se-conferences/2027-01-13</id>
+    <link href="https://conf.researchr.org/home/icst-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-01-13 (23:59 AoE)
+Track: Education
+Deadline: 23:59 AoE (UTC-12)
+Location: San Sebastian, Basque Country
+Info: https://conf.researchr.org/home/icst-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-01-13 — ICST 2027 — New Ideas and Emerging Results: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/icst-2027-new-ideas-and-emerging-results-r1-submission@se-conferences/2027-01-13</id>
+    <link href="https://conf.researchr.org/home/icst-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-01-13 (23:59 AoE)
+Track: New Ideas and Emerging Results
+Deadline: 23:59 AoE (UTC-12)
+Location: San Sebastian, Basque Country
+Info: https://conf.researchr.org/home/icst-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-01-15 — CAIN 2027 — SEAMS Community Debate: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/cain-2027-seams-community-debate-r1-submission@se-conferences/2027-01-15</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-01-15 (23:59 AoE)
+Track: SEAMS Community Debate
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-01-15 — CAIN 2027 — SEAMS Journal First Track: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/cain-2027-seams-journal-first-track-r1-submission@se-conferences/2027-01-15</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-01-15 (23:59 AoE)
+Track: SEAMS Journal First Track
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-01-15 — CAIN 2027 — TechDebt Journal First: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/cain-2027-techdebt-journal-first-r1-submission@se-conferences/2027-01-15</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-01-15 (23:59 AoE)
+Track: TechDebt Journal First
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
+  </entry>
+  <entry>
     <title>2027-01-15 — EASE 2027 — Research Papers: abstract deadline</title>
     <id>https://johan.martinson.phd/conference-deadlines/deadline/ease-2027-research-papers-r1-abstract@se-conferences/2027-01-15</id>
     <link href="https://conf.researchr.org/home/ease-2027"/>
@@ -601,6 +687,39 @@ Track: Research Papers
 Deadline: 23:59 AoE (UTC-12)
 Location: Hanoi, Vietnam
 Info: https://conf.researchr.org/home/ease-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-01-15 — FORGE 2027 — SEAMS Community Debate: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/forge-2027-seams-community-debate-r1-submission@se-conferences/2027-01-15</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-01-15 (23:59 AoE)
+Track: SEAMS Community Debate
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-01-15 — FORGE 2027 — SEAMS Journal First Track: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/forge-2027-seams-journal-first-track-r1-submission@se-conferences/2027-01-15</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-01-15 (23:59 AoE)
+Track: SEAMS Journal First Track
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-01-15 — FORGE 2027 — TechDebt Journal First: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/forge-2027-techdebt-journal-first-r1-submission@se-conferences/2027-01-15</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-01-15 (23:59 AoE)
+Track: TechDebt Journal First
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
   </entry>
   <entry>
     <title>2027-01-15 — ICSA 2027 — Early Career: submission deadline</title>
@@ -680,6 +799,28 @@ Location: May in Dublin, Ireland at the Convention Centre
 Info: https://conf.researchr.org/home/icse-2027</summary>
   </entry>
   <entry>
+    <title>New: 2027-01-16 — CAIN 2027 — ICPC Journal First: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/cain-2027-icpc-journal-first-r1-submission@se-conferences/2027-01-16</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-01-16 (23:59 AoE)
+Track: ICPC Journal First
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-01-16 — FORGE 2027 — ICPC Journal First: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/forge-2027-icpc-journal-first-r1-submission@se-conferences/2027-01-16</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-01-16 (23:59 AoE)
+Track: ICPC Journal First
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
+  </entry>
+  <entry>
     <title>New: 2027-01-16 — ICPC 2027 — Journal First: submission deadline</title>
     <id>https://johan.martinson.phd/conference-deadlines/deadline/icpc-2027-journal-first-r1-submission@se-conferences/2027-01-16</id>
     <link href="https://conf.researchr.org/home/icpc-2027"/>
@@ -713,6 +854,39 @@ Location: May in Dublin, Ireland at the Convention Centre
 Info: https://conf.researchr.org/home/icse-2027</summary>
   </entry>
   <entry>
+    <title>New: 2027-01-21 — ICST 2027 — Industry: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/icst-2027-industry-r1-submission@se-conferences/2027-01-21</id>
+    <link href="https://conf.researchr.org/home/icst-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-01-21 (23:59 AoE)
+Track: Industry
+Deadline: 23:59 AoE (UTC-12)
+Location: San Sebastian, Basque Country
+Info: https://conf.researchr.org/home/icst-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-01-22 — CAIN 2027 — Artifact Evaluation: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/cain-2027-artifact-evaluation-r1-submission@se-conferences/2027-01-22</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-01-22 (23:59 AoE)
+Track: Artifact Evaluation
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-01-22 — CAIN 2027 — TechDebt Industry Track: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/cain-2027-techdebt-industry-track-r1-submission@se-conferences/2027-01-22</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-01-22 (23:59 AoE)
+Track: TechDebt Industry Track
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
+  </entry>
+  <entry>
     <title>2027-01-22 — EASE 2027 — Research Papers: submission deadline</title>
     <id>https://johan.martinson.phd/conference-deadlines/deadline/ease-2027-research-papers-r1-submission@se-conferences/2027-01-22</id>
     <link href="https://conf.researchr.org/home/ease-2027"/>
@@ -722,6 +896,28 @@ Track: Research Papers
 Deadline: 23:59 AoE (UTC-12)
 Location: Hanoi, Vietnam
 Info: https://conf.researchr.org/home/ease-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-01-22 — FORGE 2027 — Artifact Evaluation: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/forge-2027-artifact-evaluation-r1-submission@se-conferences/2027-01-22</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-01-22 (23:59 AoE)
+Track: Artifact Evaluation
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-01-22 — FORGE 2027 — TechDebt Industry Track: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/forge-2027-techdebt-industry-track-r1-submission@se-conferences/2027-01-22</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-01-22 (23:59 AoE)
+Track: TechDebt Industry Track
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
   </entry>
   <entry>
     <title>2027-01-22 — ICSE 2027 — Artifact Evaluation: submission deadline</title>
@@ -768,15 +964,26 @@ Location: May in Dublin, Ireland at the Convention Centre
 Info: https://conf.researchr.org/home/icse-2027</summary>
   </entry>
   <entry>
-    <title>New: 2027-01-23 — SSBSE 2027 — Industry Papers: submission deadline</title>
-    <id>https://johan.martinson.phd/conference-deadlines/deadline/ssbse-2027-industry-papers-r1-submission@se-conferences/2027-01-23</id>
-    <link href="https://conf.researchr.org/home/fse-2027"/>
-    <updated>2026-11-15T10:09:43Z</updated>
-    <summary type="text">Deadline: 2027-01-23 (23:59 AoE)
-Track: Industry Papers
+    <title>New: 2027-01-26 — CAIN 2027 — Doctoral Symposium: abstract deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/cain-2027-doctoral-symposium-r1-abstract@se-conferences/2027-01-26</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-01-26 (23:59 AoE)
+Track: Doctoral Symposium
 Deadline: 23:59 AoE (UTC-12)
-Location: Shenzhen, China
-Info: https://conf.researchr.org/home/fse-2027</summary>
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-01-26 — FORGE 2027 — Doctoral Symposium: abstract deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/forge-2027-doctoral-symposium-r1-abstract@se-conferences/2027-01-26</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-01-26 (23:59 AoE)
+Track: Doctoral Symposium
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
   </entry>
   <entry>
     <title>2027-01-26 — ICSE 2027 — Doctoral Symposium: abstract deadline</title>
@@ -801,15 +1008,26 @@ Location: May in Dublin, Ireland at the Convention Centre
 Info: https://conf.researchr.org/home/icse-2027</summary>
   </entry>
   <entry>
-    <title>New: 2027-01-26 — SSBSE 2027 — Tool Demonstrations: submission deadline</title>
-    <id>https://johan.martinson.phd/conference-deadlines/deadline/ssbse-2027-tool-demonstrations-r1-submission@se-conferences/2027-01-26</id>
-    <link href="https://conf.researchr.org/home/fse-2027"/>
-    <updated>2026-11-15T10:09:43Z</updated>
-    <summary type="text">Deadline: 2027-01-26 (23:59 AoE)
-Track: Tool Demonstrations
+    <title>New: 2027-01-28 — CAIN 2027 — CHASE Doctoral and Early Career Symposium (DECS): submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/cain-2027-chase-doctoral-and-early-career-symposium-decs-r1-submission@se-conferences/2027-01-28</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-01-28 (23:59 AoE)
+Track: CHASE Doctoral and Early Career Symposium (DECS)
 Deadline: 23:59 AoE (UTC-12)
-Location: Shenzhen, China
-Info: https://conf.researchr.org/home/fse-2027</summary>
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-01-28 — FORGE 2027 — CHASE Doctoral and Early Career Symposium (DECS): submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/forge-2027-chase-doctoral-and-early-career-symposium-decs-r1-submission@se-conferences/2027-01-28</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-01-28 (23:59 AoE)
+Track: CHASE Doctoral and Early Career Symposium (DECS)
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
   </entry>
   <entry>
     <title>2027-01-28 — ICSE 2027 — CHASE Doctoral and Early Career Symposium (DECS): submission deadline</title>
@@ -823,6 +1041,17 @@ Location: Dublin, Ireland
 Info: https://conf.researchr.org/home/icse-2027</summary>
   </entry>
   <entry>
+    <title>New: 2027-01-28 — ICST 2027 — Registered Reports: abstract deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/icst-2027-registered-reports-r1-abstract@se-conferences/2027-01-28</id>
+    <link href="https://conf.researchr.org/home/icst-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-01-28 (23:59 AoE)
+Track: Registered Reports
+Deadline: 23:59 AoE (UTC-12)
+Location: San Sebastian, Basque Country
+Info: https://conf.researchr.org/home/icst-2027</summary>
+  </entry>
+  <entry>
     <title>2027-01-28 — MSR 2027 — CHASE Doctoral and Early Career Symposium (DECS): submission deadline</title>
     <id>https://johan.martinson.phd/conference-deadlines/deadline/msr-2027-chase-doctoral-and-early-career-symposium-decs-r1-submission@se-conferences/2027-01-28</id>
     <link href="https://conf.researchr.org/home/icse-2027"/>
@@ -834,18 +1063,73 @@ Location: May in Dublin, Ireland at the Convention Centre
 Info: https://conf.researchr.org/home/icse-2027</summary>
   </entry>
   <entry>
-    <title>New: 2027-01-29 — SSBSE 2027 — Software Engineering Education: submission deadline</title>
-    <id>https://johan.martinson.phd/conference-deadlines/deadline/ssbse-2027-software-engineering-education-r1-submission@se-conferences/2027-01-29</id>
-    <link href="https://conf.researchr.org/home/fse-2027"/>
-    <updated>2026-11-15T10:09:43Z</updated>
+    <title>New: 2027-01-29 — CAIN 2027 — ICPC Vaclav Rajlich Early Career Achievement Award: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/cain-2027-icpc-vaclav-rajlich-early-career-achievement-award-r1-submission@se-conferences/2027-01-29</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
     <summary type="text">Deadline: 2027-01-29 (23:59 AoE)
-Track: Software Engineering Education
+Track: ICPC Vaclav Rajlich Early Career Achievement Award
 Deadline: 23:59 AoE (UTC-12)
-Location: Shenzhen, China
-Info: https://conf.researchr.org/home/fse-2027</summary>
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
   </entry>
   <entry>
-    <title>New: 2027-01-30 — ICSME 2027 — Workshop and Panel: submission deadline</title>
+    <title>New: 2027-01-29 — FORGE 2027 — ICPC Vaclav Rajlich Early Career Achievement Award: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/forge-2027-icpc-vaclav-rajlich-early-career-achievement-award-r1-submission@se-conferences/2027-01-29</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-01-29 (23:59 AoE)
+Track: ICPC Vaclav Rajlich Early Career Achievement Award
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-01-29 — FSE 2027 — research: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/fse-2027-research-r1-submission@se-conferences/2027-01-29</id>
+    <link href="https://conf.researchr.org/home/secdev-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-01-29 (23:59 AoE)
+Track: research
+Deadline: 23:59 AoE (UTC-12)
+Location: Shenzhen, China Track
+Info: https://conf.researchr.org/home/secdev-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-01-29 — ICPC 2027 — Vaclav Rajlich Early Career Achievement Award: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/icpc-2027-vaclav-rajlich-early-career-achievement-award-r1-submission@se-conferences/2027-01-29</id>
+    <link href="https://conf.researchr.org/home/icpc-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-01-29 (23:59 AoE)
+Track: Vaclav Rajlich Early Career Achievement Award
+Deadline: 23:59 AoE (UTC-12)
+Location: Dublin, Ireland
+Info: https://conf.researchr.org/home/icpc-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-01-29 — ICSE 2027 — ICPC Vaclav Rajlich Early Career Achievement Award: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/icse-2027-icpc-vaclav-rajlich-early-career-achievement-award-r1-submission@se-conferences/2027-01-29</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-01-29 (23:59 AoE)
+Track: ICPC Vaclav Rajlich Early Career Achievement Award
+Deadline: 23:59 AoE (UTC-12)
+Location: Dublin, Ireland
+Info: https://conf.researchr.org/home/icse-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-01-29 — MSR 2027 — ICPC Vaclav Rajlich Early Career Achievement Award: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/msr-2027-icpc-vaclav-rajlich-early-career-achievement-award-r1-submission@se-conferences/2027-01-29</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-01-29 (23:59 AoE)
+Track: ICPC Vaclav Rajlich Early Career Achievement Award
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
+  </entry>
+  <entry>
+    <title>2027-01-30 — ICSME 2027 — Workshop and Panel: submission deadline</title>
     <id>https://johan.martinson.phd/conference-deadlines/deadline/icsme-2027-workshop-and-panel-r1-submission@se-conferences/2027-01-30</id>
     <link href="https://conf.researchr.org/home/icsme-2027"/>
     <updated>2026-11-15T10:09:43Z</updated>
@@ -854,6 +1138,28 @@ Track: Workshop and Panel
 Deadline: 23:59 AoE (UTC-12)
 Location: Dynamic City of Toronto, Canada
 Info: https://conf.researchr.org/home/icsme-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-01-31 — CAIN 2027 — TechDebt Tool Track: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/cain-2027-techdebt-tool-track-r1-submission@se-conferences/2027-01-31</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-01-31 (23:59 AoE)
+Track: TechDebt Tool Track
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-01-31 — FORGE 2027 — TechDebt Tool Track: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/forge-2027-techdebt-tool-track-r1-submission@se-conferences/2027-01-31</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-01-31 (23:59 AoE)
+Track: TechDebt Tool Track
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
   </entry>
   <entry>
     <title>2027-01-31 — ICSE 2027 — TechDebt Tool Track: submission deadline</title>
@@ -878,29 +1184,117 @@ Location: May in Dublin, Ireland at the Convention Centre
 Info: https://conf.researchr.org/home/icse-2027</summary>
   </entry>
   <entry>
-    <title>New: 2027-02-04 — ICST 2027 — ASTA 2027: submission deadline</title>
-    <id>https://johan.martinson.phd/conference-deadlines/deadline/icst-2027-asta-2027-r1-submission@se-conferences/2027-02-04</id>
-    <link href="https://conf.researchr.org/home/asta-2027"/>
-    <updated>2026-11-29T11:14:54Z</updated>
+    <title>New: 2027-02-01 — ICST 2027 — SECUTE: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/icst-2027-secute-r1-submission@se-conferences/2027-02-01</id>
+    <link href="https://conf.researchr.org/home/icst-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-02-01 (23:59 AoE)
+Track: SECUTE
+Deadline: 23:59 AoE (UTC-12)
+Location: San Sebastian, Basque Country
+Info: https://conf.researchr.org/home/icst-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-02-04 — ICST 2027 — A-MOST: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/icst-2027-a-most-r1-submission@se-conferences/2027-02-04</id>
+    <link href="https://conf.researchr.org/home/icst-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
     <summary type="text">Deadline: 2027-02-04 (23:59 AoE)
-Track: ASTA 2027
+Track: A-MOST
 Deadline: 23:59 AoE (UTC-12)
-Location: San Sebastian, Spain
-Info: https://conf.researchr.org/home/asta-2027</summary>
+Location: San Sebastian, Basque Country
+Info: https://conf.researchr.org/home/icst-2027</summary>
   </entry>
   <entry>
-    <title>New: 2027-02-12 — SSBSE 2027 — Ideas, Visions and Reflections: submission deadline</title>
-    <id>https://johan.martinson.phd/conference-deadlines/deadline/ssbse-2027-ideas-visions-and-reflections-r1-submission@se-conferences/2027-02-12</id>
-    <link href="https://conf.researchr.org/home/fse-2027"/>
-    <updated>2026-11-15T10:09:43Z</updated>
+    <title>New: 2027-02-04 — ICST 2027 — ASTA: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/icst-2027-asta-r1-submission@se-conferences/2027-02-04</id>
+    <link href="https://conf.researchr.org/home/icst-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-02-04 (23:59 AoE)
+Track: ASTA
+Deadline: 23:59 AoE (UTC-12)
+Location: San Sebastian, Basque Country
+Info: https://conf.researchr.org/home/icst-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-02-04 — ICST 2027 — CCIW: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/icst-2027-cciw-r1-submission@se-conferences/2027-02-04</id>
+    <link href="https://conf.researchr.org/home/icst-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-02-04 (23:59 AoE)
+Track: CCIW
+Deadline: 23:59 AoE (UTC-12)
+Location: San Sebastian, Basque Country
+Info: https://conf.researchr.org/home/icst-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-02-04 — ICST 2027 — GAMETEST: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/icst-2027-gametest-r1-submission@se-conferences/2027-02-04</id>
+    <link href="https://conf.researchr.org/home/icst-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-02-04 (23:59 AoE)
+Track: GAMETEST
+Deadline: 23:59 AoE (UTC-12)
+Location: San Sebastian, Basque Country
+Info: https://conf.researchr.org/home/icst-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-02-04 — ICST 2027 — ITEQS: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/icst-2027-iteqs-r1-submission@se-conferences/2027-02-04</id>
+    <link href="https://conf.researchr.org/home/icst-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-02-04 (23:59 AoE)
+Track: ITEQS
+Deadline: 23:59 AoE (UTC-12)
+Location: San Sebastian, Basque Country
+Info: https://conf.researchr.org/home/icst-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-02-04 — ICST 2027 — IWCT: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/icst-2027-iwct-r1-submission@se-conferences/2027-02-04</id>
+    <link href="https://conf.researchr.org/home/icst-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-02-04 (23:59 AoE)
+Track: IWCT
+Deadline: 23:59 AoE (UTC-12)
+Location: San Sebastian, Basque Country
+Info: https://conf.researchr.org/home/icst-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-02-04 — ICST 2027 — Registered Reports: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/icst-2027-registered-reports-r1-submission@se-conferences/2027-02-04</id>
+    <link href="https://conf.researchr.org/home/icst-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-02-04 (23:59 AoE)
+Track: Registered Reports
+Deadline: 23:59 AoE (UTC-12)
+Location: San Sebastian, Basque Country
+Info: https://conf.researchr.org/home/icst-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-02-04 — ICST 2027 — SAFE-ML: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/icst-2027-safe-ml-r1-submission@se-conferences/2027-02-04</id>
+    <link href="https://conf.researchr.org/home/icst-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-02-04 (23:59 AoE)
+Track: SAFE-ML
+Deadline: 23:59 AoE (UTC-12)
+Location: San Sebastian, Basque Country
+Info: https://conf.researchr.org/home/icst-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-02-12 — ICST 2027 — Testing Tools and Data Showcase: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/icst-2027-testing-tools-and-data-showcase-r1-submission@se-conferences/2027-02-12</id>
+    <link href="https://conf.researchr.org/home/icst-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
     <summary type="text">Deadline: 2027-02-12 (23:59 AoE)
-Track: Ideas, Visions and Reflections
+Track: Testing Tools and Data Showcase
 Deadline: 23:59 AoE (UTC-12)
-Location: Shenzhen, China
-Info: https://conf.researchr.org/home/fse-2027</summary>
+Location: San Sebastian, Basque Country
+Info: https://conf.researchr.org/home/icst-2027</summary>
   </entry>
   <entry>
-    <title>New: 2027-02-19 — ICSME 2027 — Research Papers Track: abstract deadline</title>
+    <title>2027-02-19 — ICSME 2027 — Research Papers Track: abstract deadline</title>
     <id>https://johan.martinson.phd/conference-deadlines/deadline/icsme-2027-research-papers-track-r1-abstract@se-conferences/2027-02-19</id>
     <link href="https://conf.researchr.org/home/icsme-2027"/>
     <updated>2026-11-15T10:09:43Z</updated>
@@ -944,23 +1338,22 @@ Location: Hanoi, Vietnam
 Info: https://conf.researchr.org/home/ease-2027</summary>
   </entry>
   <entry>
-    <title>New: 2027-02-25 — SSBSE 2027 — Journal-First Paper: submission deadline</title>
-    <id>https://johan.martinson.phd/conference-deadlines/deadline/ssbse-2027-journal-first-paper-r1-submission@se-conferences/2027-02-25</id>
-    <link href="https://conf.researchr.org/home/fse-2027"/>
-    <updated>2026-11-15T10:09:43Z</updated>
+    <title>New: 2027-02-25 — ICST 2027 — Tutorials: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/icst-2027-tutorials-r1-submission@se-conferences/2027-02-25</id>
+    <link href="https://conf.researchr.org/home/icst-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
     <summary type="text">Deadline: 2027-02-25 (23:59 AoE)
-Track: Journal-First Paper
+Track: Tutorials
 Deadline: 23:59 AoE (UTC-12)
-Location: Shenzhen, China
-Info: https://conf.researchr.org/home/fse-2027</summary>
+Location: San Sebastian, Basque Country
+Info: https://conf.researchr.org/home/icst-2027</summary>
   </entry>
   <entry>
-    <title>Moved: 2027-02-26 — ICSME 2027 — Research Papers Track: submission deadline</title>
+    <title>2027-02-26 — ICSME 2027 — Research Papers Track: submission deadline</title>
     <id>https://johan.martinson.phd/conference-deadlines/deadline/icsme-2027-research-papers-track-r1-submission@se-conferences/2027-02-26</id>
     <link href="https://conf.researchr.org/home/icsme-2027"/>
     <updated>2026-11-15T10:09:43Z</updated>
-    <summary type="text">Moved from 2027-03-05 to 2027-02-26.
-Deadline: 2027-02-26 (23:59 AoE)
+    <summary type="text">Deadline: 2027-02-26 (23:59 AoE)
 Track: Research Papers Track
 Deadline: 23:59 AoE (UTC-12)
 Location: Dynamic City of Toronto, Canada
@@ -1022,6 +1415,17 @@ Location: Texas, USA
 Info: https://conf.researchr.org/home/ase-2027</summary>
   </entry>
   <entry>
+    <title>New: 2027-03-05 — ICST 2027 — Journal-First Papers: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/icst-2027-journal-first-papers-r1-submission@se-conferences/2027-03-05</id>
+    <link href="https://conf.researchr.org/home/icst-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-03-05 (23:59 AoE)
+Track: Journal-First Papers
+Deadline: 23:59 AoE (UTC-12)
+Location: San Sebastian, Basque Country
+Info: https://conf.researchr.org/home/icst-2027</summary>
+  </entry>
+  <entry>
     <title>New: 2027-03-06 — EASE 2027 — Journal First: submission deadline</title>
     <id>https://johan.martinson.phd/conference-deadlines/deadline/ease-2027-journal-first-r1-submission@se-conferences/2027-03-06</id>
     <link href="https://conf.researchr.org/home/ease-2027"/>
@@ -1031,6 +1435,17 @@ Track: Journal First
 Deadline: 23:59 AoE (UTC-12)
 Location: Hanoi, Vietnam
 Info: https://conf.researchr.org/home/ease-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-03-06 — ICST 2027 — Posters: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/icst-2027-posters-r1-submission@se-conferences/2027-03-06</id>
+    <link href="https://conf.researchr.org/home/icst-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-03-06 (23:59 AoE)
+Track: Posters
+Deadline: 23:59 AoE (UTC-12)
+Location: San Sebastian, Basque Country
+Info: https://conf.researchr.org/home/icst-2027</summary>
   </entry>
   <entry>
     <title>2027-03-08 — EASE 2027 — Doctoral Symposium: submission deadline</title>
@@ -1088,6 +1503,17 @@ Location: Hanoi, Vietnam
 Info: https://conf.researchr.org/home/ease-2027</summary>
   </entry>
   <entry>
+    <title>New: 2027-03-19 — ICST 2027 — Doctoral Symposium: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/icst-2027-doctoral-symposium-r1-submission@se-conferences/2027-03-19</id>
+    <link href="https://conf.researchr.org/home/icst-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-03-19 (23:59 AoE)
+Track: Doctoral Symposium
+Deadline: 23:59 AoE (UTC-12)
+Location: San Sebastian, Basque Country
+Info: https://conf.researchr.org/home/icst-2027</summary>
+  </entry>
+  <entry>
     <title>New: 2027-03-19 — MODELS 2027 — Research Papers: submission deadline</title>
     <id>https://johan.martinson.phd/conference-deadlines/deadline/models-2027-research-papers-r1-submission@se-conferences/2027-03-19</id>
     <link href="https://conf.researchr.org/home/models-2027"/>
@@ -1097,5 +1523,37 @@ Track: Research Papers
 Deadline: 23:59 AoE (UTC-12)
 Location: Budapest, Hungary
 Info: https://conf.researchr.org/home/models-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-04-09 — ISSRE 2027 — Research Track: abstract deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/issre-2027-research-track-r1-abstract@se-conferences/2027-04-09</id>
+    <link href="https://conf.researchr.org/home/issre-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-04-09 (23:59 AoE)
+Track: Research Track
+Deadline: 23:59 AoE (UTC-12)
+Info: https://conf.researchr.org/home/issre-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-04-16 — ISSRE 2027 — Research Track: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/issre-2027-research-track-r1-submission@se-conferences/2027-04-16</id>
+    <link href="https://conf.researchr.org/home/issre-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Deadline: 2027-04-16 (23:59 AoE)
+Track: Research Track
+Deadline: 23:59 AoE (UTC-12)
+Info: https://conf.researchr.org/home/issre-2027</summary>
+  </entry>
+  <entry>
+    <title>Moved: 2027-05-31 — ICSME 2027 — Posters: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/icsme-2027-posters-r1-submission@se-conferences/2027-05-31</id>
+    <link href="https://conf.researchr.org/home/icsme-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Moved from 2027-06-04 to 2027-05-31.
+Deadline: 2027-05-31 (23:59 AoE)
+Track: Posters
+Deadline: 23:59 AoE (UTC-12)
+Location: Dynamic City of Toronto, Canada
+Info: https://conf.researchr.org/home/icsme-2027</summary>
   </entry>
 </feed>

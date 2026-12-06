@@ -6,4 +6,41 @@ METHOD:PUBLISH
 X-WR-CALNAME:ICST deadlines — Short/NIER
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:icst-2027-new-ideas-and-emerging-results-r1-submission@se-conferences
+DTSTAMP:20261206T111038Z
+LAST-MODIFIED:20261206T111038Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:ICST 2027 — New Ideas and Emerging Results: submission deadline
+DESCRIPTION:Track: New Ideas and Emerging Results\nDeadline: 23:59 AoE (UTC
+ -12)\nLocation: San Sebastian\, Basque Country\nInfo: https://conf.researc
+ hr.org/home/icst-2027
+URL:https://conf.researchr.org/home/icst-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:icst-2027-industry-r1-submission@se-conferences
+DTSTAMP:20261206T111038Z
+LAST-MODIFIED:20261206T111038Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:ICST 2027 — Industry: submission deadline
+DESCRIPTION:Track: Industry\nDeadline: 23:59 AoE (UTC-12)\nLocation: San Se
+ bastian\, Basque Country\nInfo: https://conf.researchr.org/home/icst-2027
+URL:https://conf.researchr.org/home/icst-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:icst-2027-posters-r1-submission@se-conferences
+DTSTAMP:20261206T111038Z
+LAST-MODIFIED:20261206T111038Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:ICST 2027 — Posters: submission deadline
+DESCRIPTION:Track: Posters\nDeadline: 23:59 AoE (UTC-12)\nLocation: San Seb
+ astian\, Basque Country\nInfo: https://conf.researchr.org/home/icst-2027
+URL:https://conf.researchr.org/home/icst-2027
+END:VEVENT
 END:VCALENDAR

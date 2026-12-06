@@ -4,5 +4,17 @@
   <id>https://johan.martinson.phd/conference-deadlines/feeds/icsme-short.atom</id>
   <link rel="self" href="https://johan.martinson.phd/conference-deadlines/feeds/icsme-short.atom"/>
   <link rel="alternate" href="https://johan.martinson.phd/conference-deadlines/"/>
-  <updated>2000-01-01T00:00:00Z</updated>
+  <updated>2026-12-06T11:10:38Z</updated>
+  <entry>
+    <title>Moved: 2027-05-31 — ICSME 2027 — Posters: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/icsme-2027-posters-r1-submission@se-conferences/2027-05-31</id>
+    <link href="https://conf.researchr.org/home/icsme-2027"/>
+    <updated>2026-12-06T11:10:38Z</updated>
+    <summary type="text">Moved from 2027-06-04 to 2027-05-31.
+Deadline: 2027-05-31 (23:59 AoE)
+Track: Posters
+Deadline: 23:59 AoE (UTC-12)
+Location: Dynamic City of Toronto, Canada
+Info: https://conf.researchr.org/home/icsme-2027</summary>
+  </entry>
 </feed>
