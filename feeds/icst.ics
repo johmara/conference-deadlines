@@ -141,6 +141,18 @@ DESCRIPTION:Track: IWCT\nDeadline: 23:59 AoE (UTC-12)\nLocation: San Sebast
 URL:https://conf.researchr.org/home/icst-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:icst-2027-mutation-r1-submission@se-conferences
+DTSTAMP:20261213T165204Z
+LAST-MODIFIED:20261213T165204Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:ICST 2027 — Mutation: submission deadline
+DESCRIPTION:Track: Mutation\nDeadline: 23:59 AoE (UTC-12)\nLocation: San Se
+ bastian\, Basque Country\nInfo: https://conf.researchr.org/home/icst-2027
+URL:https://conf.researchr.org/home/icst-2027
+END:VEVENT
+BEGIN:VEVENT
 UID:icst-2027-registered-reports-r1-submission@se-conferences
 DTSTAMP:20261206T111038Z
 LAST-MODIFIED:20261206T111038Z

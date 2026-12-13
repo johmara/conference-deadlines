@@ -46,6 +46,19 @@ DESCRIPTION:Track: Research Papers Track\nDeadline: 23:59 AoE (UTC-12)\nLoc
 URL:https://conf.researchr.org/home/icsme-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:icsme-2027-registered-reports-r1-submission@se-conferences
+DTSTAMP:20261213T165204Z
+LAST-MODIFIED:20261213T165204Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:ICSME 2027 — Registered Reports: submission deadline
+DESCRIPTION:Track: Registered Reports\nDeadline: 23:59 AoE (UTC-12)\nLocati
+ on: Dynamic City of Toronto\, Canada\nInfo: https://conf.researchr.org/hom
+ e/icsme-2027
+URL:https://conf.researchr.org/home/icsme-2027
+END:VEVENT
+BEGIN:VEVENT
 UID:icsme-2027-posters-r1-submission@se-conferences
 DTSTAMP:20261206T111038Z
 LAST-MODIFIED:20261206T111038Z

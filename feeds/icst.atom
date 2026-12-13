@@ -4,7 +4,7 @@
   <id>https://johan.martinson.phd/conference-deadlines/feeds/icst.atom</id>
   <link rel="self" href="https://johan.martinson.phd/conference-deadlines/feeds/icst.atom"/>
   <link rel="alternate" href="https://johan.martinson.phd/conference-deadlines/"/>
-  <updated>2026-12-06T11:10:38Z</updated>
+  <updated>2026-12-13T16:52:04Z</updated>
   <entry>
     <title>New: 2027-01-13 — ICST 2027 — Education: submission deadline</title>
     <id>https://johan.martinson.phd/conference-deadlines/deadline/icst-2027-education-r1-submission@se-conferences/2027-01-13</id>
@@ -122,6 +122,17 @@ Info: https://conf.researchr.org/home/icst-2027</summary>
     <updated>2026-12-06T11:10:38Z</updated>
     <summary type="text">Deadline: 2027-02-04 (23:59 AoE)
 Track: IWCT
+Deadline: 23:59 AoE (UTC-12)
+Location: San Sebastian, Basque Country
+Info: https://conf.researchr.org/home/icst-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-02-04 — ICST 2027 — Mutation: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/icst-2027-mutation-r1-submission@se-conferences/2027-02-04</id>
+    <link href="https://conf.researchr.org/home/icst-2027"/>
+    <updated>2026-12-13T16:52:04Z</updated>
+    <summary type="text">Deadline: 2027-02-04 (23:59 AoE)
+Track: Mutation
 Deadline: 23:59 AoE (UTC-12)
 Location: San Sebastian, Basque Country
 Info: https://conf.researchr.org/home/icst-2027</summary>

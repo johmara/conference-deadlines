@@ -6,4 +6,28 @@ METHOD:PUBLISH
 X-WR-CALNAME:VARIABILITY deadlines — Research
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:variability-2027-research-papers-r1-abstract@se-conferences
+DTSTAMP:20261213T165204Z
+LAST-MODIFIED:20261213T165204Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:VARIABILITY 2027 — Research Papers: abstract deadline
+DESCRIPTION:Track: Research Papers\nDeadline: 23:59 AoE (UTC-12)\nLocation:
+  Budapest\, Hungary\nInfo: https://conf.researchr.org/home/models-2027
+URL:https://conf.researchr.org/home/models-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:variability-2027-research-papers-r1-submission@se-conferences
+DTSTAMP:20261213T165204Z
+LAST-MODIFIED:20261213T165204Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:VARIABILITY 2027 — Research Papers: submission deadline
+DESCRIPTION:Track: Research Papers\nDeadline: 23:59 AoE (UTC-12)\nLocation:
+  Budapest\, Hungary\nInfo: https://conf.researchr.org/home/models-2027
+URL:https://conf.researchr.org/home/models-2027
+END:VEVENT
 END:VCALENDAR

@@ -7,30 +7,6 @@ X-WR-CALNAME:ICSE deadlines — Short/NIER
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:icse-2027-cain-industry-track-r1-submission@se-conferences
-DTSTAMP:20261018T073307Z
-LAST-MODIFIED:20261018T073307Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261106
-DTEND;VALUE=DATE:20261107
-SUMMARY:ICSE 2027 — CAIN Industry Track: submission deadline
-DESCRIPTION:Track: CAIN Industry Track\nDeadline: 23:59 AoE (UTC-12)\nLocat
- ion: Dublin\, Ireland\nInfo: https://conf.researchr.org/home/icse-2027
-URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
-UID:icse-2027-cain-posters-and-demos-r1-submission@se-conferences
-DTSTAMP:20261018T073307Z
-LAST-MODIFIED:20261018T073307Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261106
-DTEND;VALUE=DATE:20261107
-SUMMARY:ICSE 2027 — CAIN Posters and Demos: submission deadline
-DESCRIPTION:Track: CAIN Posters and Demos\nDeadline: 23:59 AoE (UTC-12)\nLo
- cation: Dublin\, Ireland\nInfo: https://conf.researchr.org/home/icse-2027
-URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
 UID:icse-2027-msr-industry-track-r1-submission@se-conferences
 DTSTAMP:20261018T073307Z
 LAST-MODIFIED:20261018T073307Z

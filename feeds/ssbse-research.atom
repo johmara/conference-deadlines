@@ -4,5 +4,27 @@
   <id>https://johan.martinson.phd/conference-deadlines/feeds/ssbse-research.atom</id>
   <link rel="self" href="https://johan.martinson.phd/conference-deadlines/feeds/ssbse-research.atom"/>
   <link rel="alternate" href="https://johan.martinson.phd/conference-deadlines/"/>
-  <updated>2000-01-01T00:00:00Z</updated>
+  <updated>2026-12-13T16:52:04Z</updated>
+  <entry>
+    <title>New: 2027-01-29 — SSBSE 2027 — SecDev Research Track: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/ssbse-2027-secdev-research-track-r1-submission@se-conferences/2027-01-29</id>
+    <link href="https://conf.researchr.org/home/fse-2027"/>
+    <updated>2026-12-13T16:52:04Z</updated>
+    <summary type="text">Deadline: 2027-01-29 (23:59 AoE)
+Track: SecDev Research Track
+Deadline: 23:59 AoE (UTC-12)
+Location: Shenzhen, China
+Info: https://conf.researchr.org/home/fse-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-02-26 — SSBSE 2027 — AIware Main Track: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/ssbse-2027-aiware-main-track-r1-submission@se-conferences/2027-02-26</id>
+    <link href="https://conf.researchr.org/home/fse-2027"/>
+    <updated>2026-12-13T16:52:04Z</updated>
+    <summary type="text">Deadline: 2027-02-26 (23:59 AoE)
+Track: AIware Main Track
+Deadline: 23:59 AoE (UTC-12)
+Location: Shenzhen, China
+Info: https://conf.researchr.org/home/fse-2027</summary>
+  </entry>
 </feed>

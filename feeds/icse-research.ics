@@ -7,19 +7,6 @@ X-WR-CALNAME:ICSE deadlines — Research
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:icse-2027-formalise-research-track-r1-submission@se-conferences
-DTSTAMP:20261018T073307Z
-LAST-MODIFIED:20261018T073307Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261106
-DTEND;VALUE=DATE:20261107
-SUMMARY:ICSE 2027 — FormaliSE Research Track: submission deadline
-DESCRIPTION:Track: FormaliSE Research Track\nDeadline: 23:59 AoE (UTC-12)\n
- Location: Dublin\, Ireland\nInfo: https://conf.researchr.org/home/icse-202
- 7
-URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
 UID:icse-2027-src-acm-student-research-competition-r1-submission@se-confere
  nces
 DTSTAMP:20261018T073307Z

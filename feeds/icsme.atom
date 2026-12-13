@@ -4,7 +4,7 @@
   <id>https://johan.martinson.phd/conference-deadlines/feeds/icsme.atom</id>
   <link rel="self" href="https://johan.martinson.phd/conference-deadlines/feeds/icsme.atom"/>
   <link rel="alternate" href="https://johan.martinson.phd/conference-deadlines/"/>
-  <updated>2026-12-06T11:10:38Z</updated>
+  <updated>2026-12-13T16:52:04Z</updated>
   <entry>
     <title>2027-01-30 — ICSME 2027 — Workshop and Panel: submission deadline</title>
     <id>https://johan.martinson.phd/conference-deadlines/deadline/icsme-2027-workshop-and-panel-r1-submission@se-conferences/2027-01-30</id>
@@ -39,6 +39,17 @@ Location: Dynamic City of Toronto, Canada
 Info: https://conf.researchr.org/home/icsme-2027</summary>
   </entry>
   <entry>
+    <title>New: 2027-04-28 — ICSME 2027 — Registered Reports: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/icsme-2027-registered-reports-r1-submission@se-conferences/2027-04-28</id>
+    <link href="https://conf.researchr.org/home/icsme-2027"/>
+    <updated>2026-12-13T16:52:04Z</updated>
+    <summary type="text">Deadline: 2027-04-28 (23:59 AoE)
+Track: Registered Reports
+Deadline: 23:59 AoE (UTC-12)
+Location: Dynamic City of Toronto, Canada
+Info: https://conf.researchr.org/home/icsme-2027</summary>
+  </entry>
+  <entry>
     <title>Moved: 2027-05-31 — ICSME 2027 — Posters: submission deadline</title>
     <id>https://johan.martinson.phd/conference-deadlines/deadline/icsme-2027-posters-r1-submission@se-conferences/2027-05-31</id>
     <link href="https://conf.researchr.org/home/icsme-2027"/>
@@ -46,6 +57,17 @@ Info: https://conf.researchr.org/home/icsme-2027</summary>
     <summary type="text">Moved from 2027-06-04 to 2027-05-31.
 Deadline: 2027-05-31 (23:59 AoE)
 Track: Posters
+Deadline: 23:59 AoE (UTC-12)
+Location: Dynamic City of Toronto, Canada
+Info: https://conf.researchr.org/home/icsme-2027</summary>
+  </entry>
+  <entry>
+    <title>2027-06-11 — ICSME 2027 — Student Volunteer: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/icsme-2027-student-volunteer-r1-submission@se-conferences/2027-06-11</id>
+    <link href="https://conf.researchr.org/home/icsme-2027"/>
+    <updated>2026-11-15T10:09:43Z</updated>
+    <summary type="text">Deadline: 2027-06-11 (23:59 AoE)
+Track: Student Volunteer
 Deadline: 23:59 AoE (UTC-12)
 Location: Dynamic City of Toronto, Canada
 Info: https://conf.researchr.org/home/icsme-2027</summary>

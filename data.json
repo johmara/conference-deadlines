@@ -8,7 +8,7 @@
     "conf_end": "2026-03-20",
     "url": "https://conf.researchr.org/home/saner-2026",
     "dates_url": "https://conf.researchr.org/dates/saner-2026",
-    "last_updated": "2026-12-06T11:10:34.770408",
+    "last_updated": "2026-12-13T16:51:58.584342",
     "submission_url": null,
     "tracks": [
       {
@@ -112,7 +112,7 @@
     "conf_end": "2026-04-18",
     "url": "https://conf.researchr.org/home/cain-2026",
     "dates_url": "https://conf.researchr.org/dates/cain-2026",
-    "last_updated": "2026-12-06T11:10:22.807113",
+    "last_updated": "2026-12-13T16:51:44.212904",
     "submission_url": null,
     "tracks": [
       {
@@ -174,14 +174,214 @@
     "location": "Rio de Janeiro, Brazil",
     "conf_start": "2026-04-12",
     "conf_end": "2026-04-18",
-    "url": "https://conf.researchr.org/home/forge-2026",
-    "dates_url": "https://conf.researchr.org/dates/forge-2026",
-    "last_updated": "2026-12-06T11:10:25.367187",
+    "url": "https://conf.researchr.org/home/icse-2026",
+    "dates_url": "https://conf.researchr.org/dates/icse-2026",
+    "last_updated": "2026-12-13T16:51:47.724478",
     "submission_url": null,
     "tracks": [
       {
+        "track_type": "other",
+        "track_name": "MSR Registered Reports",
+        "abstract": "2025-11-14",
+        "submission": "2025-11-21",
+        "notification": "2026-01-31",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "doctoral",
+        "track_name": "CHASE Doctoral and Early Career Symposium (DECS)",
+        "abstract": null,
+        "submission": "2026-01-29",
+        "notification": "2026-02-19",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "CHASE Lightning Talk Track",
+        "abstract": null,
+        "submission": null,
+        "notification": "2026-03-02",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "Journal Ahead Workshop (JAWs)",
+        "abstract": null,
+        "submission": "2026-01-16",
+        "notification": "2026-03-02",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "MSR  Awards",
+        "abstract": null,
+        "submission": "2025-11-24",
+        "notification": "2026-03-02",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "tools",
+        "track_name": "Brazilian SE Showcase",
+        "abstract": null,
+        "submission": "2026-01-23",
+        "notification": "2026-01-30",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "tools",
+        "track_name": "Artifact Evaluation",
+        "abstract": null,
+        "submission": "2026-01-08",
+        "notification": "2026-02-25",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "short",
+        "track_name": "CHASE Voices of the Industry Track",
+        "abstract": null,
+        "submission": "2026-02-02",
+        "notification": "2026-02-06",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "TechDebt Journal First",
+        "abstract": null,
+        "submission": "2026-01-23",
+        "notification": "2026-01-31",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "Student Volunteers",
+        "abstract": null,
+        "submission": "2026-01-09",
+        "notification": "2026-01-30",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
         "track_type": "research",
-        "track_name": "Research Papers",
+        "track_name": "SEAMS Research Track",
+        "abstract": null,
+        "submission": "2025-10-23",
+        "notification": "2025-12-03",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "tools",
+        "track_name": "SEAMS Artifact Track",
+        "abstract": "2025-12-04",
+        "submission": "2025-12-15",
+        "notification": "2026-01-15",
+        "camera_ready": "2026-01-26",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "AI-SQE",
+        "abstract": null,
+        "submission": "2025-10-23",
+        "notification": "2025-11-24",
+        "camera_ready": "2026-01-26",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "MSR Tutorials",
+        "abstract": null,
+        "submission": "2025-12-19",
+        "notification": "2025-12-23",
+        "camera_ready": "2026-01-26",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "AST",
+        "abstract": null,
+        "submission": "2025-11-09",
+        "notification": "2026-01-05",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "research",
+        "track_name": "CAIN Research Track",
+        "abstract": "2025-10-16",
+        "submission": "2025-10-23",
+        "notification": "2026-01-05",
+        "camera_ready": "2026-01-26",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "doctoral",
+        "track_name": "CAIN Doctoral Symposium",
+        "abstract": null,
+        "submission": "2025-11-18",
+        "notification": "2026-01-05",
+        "camera_ready": "2026-01-26",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "CAIN Journal-First Track",
+        "abstract": null,
+        "submission": "2025-11-18",
+        "notification": "2026-01-05",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "AGENT",
+        "abstract": null,
+        "submission": "2025-11-07",
+        "notification": "2025-12-08",
+        "camera_ready": "2026-01-26",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "research",
+        "track_name": "ICPC Early Research Achievements (ERA)",
+        "abstract": "2025-11-10",
+        "submission": "2025-11-17",
+        "notification": "2026-01-12",
+        "camera_ready": "2026-01-26",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "research",
+        "track_name": "FORGE Research Papers",
         "abstract": null,
         "submission": "2025-11-05",
         "notification": "2026-01-05",
@@ -190,11 +390,641 @@
         "rounds": null
       },
       {
+        "track_type": "short",
+        "track_name": "CAIN Industry Track",
+        "abstract": null,
+        "submission": "2025-11-18",
+        "notification": "2026-01-05",
+        "camera_ready": "2026-01-26",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
         "track_type": "other",
-        "track_name": "Data and Benchmarking",
+        "track_name": "FinanSE",
+        "abstract": null,
+        "submission": "2025-10-26",
+        "notification": "2025-11-24",
+        "camera_ready": "2026-01-26",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "SEAMS Journal First Track",
+        "abstract": null,
+        "submission": "2025-12-11",
+        "notification": "2026-01-12",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "NSE",
+        "abstract": null,
+        "submission": "2025-11-10",
+        "notification": "2025-12-08",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "short",
+        "track_name": "CAIN Posters",
+        "abstract": null,
+        "submission": "2025-11-18",
+        "notification": "2026-01-05",
+        "camera_ready": "2026-01-26",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "doctoral",
+        "track_name": "Doctoral Symposium",
+        "abstract": "2026-01-26",
+        "submission": "2025-11-14",
+        "notification": "2025-12-05",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "Workshops",
+        "abstract": null,
+        "submission": "2025-06-23",
+        "notification": "2025-07-28",
+        "camera_ready": "2026-01-26",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "research",
+        "track_name": "TechDebt Technical Papers",
+        "abstract": "2025-10-16",
+        "submission": "2025-10-23",
+        "notification": "2026-01-05",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "research",
+        "track_name": "ICPC Research Track",
+        "abstract": "2025-10-19",
+        "submission": "2025-10-23",
+        "notification": "2026-01-05",
+        "camera_ready": "2026-01-26",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "research",
+        "track_name": "FormaliSE Research Track",
+        "abstract": null,
+        "submission": "2025-11-06",
+        "notification": "2026-01-05",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "FTW",
+        "abstract": null,
+        "submission": "2025-11-10",
+        "notification": "2025-12-08",
+        "camera_ready": "2026-01-26",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "WSESE",
+        "abstract": "2025-10-20",
+        "submission": "2025-10-27",
+        "notification": "2025-12-01",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "DSE",
+        "abstract": null,
+        "submission": "2025-11-03",
+        "notification": "2025-11-28",
+        "camera_ready": "2026-01-26",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "ReCode",
+        "abstract": null,
+        "submission": "2025-11-03",
+        "notification": "2025-12-08",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "BoatSE",
+        "abstract": null,
+        "submission": "2025-10-27",
+        "notification": "2025-12-01",
+        "camera_ready": "2026-01-26",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "SESoS",
+        "abstract": null,
+        "submission": "2025-11-03",
+        "notification": "2025-12-08",
+        "camera_ready": "2026-01-26",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "ICPC Replications and Negative Results (RENE)",
+        "abstract": null,
+        "submission": "2025-12-12",
+        "notification": "2026-01-18",
+        "camera_ready": "2026-01-26",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "research",
+        "track_name": "MOBILESoft Research Track",
+        "abstract": null,
+        "submission": "2025-11-06",
+        "notification": "2026-01-12",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "SEAMS Community Debate",
+        "abstract": null,
+        "submission": "2025-11-06",
+        "notification": "2025-11-13",
+        "camera_ready": "2026-01-26",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "MSR Mining Challenge",
+        "abstract": "2025-12-18",
+        "submission": "2025-08-20",
+        "notification": "2025-08-28",
+        "camera_ready": "2026-01-26",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "short",
+        "track_name": "Posters",
+        "abstract": null,
+        "submission": "2026-01-05",
+        "notification": "2026-01-26",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "Software Architecture BoF",
+        "abstract": null,
+        "submission": "2026-01-09",
+        "notification": null,
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "research",
+        "track_name": "CHASE Research Track",
+        "abstract": "2025-10-16",
+        "submission": "2025-10-23",
+        "notification": "2026-01-05",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "Q-SE",
+        "abstract": null,
+        "submission": "2025-10-27",
+        "notification": "2025-11-24",
+        "camera_ready": "2026-01-26",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "RAISE",
+        "abstract": null,
+        "submission": "2025-11-03",
+        "notification": "2025-11-24",
+        "camera_ready": "2026-01-26",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "GAS",
+        "abstract": null,
+        "submission": "2025-10-26",
+        "notification": "2025-12-08",
+        "camera_ready": "2026-01-26",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "Designing",
+        "abstract": null,
+        "submission": "2025-10-27",
+        "notification": "2025-11-28",
+        "camera_ready": "2026-01-26",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "STATIC",
+        "abstract": null,
+        "submission": "2025-10-31",
+        "notification": "2025-12-01",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "RAIE",
+        "abstract": null,
+        "submission": "2025-11-04",
+        "notification": "2025-12-03",
+        "camera_ready": "2026-01-26",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "IWSiB",
+        "abstract": null,
+        "submission": "2025-11-03",
+        "notification": "2025-12-08",
+        "camera_ready": "2026-01-26",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "Future of Software Engineering",
+        "abstract": null,
+        "submission": null,
+        "notification": "2026-01-18",
+        "camera_ready": "2026-01-26",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "DeepTest",
+        "abstract": null,
+        "submission": "2025-10-27",
+        "notification": "2025-11-24",
+        "camera_ready": "2026-01-26",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "SEiGS",
+        "abstract": null,
+        "submission": "2025-11-03",
+        "notification": "2025-11-26",
+        "camera_ready": "2026-01-26",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "UISE",
+        "abstract": null,
+        "submission": "2025-10-31",
+        "notification": "2025-12-01",
+        "camera_ready": "2026-01-26",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "SVM",
+        "abstract": null,
+        "submission": "2025-10-27",
+        "notification": "2025-12-08",
+        "camera_ready": "2026-01-26",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "SERP4IoT",
+        "abstract": null,
+        "submission": "2025-11-02",
+        "notification": "2025-11-24",
+        "camera_ready": "2026-01-26",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "LArc",
+        "abstract": null,
+        "submission": "2025-11-03",
+        "notification": "2025-12-08",
+        "camera_ready": "2026-01-26",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "MSSiS",
+        "abstract": null,
+        "submission": "2025-11-02",
+        "notification": "2025-12-02",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "research",
+        "track_name": "MSR Technical Papers",
+        "abstract": "2025-10-20",
+        "submission": "2025-10-23",
+        "notification": "2026-01-07",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "SERS",
+        "abstract": "2025-10-24",
+        "submission": null,
+        "notification": "2025-12-03",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "EnCyCriS",
+        "abstract": null,
+        "submission": "2025-11-02",
+        "notification": "2025-11-24",
+        "camera_ready": "2026-01-26",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "WETSEB",
+        "abstract": null,
+        "submission": "2025-11-03",
+        "notification": "2025-12-08",
+        "camera_ready": "2026-01-26",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "tools",
+        "track_name": "MSR Data and Tool Showcase Track",
+        "abstract": "2025-11-05",
+        "submission": "2025-11-10",
+        "notification": "2026-01-05",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "short",
+        "track_name": "MSR Industry Track",
+        "abstract": null,
+        "submission": "2025-12-19",
+        "notification": "2026-01-12",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "FORGE Data and Benchmarking",
         "abstract": null,
         "submission": "2025-11-21",
         "notification": "2025-12-26",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "tools",
+        "track_name": "ICPC Tool Demonstration",
+        "abstract": "2025-12-01",
+        "submission": "2025-12-08",
+        "notification": null,
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "ICPC Journal First",
+        "abstract": null,
+        "submission": "2026-01-16",
+        "notification": "2026-01-23",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "short",
+        "track_name": "TechDebt Industry Track",
+        "abstract": null,
+        "submission": "2026-01-08",
+        "notification": "2026-01-22",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "SWEBOK",
+        "abstract": "2025-11-03",
+        "submission": "2026-01-05",
+        "notification": "2026-01-19",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "MO2RE",
+        "abstract": null,
+        "submission": "2026-01-18",
+        "notification": null,
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "research",
+        "track_name": "Research Track",
+        "abstract": "2025-03-07",
+        "submission": "2025-03-14",
+        "notification": "2025-06-20",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "short",
+        "track_name": "New Ideas and Emerging Results (NIER)",
+        "abstract": null,
+        "submission": "2025-09-29",
+        "notification": "2025-12-01",
+        "camera_ready": "2026-01-12",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "SE In Practice (SEIP)",
+        "abstract": null,
+        "submission": "2025-09-29",
+        "notification": "2025-12-01",
+        "camera_ready": "2026-01-05",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "SE in Society (SEIS)",
+        "abstract": null,
+        "submission": "2025-09-29",
+        "notification": "2025-12-01",
+        "camera_ready": "2026-01-05",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "research",
+        "track_name": "SRC - ACM Student Research Competition",
+        "abstract": null,
+        "submission": "2025-11-14",
+        "notification": "2025-12-17",
+        "camera_ready": "2026-01-05",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "Software Engineering Education and Training (SEET)",
+        "abstract": null,
+        "submission": "2025-09-29",
+        "notification": "2025-12-01",
+        "camera_ready": "2026-01-05",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "tools",
+        "track_name": "Demonstrations",
+        "abstract": null,
+        "submission": "2025-09-29",
+        "notification": "2025-12-01",
+        "camera_ready": "2026-01-05",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "short",
+        "track_name": "Industry Challenge Track",
+        "abstract": null,
+        "submission": "2025-07-17",
+        "notification": "2025-12-22",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "School of Empirical Studies in SE",
+        "abstract": null,
+        "submission": "2025-12-07",
+        "notification": "2025-12-19",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "Journal-first Papers",
+        "abstract": null,
+        "submission": "2025-10-20",
+        "notification": "2025-12-10",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "Student Mentoring Workshop (SMeW)",
+        "abstract": null,
+        "submission": "2025-10-17",
+        "notification": null,
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "research",
+        "track_name": "Tutorials and Technical Briefings",
+        "abstract": "2025-11-25",
+        "submission": "2025-09-29",
+        "notification": "2025-10-20",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "MSR Junior PC",
+        "abstract": null,
+        "submission": "2025-09-07",
+        "notification": null,
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "Shadow PC",
+        "abstract": null,
+        "submission": "2025-07-24",
+        "notification": null,
         "camera_ready": null,
         "submission_url": null,
         "rounds": null
@@ -210,7 +1040,7 @@
     "conf_end": "2026-04-13",
     "url": "https://conf.researchr.org/home/icpc-2026",
     "dates_url": "https://conf.researchr.org/dates/icpc-2026",
-    "last_updated": "2026-12-06T11:10:28.099920",
+    "last_updated": "2026-12-13T16:51:50.528417",
     "submission_url": null,
     "tracks": [
       {
@@ -274,7 +1104,7 @@
     "conf_end": "2026-04-18",
     "url": "https://conf.researchr.org/home/icse-2026",
     "dates_url": "https://conf.researchr.org/dates/icse-2026",
-    "last_updated": "2026-12-06T11:10:29.200984",
+    "last_updated": "2026-12-13T16:51:52.055287",
     "submission_url": "https://icse2026.hotcrp.com",
     "tracks": [
       {
@@ -1138,7 +1968,7 @@
     "conf_end": "2026-04-16",
     "url": "https://conf.researchr.org/home/gpce-2026",
     "dates_url": "https://conf.researchr.org/dates/gpce-2026",
-    "last_updated": "2026-12-06T11:10:27.736141",
+    "last_updated": "2026-12-13T16:51:50.116359",
     "submission_url": "https://gpce26.hotcrp.com/",
     "tracks": [
       {
@@ -1162,7 +1992,7 @@
     "conf_end": "2026-04-14",
     "url": "https://conf.researchr.org/home/msr-2026",
     "dates_url": "https://conf.researchr.org/dates/msr-2026",
-    "last_updated": "2026-12-06T11:10:34.133898",
+    "last_updated": "2026-12-13T16:51:57.817959",
     "submission_url": null,
     "tracks": [
       {
@@ -1256,7 +2086,7 @@
     "conf_end": "2026-05-22",
     "url": "https://conf.researchr.org/home/icst-2026",
     "dates_url": "https://conf.researchr.org/dates/icst-2026",
-    "last_updated": "2026-12-06T11:10:31.821448",
+    "last_updated": "2026-12-13T16:51:54.883221",
     "submission_url": null,
     "tracks": [
       {
@@ -1490,7 +2320,7 @@
     "conf_end": "2026-06-12",
     "url": "https://conf.researchr.org/home/ease-2026",
     "dates_url": "https://conf.researchr.org/dates/ease-2026",
-    "last_updated": "2026-12-06T11:10:23.620928",
+    "last_updated": "2026-12-13T16:51:45.128269",
     "submission_url": null,
     "tracks": [
       {
@@ -1674,7 +2504,7 @@
     "conf_end": "2026-06-26",
     "url": "https://conf.researchr.org/home/icsa-2026",
     "dates_url": "https://conf.researchr.org/dates/icsa-2026",
-    "last_updated": "2026-12-06T11:10:28.669109",
+    "last_updated": "2026-12-13T16:51:51.469193",
     "submission_url": null,
     "tracks": [
       {
@@ -1808,7 +2638,7 @@
     "conf_end": "2026-07-03",
     "url": "https://conf.researchr.org/home/ecoop-2026",
     "dates_url": "https://conf.researchr.org/dates/ecoop-2026",
-    "last_updated": "2026-12-06T11:10:24.364284",
+    "last_updated": "2026-12-13T16:51:45.984596",
     "submission_url": "https://ecoop26.hotcrp.com",
     "tracks": [
       {
@@ -2000,7 +2830,7 @@
     "conf_end": "2026-07-03",
     "url": "https://conf.researchr.org/home/sle-2026",
     "dates_url": "https://conf.researchr.org/dates/sle-2026",
-    "last_updated": "2026-12-06T11:10:36.052880",
+    "last_updated": "2026-12-13T16:51:59.994545",
     "submission_url": "https://sle26.hotcrp.com",
     "tracks": [
       {
@@ -2024,7 +2854,7 @@
     "conf_end": "2026-07-09",
     "url": "https://conf.researchr.org/home/fse-2026",
     "dates_url": "https://conf.researchr.org/dates/fse-2026",
-    "last_updated": "2026-12-06T11:10:25.882323",
+    "last_updated": "2026-12-13T16:51:48.322724",
     "submission_url": "https://fse2026.hotcrp.com",
     "tracks": [
       {
@@ -2277,7 +3107,7 @@
     "conf_end": "2026-07-06",
     "url": "https://conf.researchr.org/home/ssbse-2026",
     "dates_url": "https://conf.researchr.org/dates/ssbse-2026",
-    "last_updated": "2026-12-06T11:10:37.856312",
+    "last_updated": "2026-12-13T16:52:03.079333",
     "submission_url": null,
     "tracks": [
       {
@@ -2331,7 +3161,7 @@
     "conf_end": "2026-09-18",
     "url": "https://conf.researchr.org/home/icsme-2026",
     "dates_url": "https://conf.researchr.org/dates/icsme-2026",
-    "last_updated": "2026-12-06T11:10:30.072570",
+    "last_updated": "2026-12-13T16:51:53.313263",
     "submission_url": null,
     "tracks": [
       {
@@ -2445,7 +3275,7 @@
     "conf_end": "2026-09-15",
     "url": "https://conf.researchr.org/home/scam-2026",
     "dates_url": "https://conf.researchr.org/dates/scam-2026",
-    "last_updated": "2026-12-06T11:10:35.420887",
+    "last_updated": "2026-12-13T16:51:59.415501",
     "submission_url": null,
     "tracks": [
       {
@@ -2479,7 +3309,7 @@
     "conf_end": "2026-10-02",
     "url": "https://conf.researchr.org/home/variability-2026",
     "dates_url": "https://conf.researchr.org/dates/variability-2026",
-    "last_updated": "2026-12-06T11:10:38.474389",
+    "last_updated": "2026-12-13T16:52:03.801216",
     "submission_url": null,
     "tracks": [
       {
@@ -2573,7 +3403,7 @@
     "conf_end": "2026-10-09",
     "url": "https://conf.researchr.org/home/issta-2026",
     "dates_url": "https://conf.researchr.org/dates/issta-2026",
-    "last_updated": "2026-12-06T11:10:32.873230",
+    "last_updated": "2026-12-13T16:51:56.221914",
     "submission_url": "https://issta2026.hotcrp.com",
     "tracks": [
       {
@@ -2877,7 +3707,7 @@
     "conf_end": "2026-10-09",
     "url": "https://conf.researchr.org/home/esem-2026",
     "dates_url": "https://conf.researchr.org/dates/esem-2026",
-    "last_updated": "2026-12-06T11:10:25.095990",
+    "last_updated": "2026-12-13T16:51:47.276749",
     "submission_url": "https://esem2026.hotcrp.com",
     "tracks": [
       {
@@ -2951,7 +3781,7 @@
     "conf_end": "2026-10-09",
     "url": "https://conf.researchr.org/home/models-2026",
     "dates_url": "https://conf.researchr.org/dates/models-2026",
-    "last_updated": "2026-12-06T11:10:33.496918",
+    "last_updated": "2026-12-13T16:51:57.009631",
     "submission_url": null,
     "tracks": [
       {
@@ -3095,7 +3925,7 @@
     "conf_end": "2026-10-09",
     "url": "https://conf.researchr.org/home/splash-2026",
     "dates_url": "https://conf.researchr.org/dates/splash-2026",
-    "last_updated": "2026-12-06T11:10:36.859573",
+    "last_updated": "2026-12-13T16:52:01.199394",
     "submission_url": null,
     "tracks": [
       {
@@ -3399,7 +4229,7 @@
     "conf_end": "2026-10-16",
     "url": "https://conf.researchr.org/home/ase-2026",
     "dates_url": "https://conf.researchr.org/dates/ase-2026",
-    "last_updated": "2026-12-06T11:10:22.215643",
+    "last_updated": "2026-12-13T16:51:43.453258",
     "submission_url": "https://ase26.hotcrp.com",
     "tracks": [
       {
@@ -3737,9 +4567,59 @@
     "conf_end": "2027-03-12",
     "url": "https://conf.researchr.org/home/saner-2027",
     "dates_url": "https://conf.researchr.org/dates/saner-2027",
-    "last_updated": "2026-12-06T11:10:35.082526",
+    "last_updated": "2026-12-13T16:51:59.013101",
     "submission_url": "https://easychair.org/my/conference?conf=saner27",
     "tracks": [
+      {
+        "track_type": "other",
+        "track_name": "Workshops & Tutorials (W&T)",
+        "abstract": "2026-10-19",
+        "submission": "2026-07-27",
+        "notification": "2026-08-03",
+        "camera_ready": "2027-01-05",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "doctoral",
+        "track_name": "Doctoral Symposium Track",
+        "abstract": null,
+        "submission": "2026-12-18",
+        "notification": "2027-01-18",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "Journal First Track",
+        "abstract": null,
+        "submission": "2026-12-08",
+        "notification": "2026-12-22",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "Registered Report (RR) Track",
+        "abstract": "2026-10-30",
+        "submission": null,
+        "notification": "2026-12-24",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "research",
+        "track_name": "Research Track",
+        "abstract": "2026-09-21",
+        "submission": "2026-09-25",
+        "notification": "2026-12-01",
+        "camera_ready": "2027-01-08",
+        "submission_url": null,
+        "rounds": null
+      },
       {
         "track_type": "research",
         "track_name": "Early Research Achievement (ERA) Track",
@@ -3799,56 +4679,6 @@
         "camera_ready": "2027-01-08",
         "submission_url": null,
         "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "Workshops & Tutorials (W&T)",
-        "abstract": "2026-10-19",
-        "submission": "2026-07-27",
-        "notification": "2026-08-03",
-        "camera_ready": "2027-01-05",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "Journal First Track",
-        "abstract": null,
-        "submission": "2026-12-08",
-        "notification": "2026-12-22",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "doctoral",
-        "track_name": "Doctoral Symposium Track",
-        "abstract": null,
-        "submission": "2026-12-18",
-        "notification": "2027-01-18",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "Registered Report (RR) Track",
-        "abstract": "2026-10-30",
-        "submission": null,
-        "notification": "2026-12-24",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "research",
-        "track_name": "Research Track",
-        "abstract": "2026-09-21",
-        "submission": "2026-09-25",
-        "notification": "2026-12-01",
-        "camera_ready": "2027-01-08",
-        "submission_url": null,
-        "rounds": null
       }
     ]
   },
@@ -3861,286 +4691,16 @@
     "conf_end": "2027-05-01",
     "url": "https://conf.researchr.org/home/icse-2027",
     "dates_url": "https://conf.researchr.org/dates/icse-2027",
-    "last_updated": "2026-12-06T11:10:23.219358",
+    "last_updated": "2026-12-13T16:51:44.648432",
     "submission_url": null,
     "tracks": [
-      {
-        "track_type": "tools",
-        "track_name": "SEAMS Artifact Track",
-        "abstract": "2026-12-05",
-        "submission": "2026-12-07",
-        "notification": "2027-01-15",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "doctoral",
-        "track_name": "Doctoral Symposium",
-        "abstract": "2027-01-26",
-        "submission": "2026-11-14",
-        "notification": "2026-12-05",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "EnCyCriS",
-        "abstract": null,
-        "submission": "2026-11-20",
-        "notification": "2026-12-06",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "research",
-        "track_name": "MSR Technical Papers",
-        "abstract": "2026-10-20",
-        "submission": "2026-10-23",
-        "notification": "2026-12-08",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "CASE2Space",
-        "abstract": null,
-        "submission": "2026-11-13",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "WSESE",
-        "abstract": null,
-        "submission": "2026-11-13",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "AGENTVERIFY",
-        "abstract": "2026-11-01",
-        "submission": "2026-11-06",
-        "notification": "2026-12-11",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "CauSE",
-        "abstract": null,
-        "submission": "2026-11-23",
-        "notification": "2026-12-11",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "AMPLIFY",
-        "abstract": null,
-        "submission": "2026-11-13",
-        "notification": "2026-12-11",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "ResponsibleSE",
-        "abstract": null,
-        "submission": "2026-11-20",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "NLBSE",
-        "abstract": null,
-        "submission": "2026-11-20",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "Journal-first Papers",
-        "abstract": null,
-        "submission": "2026-10-30",
-        "notification": "2026-12-11",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "tools",
-        "track_name": "Tool Demonstration and Data Showcase",
-        "abstract": null,
-        "submission": "2026-10-23",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-20",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "SE in Practice (SEIP)",
-        "abstract": null,
-        "submission": "2026-10-23",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-20",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "Workshops",
-        "abstract": null,
-        "submission": "2026-06-12",
-        "notification": "2026-07-24",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "SERP4IoT",
-        "abstract": null,
-        "submission": "2026-11-20",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "SE4ALL",
-        "abstract": null,
-        "submission": "2026-11-20",
-        "notification": "2026-12-11",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "AIPerf",
-        "abstract": null,
-        "submission": "2026-11-13",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
       {
         "track_type": "other",
         "track_name": "HUGS",
         "abstract": null,
         "submission": "2026-11-20",
-        "notification": "2026-12-11",
+        "notification": "2026-12-13",
         "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "SERS",
-        "abstract": null,
-        "submission": "2026-11-19",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "ReCode",
-        "abstract": null,
-        "submission": "2026-11-13",
-        "notification": "2026-12-11",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "UISE",
-        "abstract": null,
-        "submission": "2026-11-18",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "DTwiSE",
-        "abstract": null,
-        "submission": "2026-11-20",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "RAISE",
-        "abstract": null,
-        "submission": "2026-11-20",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "Designing",
-        "abstract": null,
-        "submission": "2026-11-20",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "SWEBOK",
-        "abstract": null,
-        "submission": "2026-11-23",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "ICPC Replications and Negative Results (RENE)",
-        "abstract": "2026-12-11",
-        "submission": "2026-12-18",
-        "notification": null,
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "research",
-        "track_name": "MOBILESoft Research Track",
-        "abstract": null,
-        "submission": "2026-12-11",
-        "notification": "2027-01-08",
-        "camera_ready": null,
         "submission_url": null,
         "rounds": null
       },
@@ -4150,6 +4710,16 @@
         "abstract": null,
         "submission": "2026-11-20",
         "notification": "2026-12-13",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "CASE2Space",
+        "abstract": null,
+        "submission": "2026-11-13",
+        "notification": "2026-12-16",
         "camera_ready": "2027-01-29",
         "submission_url": null,
         "rounds": null
@@ -4175,6 +4745,36 @@
         "rounds": null
       },
       {
+        "track_type": "other",
+        "track_name": "Q-SE",
+        "abstract": null,
+        "submission": "2026-11-13",
+        "notification": "2026-12-18",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "EnCyCriS",
+        "abstract": null,
+        "submission": "2026-11-20",
+        "notification": "2026-12-18",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "SE4ALL",
+        "abstract": null,
+        "submission": "2026-11-20",
+        "notification": "2026-12-18",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
         "track_type": "short",
         "track_name": "Industry Challenge",
         "abstract": null,
@@ -4187,16 +4787,6 @@
       {
         "track_type": "short",
         "track_name": "New Ideas and Emerging Results (NIER)",
-        "abstract": null,
-        "submission": "2026-10-23",
-        "notification": "2026-12-18",
-        "camera_ready": "2027-01-20",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "SE in Society (SEIS)",
         "abstract": null,
         "submission": "2026-10-23",
         "notification": "2026-12-18",
@@ -4226,20 +4816,40 @@
       },
       {
         "track_type": "other",
-        "track_name": "Q-SE",
+        "track_name": "SE in Society (SEIS)",
         "abstract": null,
-        "submission": "2026-11-13",
+        "submission": "2026-10-23",
         "notification": "2026-12-18",
-        "camera_ready": null,
+        "camera_ready": "2027-01-20",
         "submission_url": null,
         "rounds": null
       },
       {
-        "track_type": "research",
-        "track_name": "CHASE Research Track",
-        "abstract": "2026-10-23",
-        "submission": "2026-10-30",
+        "track_type": "other",
+        "track_name": "DTwiSE",
+        "abstract": null,
+        "submission": "2026-11-20",
         "notification": "2026-12-18",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "UISE",
+        "abstract": null,
+        "submission": "2026-11-18",
+        "notification": "2026-12-18",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "ICPC Replications and Negative Results (RENE)",
+        "abstract": "2026-12-11",
+        "submission": "2026-12-18",
+        "notification": null,
         "camera_ready": null,
         "submission_url": null,
         "rounds": null
@@ -4255,12 +4865,32 @@
         "rounds": null
       },
       {
+        "track_type": "research",
+        "track_name": "CHASE Research Track",
+        "abstract": "2026-10-23",
+        "submission": "2026-10-30",
+        "notification": "2026-12-18",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
         "track_type": "short",
         "track_name": "MSR Industry Track",
         "abstract": null,
         "submission": "2026-12-18",
         "notification": "2027-01-11",
         "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "SWEBOK",
+        "abstract": null,
+        "submission": "2026-11-23",
+        "notification": "2026-12-18",
+        "camera_ready": "2027-01-29",
         "submission_url": null,
         "rounds": null
       },
@@ -4315,6 +4945,16 @@
         "rounds": null
       },
       {
+        "track_type": "research",
+        "track_name": "SEAMS Research Track",
+        "abstract": null,
+        "submission": "2026-10-23",
+        "notification": "2026-12-03",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
         "track_type": "tools",
         "track_name": "MSR Data and Tool Showcase Track",
         "abstract": "2026-11-05",
@@ -4326,11 +4966,11 @@
       },
       {
         "track_type": "research",
-        "track_name": "SEAMS Research Track",
-        "abstract": null,
+        "track_name": "MSR Technical Papers",
+        "abstract": "2026-10-20",
         "submission": "2026-10-23",
-        "notification": "2026-12-03",
-        "camera_ready": "2027-01-29",
+        "notification": "2026-12-08",
+        "camera_ready": null,
         "submission_url": null,
         "rounds": null
       },
@@ -4350,6 +4990,16 @@
         "abstract": null,
         "submission": "2027-01-08",
         "notification": "2027-01-29",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "research",
+        "track_name": "MOBILESoft Research Track",
+        "abstract": null,
+        "submission": "2026-12-11",
+        "notification": "2027-01-08",
         "camera_ready": null,
         "submission_url": null,
         "rounds": null
@@ -4396,16 +5046,6 @@
       },
       {
         "track_type": "short",
-        "track_name": "CAIN Posters and Demos",
-        "abstract": null,
-        "submission": "2026-11-06",
-        "notification": "2027-01-11",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "short",
         "track_name": "CAIN Industry Track",
         "abstract": null,
         "submission": "2026-11-06",
@@ -4420,6 +5060,16 @@
         "abstract": null,
         "submission": "2027-01-11",
         "notification": "2027-01-25",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "short",
+        "track_name": "CAIN Posters and Demos",
+        "abstract": null,
+        "submission": "2026-11-06",
+        "notification": "2027-01-11",
         "camera_ready": null,
         "submission_url": null,
         "rounds": null
@@ -4476,16 +5126,6 @@
       },
       {
         "track_type": "other",
-        "track_name": "SEAMS Journal First Track",
-        "abstract": null,
-        "submission": "2027-01-15",
-        "notification": "2027-01-22",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
         "track_name": "SEAMS Community Debate",
         "abstract": null,
         "submission": "2027-01-15",
@@ -4500,6 +5140,26 @@
         "abstract": null,
         "submission": "2027-01-15",
         "notification": "2027-01-24",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "SEAMS Journal First Track",
+        "abstract": null,
+        "submission": "2027-01-15",
+        "notification": "2027-01-22",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "tools",
+        "track_name": "SEAMS Artifact Track",
+        "abstract": "2026-12-05",
+        "submission": "2026-12-07",
+        "notification": "2027-01-15",
         "camera_ready": null,
         "submission_url": null,
         "rounds": null
@@ -4525,6 +5185,26 @@
         "rounds": null
       },
       {
+        "track_type": "other",
+        "track_name": "SE in Practice (SEIP)",
+        "abstract": null,
+        "submission": "2026-10-23",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-20",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "tools",
+        "track_name": "Tool Demonstration and Data Showcase",
+        "abstract": null,
+        "submission": "2026-10-23",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-20",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
         "track_type": "tools",
         "track_name": "Artifact Evaluation",
         "abstract": null,
@@ -4546,6 +5226,16 @@
       },
       {
         "track_type": "doctoral",
+        "track_name": "Doctoral Symposium",
+        "abstract": "2027-01-26",
+        "submission": "2026-11-14",
+        "notification": "2026-12-05",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "doctoral",
         "track_name": "CHASE Doctoral and Early Career Symposium (DECS)",
         "abstract": null,
         "submission": "2027-01-28",
@@ -4556,11 +5246,121 @@
       },
       {
         "track_type": "other",
+        "track_name": "WSESE",
+        "abstract": null,
+        "submission": "2026-11-13",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
         "track_name": "ICPC Vaclav Rajlich Early Career Achievement Award",
         "abstract": null,
         "submission": "2027-01-29",
         "notification": null,
         "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "AGENTVERIFY",
+        "abstract": "2026-11-01",
+        "submission": "2026-11-06",
+        "notification": "2026-12-11",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "ResponsibleSE",
+        "abstract": null,
+        "submission": "2026-11-20",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "NLBSE",
+        "abstract": null,
+        "submission": "2026-11-20",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "Designing",
+        "abstract": null,
+        "submission": "2026-11-20",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "SERP4IoT",
+        "abstract": null,
+        "submission": "2026-11-20",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "Workshops",
+        "abstract": null,
+        "submission": "2026-06-12",
+        "notification": "2026-07-24",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "AIPerf",
+        "abstract": null,
+        "submission": "2026-11-13",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "SERS",
+        "abstract": null,
+        "submission": "2026-11-19",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "ReCode",
+        "abstract": null,
+        "submission": "2026-11-13",
+        "notification": "2026-12-11",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "RAISE",
+        "abstract": null,
+        "submission": "2026-11-20",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-29",
         "submission_url": null,
         "rounds": null
       },
@@ -4580,6 +5380,36 @@
         "abstract": null,
         "submission": "2026-11-23",
         "notification": "2027-03-01",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "CauSE",
+        "abstract": null,
+        "submission": "2026-11-23",
+        "notification": "2026-12-11",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "AMPLIFY",
+        "abstract": null,
+        "submission": "2026-11-13",
+        "notification": "2026-12-11",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "Journal-first Papers",
+        "abstract": null,
+        "submission": "2026-10-30",
+        "notification": "2026-12-11",
         "camera_ready": null,
         "submission_url": null,
         "rounds": null
@@ -4630,291 +5460,55 @@
     "key": "FORGE 2027",
     "year": 2027,
     "full_name": "ACM Intl. Conf. on AI Foundation Models and Software Engineering",
+    "location": "Dublin, Ireland",
+    "conf_start": "2027-04-25",
+    "conf_end": "2027-04-26",
+    "url": "https://conf.researchr.org/home/forge-2027",
+    "dates_url": "https://conf.researchr.org/dates/forge-2027",
+    "last_updated": "2026-12-13T16:51:48.069440",
+    "submission_url": null,
+    "tracks": [
+      {
+        "track_type": "other",
+        "track_name": "Data and Benchmarking Track",
+        "abstract": null,
+        "submission": "2026-11-15",
+        "notification": "2027-01-04",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "research",
+        "track_name": "Research Papers",
+        "abstract": "2026-10-25",
+        "submission": "2026-10-30",
+        "notification": "2027-01-04",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      }
+    ]
+  },
+  {
+    "key": "ICPC 2027",
+    "year": 2027,
+    "full_name": "IEEE/ACM Intl. Conf. on Program Comprehension",
     "location": "May in Dublin, Ireland at the Convention Centre",
     "conf_start": "2027-04-25",
     "conf_end": "2027-05-01",
     "url": "https://conf.researchr.org/home/icse-2027",
     "dates_url": "https://conf.researchr.org/dates/icse-2027",
-    "last_updated": "2026-12-06T11:10:25.698476",
+    "last_updated": "2026-12-13T16:51:51.073285",
     "submission_url": null,
     "tracks": [
-      {
-        "track_type": "tools",
-        "track_name": "SEAMS Artifact Track",
-        "abstract": "2026-12-05",
-        "submission": "2026-12-07",
-        "notification": "2027-01-15",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "doctoral",
-        "track_name": "Doctoral Symposium",
-        "abstract": "2027-01-26",
-        "submission": "2026-11-14",
-        "notification": "2026-12-05",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "EnCyCriS",
-        "abstract": null,
-        "submission": "2026-11-20",
-        "notification": "2026-12-06",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "research",
-        "track_name": "MSR Technical Papers",
-        "abstract": "2026-10-20",
-        "submission": "2026-10-23",
-        "notification": "2026-12-08",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "CASE2Space",
-        "abstract": null,
-        "submission": "2026-11-13",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "WSESE",
-        "abstract": null,
-        "submission": "2026-11-13",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "AGENTVERIFY",
-        "abstract": "2026-11-01",
-        "submission": "2026-11-06",
-        "notification": "2026-12-11",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "CauSE",
-        "abstract": null,
-        "submission": "2026-11-23",
-        "notification": "2026-12-11",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "AMPLIFY",
-        "abstract": null,
-        "submission": "2026-11-13",
-        "notification": "2026-12-11",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "ResponsibleSE",
-        "abstract": null,
-        "submission": "2026-11-20",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "NLBSE",
-        "abstract": null,
-        "submission": "2026-11-20",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "Journal-first Papers",
-        "abstract": null,
-        "submission": "2026-10-30",
-        "notification": "2026-12-11",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "tools",
-        "track_name": "Tool Demonstration and Data Showcase",
-        "abstract": null,
-        "submission": "2026-10-23",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-20",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "SE in Practice (SEIP)",
-        "abstract": null,
-        "submission": "2026-10-23",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-20",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "Workshops",
-        "abstract": null,
-        "submission": "2026-06-12",
-        "notification": "2026-07-24",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "SERP4IoT",
-        "abstract": null,
-        "submission": "2026-11-20",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "SE4ALL",
-        "abstract": null,
-        "submission": "2026-11-20",
-        "notification": "2026-12-11",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "AIPerf",
-        "abstract": null,
-        "submission": "2026-11-13",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
       {
         "track_type": "other",
         "track_name": "HUGS",
         "abstract": null,
         "submission": "2026-11-20",
-        "notification": "2026-12-11",
+        "notification": "2026-12-13",
         "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "SERS",
-        "abstract": null,
-        "submission": "2026-11-19",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "ReCode",
-        "abstract": null,
-        "submission": "2026-11-13",
-        "notification": "2026-12-11",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "UISE",
-        "abstract": null,
-        "submission": "2026-11-18",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "DTwiSE",
-        "abstract": null,
-        "submission": "2026-11-20",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "RAISE",
-        "abstract": null,
-        "submission": "2026-11-20",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "Designing",
-        "abstract": null,
-        "submission": "2026-11-20",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "SWEBOK",
-        "abstract": null,
-        "submission": "2026-11-23",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "ICPC Replications and Negative Results (RENE)",
-        "abstract": "2026-12-11",
-        "submission": "2026-12-18",
-        "notification": null,
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "research",
-        "track_name": "MOBILESoft Research Track",
-        "abstract": null,
-        "submission": "2026-12-11",
-        "notification": "2027-01-08",
-        "camera_ready": null,
         "submission_url": null,
         "rounds": null
       },
@@ -4924,6 +5518,16 @@
         "abstract": null,
         "submission": "2026-11-20",
         "notification": "2026-12-13",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "CASE2Space",
+        "abstract": null,
+        "submission": "2026-11-13",
+        "notification": "2026-12-16",
         "camera_ready": "2027-01-29",
         "submission_url": null,
         "rounds": null
@@ -4949,6 +5553,36 @@
         "rounds": null
       },
       {
+        "track_type": "other",
+        "track_name": "Q-SE",
+        "abstract": null,
+        "submission": "2026-11-13",
+        "notification": "2026-12-18",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "EnCyCriS",
+        "abstract": null,
+        "submission": "2026-11-20",
+        "notification": "2026-12-18",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "SE4ALL",
+        "abstract": null,
+        "submission": "2026-11-20",
+        "notification": "2026-12-18",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
         "track_type": "short",
         "track_name": "Industry Challenge",
         "abstract": null,
@@ -4961,16 +5595,6 @@
       {
         "track_type": "short",
         "track_name": "New Ideas and Emerging Results (NIER)",
-        "abstract": null,
-        "submission": "2026-10-23",
-        "notification": "2026-12-18",
-        "camera_ready": "2027-01-20",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "SE in Society (SEIS)",
         "abstract": null,
         "submission": "2026-10-23",
         "notification": "2026-12-18",
@@ -5000,20 +5624,40 @@
       },
       {
         "track_type": "other",
-        "track_name": "Q-SE",
+        "track_name": "SE in Society (SEIS)",
         "abstract": null,
-        "submission": "2026-11-13",
+        "submission": "2026-10-23",
         "notification": "2026-12-18",
-        "camera_ready": null,
+        "camera_ready": "2027-01-20",
         "submission_url": null,
         "rounds": null
       },
       {
-        "track_type": "research",
-        "track_name": "CHASE Research Track",
-        "abstract": "2026-10-23",
-        "submission": "2026-10-30",
+        "track_type": "other",
+        "track_name": "DTwiSE",
+        "abstract": null,
+        "submission": "2026-11-20",
         "notification": "2026-12-18",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "UISE",
+        "abstract": null,
+        "submission": "2026-11-18",
+        "notification": "2026-12-18",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "ICPC Replications and Negative Results (RENE)",
+        "abstract": "2026-12-11",
+        "submission": "2026-12-18",
+        "notification": null,
         "camera_ready": null,
         "submission_url": null,
         "rounds": null
@@ -5029,12 +5673,32 @@
         "rounds": null
       },
       {
+        "track_type": "research",
+        "track_name": "CHASE Research Track",
+        "abstract": "2026-10-23",
+        "submission": "2026-10-30",
+        "notification": "2026-12-18",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
         "track_type": "short",
         "track_name": "MSR Industry Track",
         "abstract": null,
         "submission": "2026-12-18",
         "notification": "2027-01-11",
         "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "SWEBOK",
+        "abstract": null,
+        "submission": "2026-11-23",
+        "notification": "2026-12-18",
+        "camera_ready": "2027-01-29",
         "submission_url": null,
         "rounds": null
       },
@@ -5089,6 +5753,16 @@
         "rounds": null
       },
       {
+        "track_type": "research",
+        "track_name": "SEAMS Research Track",
+        "abstract": null,
+        "submission": "2026-10-23",
+        "notification": "2026-12-03",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
         "track_type": "tools",
         "track_name": "MSR Data and Tool Showcase Track",
         "abstract": "2026-11-05",
@@ -5100,11 +5774,11 @@
       },
       {
         "track_type": "research",
-        "track_name": "SEAMS Research Track",
-        "abstract": null,
+        "track_name": "MSR Technical Papers",
+        "abstract": "2026-10-20",
         "submission": "2026-10-23",
-        "notification": "2026-12-03",
-        "camera_ready": "2027-01-29",
+        "notification": "2026-12-08",
+        "camera_ready": null,
         "submission_url": null,
         "rounds": null
       },
@@ -5124,6 +5798,16 @@
         "abstract": null,
         "submission": "2027-01-08",
         "notification": "2027-01-29",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "research",
+        "track_name": "MOBILESoft Research Track",
+        "abstract": null,
+        "submission": "2026-12-11",
+        "notification": "2027-01-08",
         "camera_ready": null,
         "submission_url": null,
         "rounds": null
@@ -5170,16 +5854,6 @@
       },
       {
         "track_type": "short",
-        "track_name": "CAIN Posters and Demos",
-        "abstract": null,
-        "submission": "2026-11-06",
-        "notification": "2027-01-11",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "short",
         "track_name": "CAIN Industry Track",
         "abstract": null,
         "submission": "2026-11-06",
@@ -5194,6 +5868,16 @@
         "abstract": null,
         "submission": "2027-01-11",
         "notification": "2027-01-25",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "short",
+        "track_name": "CAIN Posters and Demos",
+        "abstract": null,
+        "submission": "2026-11-06",
+        "notification": "2027-01-11",
         "camera_ready": null,
         "submission_url": null,
         "rounds": null
@@ -5250,16 +5934,6 @@
       },
       {
         "track_type": "other",
-        "track_name": "SEAMS Journal First Track",
-        "abstract": null,
-        "submission": "2027-01-15",
-        "notification": "2027-01-22",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
         "track_name": "SEAMS Community Debate",
         "abstract": null,
         "submission": "2027-01-15",
@@ -5274,6 +5948,26 @@
         "abstract": null,
         "submission": "2027-01-15",
         "notification": "2027-01-24",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "SEAMS Journal First Track",
+        "abstract": null,
+        "submission": "2027-01-15",
+        "notification": "2027-01-22",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "tools",
+        "track_name": "SEAMS Artifact Track",
+        "abstract": "2026-12-05",
+        "submission": "2026-12-07",
+        "notification": "2027-01-15",
         "camera_ready": null,
         "submission_url": null,
         "rounds": null
@@ -5299,6 +5993,26 @@
         "rounds": null
       },
       {
+        "track_type": "other",
+        "track_name": "SE in Practice (SEIP)",
+        "abstract": null,
+        "submission": "2026-10-23",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-20",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "tools",
+        "track_name": "Tool Demonstration and Data Showcase",
+        "abstract": null,
+        "submission": "2026-10-23",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-20",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
         "track_type": "tools",
         "track_name": "Artifact Evaluation",
         "abstract": null,
@@ -5320,6 +6034,16 @@
       },
       {
         "track_type": "doctoral",
+        "track_name": "Doctoral Symposium",
+        "abstract": "2027-01-26",
+        "submission": "2026-11-14",
+        "notification": "2026-12-05",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "doctoral",
         "track_name": "CHASE Doctoral and Early Career Symposium (DECS)",
         "abstract": null,
         "submission": "2027-01-28",
@@ -5330,11 +6054,121 @@
       },
       {
         "track_type": "other",
+        "track_name": "WSESE",
+        "abstract": null,
+        "submission": "2026-11-13",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
         "track_name": "ICPC Vaclav Rajlich Early Career Achievement Award",
         "abstract": null,
         "submission": "2027-01-29",
         "notification": null,
         "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "AGENTVERIFY",
+        "abstract": "2026-11-01",
+        "submission": "2026-11-06",
+        "notification": "2026-12-11",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "ResponsibleSE",
+        "abstract": null,
+        "submission": "2026-11-20",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "NLBSE",
+        "abstract": null,
+        "submission": "2026-11-20",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "Designing",
+        "abstract": null,
+        "submission": "2026-11-20",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "SERP4IoT",
+        "abstract": null,
+        "submission": "2026-11-20",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "Workshops",
+        "abstract": null,
+        "submission": "2026-06-12",
+        "notification": "2026-07-24",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "AIPerf",
+        "abstract": null,
+        "submission": "2026-11-13",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "SERS",
+        "abstract": null,
+        "submission": "2026-11-19",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "ReCode",
+        "abstract": null,
+        "submission": "2026-11-13",
+        "notification": "2026-12-11",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "RAISE",
+        "abstract": null,
+        "submission": "2026-11-20",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-29",
         "submission_url": null,
         "rounds": null
       },
@@ -5354,6 +6188,36 @@
         "abstract": null,
         "submission": "2026-11-23",
         "notification": "2027-03-01",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "CauSE",
+        "abstract": null,
+        "submission": "2026-11-23",
+        "notification": "2026-12-11",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "AMPLIFY",
+        "abstract": null,
+        "submission": "2026-11-13",
+        "notification": "2026-12-11",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "Journal-first Papers",
+        "abstract": null,
+        "submission": "2026-10-30",
+        "notification": "2026-12-11",
         "camera_ready": null,
         "submission_url": null,
         "rounds": null
@@ -5401,80 +6265,6 @@
     ]
   },
   {
-    "key": "ICPC 2027",
-    "year": 2027,
-    "full_name": "IEEE/ACM Intl. Conf. on Program Comprehension",
-    "location": "Dublin, Ireland",
-    "conf_start": "2027-04-25",
-    "conf_end": "2027-04-26",
-    "url": "https://conf.researchr.org/home/icpc-2027",
-    "dates_url": "https://conf.researchr.org/dates/icpc-2027",
-    "last_updated": "2026-12-06T11:10:28.364325",
-    "submission_url": null,
-    "tracks": [
-      {
-        "track_type": "other",
-        "track_name": "Replications and Negative Results (RENE)",
-        "abstract": "2026-12-11",
-        "submission": "2026-12-18",
-        "notification": null,
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "research",
-        "track_name": "Research Track",
-        "abstract": "2026-10-29",
-        "submission": "2026-11-05",
-        "notification": null,
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "research",
-        "track_name": "Early Research Achievements (ERA)",
-        "abstract": "2026-11-19",
-        "submission": "2026-11-26",
-        "notification": "2027-01-14",
-        "camera_ready": "2027-01-28",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "tools",
-        "track_name": "Tool Demonstration",
-        "abstract": null,
-        "submission": "2026-11-26",
-        "notification": null,
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "Journal First",
-        "abstract": null,
-        "submission": "2027-01-16",
-        "notification": null,
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "Vaclav Rajlich Early Career Achievement Award",
-        "abstract": null,
-        "submission": "2027-01-29",
-        "notification": null,
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      }
-    ]
-  },
-  {
     "key": "ICSE 2027",
     "year": 2027,
     "full_name": "IEEE/ACM Intl. Conf. on Software Engineering",
@@ -5483,286 +6273,16 @@
     "conf_end": "2027-05-01",
     "url": "https://conf.researchr.org/home/icse-2027",
     "dates_url": "https://conf.researchr.org/dates/icse-2027",
-    "last_updated": "2026-12-06T11:10:29.382985",
+    "last_updated": "2026-12-13T16:51:52.248498",
     "submission_url": "https://icse2027.hotcrp.com",
     "tracks": [
-      {
-        "track_type": "tools",
-        "track_name": "SEAMS Artifact Track",
-        "abstract": "2026-12-05",
-        "submission": "2026-12-07",
-        "notification": "2027-01-15",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "doctoral",
-        "track_name": "Doctoral Symposium",
-        "abstract": "2027-01-26",
-        "submission": "2026-11-14",
-        "notification": "2026-12-05",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "EnCyCriS",
-        "abstract": null,
-        "submission": "2026-11-20",
-        "notification": "2026-12-06",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "research",
-        "track_name": "MSR Technical Papers",
-        "abstract": "2026-10-20",
-        "submission": "2026-10-23",
-        "notification": "2026-12-08",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "CASE2Space",
-        "abstract": null,
-        "submission": "2026-11-13",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "WSESE",
-        "abstract": null,
-        "submission": "2026-11-13",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "AGENTVERIFY",
-        "abstract": "2026-11-01",
-        "submission": "2026-11-06",
-        "notification": "2026-12-11",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "CauSE",
-        "abstract": null,
-        "submission": "2026-11-23",
-        "notification": "2026-12-11",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "AMPLIFY",
-        "abstract": null,
-        "submission": "2026-11-13",
-        "notification": "2026-12-11",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "ResponsibleSE",
-        "abstract": null,
-        "submission": "2026-11-20",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "NLBSE",
-        "abstract": null,
-        "submission": "2026-11-20",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "Journal-first Papers",
-        "abstract": null,
-        "submission": "2026-10-30",
-        "notification": "2026-12-11",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "tools",
-        "track_name": "Tool Demonstration and Data Showcase",
-        "abstract": null,
-        "submission": "2026-10-23",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-20",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "SE in Practice (SEIP)",
-        "abstract": null,
-        "submission": "2026-10-23",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-20",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "Workshops",
-        "abstract": null,
-        "submission": "2026-06-12",
-        "notification": "2026-07-24",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "SERP4IoT",
-        "abstract": null,
-        "submission": "2026-11-20",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "SE4ALL",
-        "abstract": null,
-        "submission": "2026-11-20",
-        "notification": "2026-12-11",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "AIPerf",
-        "abstract": null,
-        "submission": "2026-11-13",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
       {
         "track_type": "other",
         "track_name": "HUGS",
         "abstract": null,
         "submission": "2026-11-20",
-        "notification": "2026-12-11",
+        "notification": "2026-12-13",
         "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "SERS",
-        "abstract": null,
-        "submission": "2026-11-19",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "ReCode",
-        "abstract": null,
-        "submission": "2026-11-13",
-        "notification": "2026-12-11",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "UISE",
-        "abstract": null,
-        "submission": "2026-11-18",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "DTwiSE",
-        "abstract": null,
-        "submission": "2026-11-20",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "RAISE",
-        "abstract": null,
-        "submission": "2026-11-20",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "Designing",
-        "abstract": null,
-        "submission": "2026-11-20",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "SWEBOK",
-        "abstract": null,
-        "submission": "2026-11-23",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "ICPC Replications and Negative Results (RENE)",
-        "abstract": "2026-12-11",
-        "submission": "2026-12-18",
-        "notification": null,
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "research",
-        "track_name": "MOBILESoft Research Track",
-        "abstract": null,
-        "submission": "2026-12-11",
-        "notification": "2027-01-08",
-        "camera_ready": null,
         "submission_url": null,
         "rounds": null
       },
@@ -5772,6 +6292,16 @@
         "abstract": null,
         "submission": "2026-11-20",
         "notification": "2026-12-13",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "CASE2Space",
+        "abstract": null,
+        "submission": "2026-11-13",
+        "notification": "2026-12-16",
         "camera_ready": "2027-01-29",
         "submission_url": null,
         "rounds": null
@@ -5797,6 +6327,36 @@
         "rounds": null
       },
       {
+        "track_type": "other",
+        "track_name": "Q-SE",
+        "abstract": null,
+        "submission": "2026-11-13",
+        "notification": "2026-12-18",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "EnCyCriS",
+        "abstract": null,
+        "submission": "2026-11-20",
+        "notification": "2026-12-18",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "SE4ALL",
+        "abstract": null,
+        "submission": "2026-11-20",
+        "notification": "2026-12-18",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
         "track_type": "short",
         "track_name": "Industry Challenge",
         "abstract": null,
@@ -5809,16 +6369,6 @@
       {
         "track_type": "short",
         "track_name": "New Ideas and Emerging Results (NIER)",
-        "abstract": null,
-        "submission": "2026-10-23",
-        "notification": "2026-12-18",
-        "camera_ready": "2027-01-20",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "SE in Society (SEIS)",
         "abstract": null,
         "submission": "2026-10-23",
         "notification": "2026-12-18",
@@ -5848,20 +6398,40 @@
       },
       {
         "track_type": "other",
-        "track_name": "Q-SE",
+        "track_name": "SE in Society (SEIS)",
         "abstract": null,
-        "submission": "2026-11-13",
+        "submission": "2026-10-23",
         "notification": "2026-12-18",
-        "camera_ready": null,
+        "camera_ready": "2027-01-20",
         "submission_url": null,
         "rounds": null
       },
       {
-        "track_type": "research",
-        "track_name": "CHASE Research Track",
-        "abstract": "2026-10-23",
-        "submission": "2026-10-30",
+        "track_type": "other",
+        "track_name": "DTwiSE",
+        "abstract": null,
+        "submission": "2026-11-20",
         "notification": "2026-12-18",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "UISE",
+        "abstract": null,
+        "submission": "2026-11-18",
+        "notification": "2026-12-18",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "ICPC Replications and Negative Results (RENE)",
+        "abstract": "2026-12-11",
+        "submission": "2026-12-18",
+        "notification": null,
         "camera_ready": null,
         "submission_url": null,
         "rounds": null
@@ -5877,12 +6447,32 @@
         "rounds": null
       },
       {
+        "track_type": "research",
+        "track_name": "CHASE Research Track",
+        "abstract": "2026-10-23",
+        "submission": "2026-10-30",
+        "notification": "2026-12-18",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
         "track_type": "short",
         "track_name": "MSR Industry Track",
         "abstract": null,
         "submission": "2026-12-18",
         "notification": "2027-01-11",
         "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "SWEBOK",
+        "abstract": null,
+        "submission": "2026-11-23",
+        "notification": "2026-12-18",
+        "camera_ready": "2027-01-29",
         "submission_url": null,
         "rounds": null
       },
@@ -5937,6 +6527,16 @@
         "rounds": null
       },
       {
+        "track_type": "research",
+        "track_name": "SEAMS Research Track",
+        "abstract": null,
+        "submission": "2026-10-23",
+        "notification": "2026-12-03",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
         "track_type": "tools",
         "track_name": "MSR Data and Tool Showcase Track",
         "abstract": "2026-11-05",
@@ -5948,11 +6548,11 @@
       },
       {
         "track_type": "research",
-        "track_name": "SEAMS Research Track",
-        "abstract": null,
+        "track_name": "MSR Technical Papers",
+        "abstract": "2026-10-20",
         "submission": "2026-10-23",
-        "notification": "2026-12-03",
-        "camera_ready": "2027-01-29",
+        "notification": "2026-12-08",
+        "camera_ready": null,
         "submission_url": null,
         "rounds": null
       },
@@ -5972,6 +6572,16 @@
         "abstract": null,
         "submission": "2027-01-08",
         "notification": "2027-01-29",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "research",
+        "track_name": "MOBILESoft Research Track",
+        "abstract": null,
+        "submission": "2026-12-11",
+        "notification": "2027-01-08",
         "camera_ready": null,
         "submission_url": null,
         "rounds": null
@@ -6018,16 +6628,6 @@
       },
       {
         "track_type": "short",
-        "track_name": "CAIN Posters and Demos",
-        "abstract": null,
-        "submission": "2026-11-06",
-        "notification": "2027-01-11",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "short",
         "track_name": "CAIN Industry Track",
         "abstract": null,
         "submission": "2026-11-06",
@@ -6042,6 +6642,16 @@
         "abstract": null,
         "submission": "2027-01-11",
         "notification": "2027-01-25",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "short",
+        "track_name": "CAIN Posters and Demos",
+        "abstract": null,
+        "submission": "2026-11-06",
+        "notification": "2027-01-11",
         "camera_ready": null,
         "submission_url": null,
         "rounds": null
@@ -6098,16 +6708,6 @@
       },
       {
         "track_type": "other",
-        "track_name": "SEAMS Journal First Track",
-        "abstract": null,
-        "submission": "2027-01-15",
-        "notification": "2027-01-22",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
         "track_name": "SEAMS Community Debate",
         "abstract": null,
         "submission": "2027-01-15",
@@ -6122,6 +6722,26 @@
         "abstract": null,
         "submission": "2027-01-15",
         "notification": "2027-01-24",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "SEAMS Journal First Track",
+        "abstract": null,
+        "submission": "2027-01-15",
+        "notification": "2027-01-22",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "tools",
+        "track_name": "SEAMS Artifact Track",
+        "abstract": "2026-12-05",
+        "submission": "2026-12-07",
+        "notification": "2027-01-15",
         "camera_ready": null,
         "submission_url": null,
         "rounds": null
@@ -6147,6 +6767,26 @@
         "rounds": null
       },
       {
+        "track_type": "other",
+        "track_name": "SE in Practice (SEIP)",
+        "abstract": null,
+        "submission": "2026-10-23",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-20",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "tools",
+        "track_name": "Tool Demonstration and Data Showcase",
+        "abstract": null,
+        "submission": "2026-10-23",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-20",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
         "track_type": "tools",
         "track_name": "Artifact Evaluation",
         "abstract": null,
@@ -6168,6 +6808,16 @@
       },
       {
         "track_type": "doctoral",
+        "track_name": "Doctoral Symposium",
+        "abstract": "2027-01-26",
+        "submission": "2026-11-14",
+        "notification": "2026-12-05",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "doctoral",
         "track_name": "CHASE Doctoral and Early Career Symposium (DECS)",
         "abstract": null,
         "submission": "2027-01-28",
@@ -6178,11 +6828,121 @@
       },
       {
         "track_type": "other",
+        "track_name": "WSESE",
+        "abstract": null,
+        "submission": "2026-11-13",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
         "track_name": "ICPC Vaclav Rajlich Early Career Achievement Award",
         "abstract": null,
         "submission": "2027-01-29",
         "notification": null,
         "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "AGENTVERIFY",
+        "abstract": "2026-11-01",
+        "submission": "2026-11-06",
+        "notification": "2026-12-11",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "ResponsibleSE",
+        "abstract": null,
+        "submission": "2026-11-20",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "NLBSE",
+        "abstract": null,
+        "submission": "2026-11-20",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "Designing",
+        "abstract": null,
+        "submission": "2026-11-20",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "SERP4IoT",
+        "abstract": null,
+        "submission": "2026-11-20",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "Workshops",
+        "abstract": null,
+        "submission": "2026-06-12",
+        "notification": "2026-07-24",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "AIPerf",
+        "abstract": null,
+        "submission": "2026-11-13",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "SERS",
+        "abstract": null,
+        "submission": "2026-11-19",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "ReCode",
+        "abstract": null,
+        "submission": "2026-11-13",
+        "notification": "2026-12-11",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "RAISE",
+        "abstract": null,
+        "submission": "2026-11-20",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-29",
         "submission_url": null,
         "rounds": null
       },
@@ -6202,6 +6962,36 @@
         "abstract": null,
         "submission": "2026-11-23",
         "notification": "2027-03-01",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "CauSE",
+        "abstract": null,
+        "submission": "2026-11-23",
+        "notification": "2026-12-11",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "AMPLIFY",
+        "abstract": null,
+        "submission": "2026-11-13",
+        "notification": "2026-12-11",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "Journal-first Papers",
+        "abstract": null,
+        "submission": "2026-10-30",
+        "notification": "2026-12-11",
         "camera_ready": null,
         "submission_url": null,
         "rounds": null
@@ -6257,286 +7047,16 @@
     "conf_end": "2027-05-01",
     "url": "https://conf.researchr.org/home/icse-2027",
     "dates_url": "https://conf.researchr.org/dates/icse-2027",
-    "last_updated": "2026-12-06T11:10:34.466179",
+    "last_updated": "2026-12-13T16:51:58.186777",
     "submission_url": null,
     "tracks": [
-      {
-        "track_type": "tools",
-        "track_name": "SEAMS Artifact Track",
-        "abstract": "2026-12-05",
-        "submission": "2026-12-07",
-        "notification": "2027-01-15",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "doctoral",
-        "track_name": "Doctoral Symposium",
-        "abstract": "2027-01-26",
-        "submission": "2026-11-14",
-        "notification": "2026-12-05",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "EnCyCriS",
-        "abstract": null,
-        "submission": "2026-11-20",
-        "notification": "2026-12-06",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "research",
-        "track_name": "MSR Technical Papers",
-        "abstract": "2026-10-20",
-        "submission": "2026-10-23",
-        "notification": "2026-12-08",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "CASE2Space",
-        "abstract": null,
-        "submission": "2026-11-13",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "WSESE",
-        "abstract": null,
-        "submission": "2026-11-13",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "AGENTVERIFY",
-        "abstract": "2026-11-01",
-        "submission": "2026-11-06",
-        "notification": "2026-12-11",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "CauSE",
-        "abstract": null,
-        "submission": "2026-11-23",
-        "notification": "2026-12-11",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "AMPLIFY",
-        "abstract": null,
-        "submission": "2026-11-13",
-        "notification": "2026-12-11",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "ResponsibleSE",
-        "abstract": null,
-        "submission": "2026-11-20",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "NLBSE",
-        "abstract": null,
-        "submission": "2026-11-20",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "Journal-first Papers",
-        "abstract": null,
-        "submission": "2026-10-30",
-        "notification": "2026-12-11",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "tools",
-        "track_name": "Tool Demonstration and Data Showcase",
-        "abstract": null,
-        "submission": "2026-10-23",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-20",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "SE in Practice (SEIP)",
-        "abstract": null,
-        "submission": "2026-10-23",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-20",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "Workshops",
-        "abstract": null,
-        "submission": "2026-06-12",
-        "notification": "2026-07-24",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "SERP4IoT",
-        "abstract": null,
-        "submission": "2026-11-20",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "SE4ALL",
-        "abstract": null,
-        "submission": "2026-11-20",
-        "notification": "2026-12-11",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "AIPerf",
-        "abstract": null,
-        "submission": "2026-11-13",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
       {
         "track_type": "other",
         "track_name": "HUGS",
         "abstract": null,
         "submission": "2026-11-20",
-        "notification": "2026-12-11",
+        "notification": "2026-12-13",
         "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "SERS",
-        "abstract": null,
-        "submission": "2026-11-19",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "ReCode",
-        "abstract": null,
-        "submission": "2026-11-13",
-        "notification": "2026-12-11",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "UISE",
-        "abstract": null,
-        "submission": "2026-11-18",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "DTwiSE",
-        "abstract": null,
-        "submission": "2026-11-20",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "RAISE",
-        "abstract": null,
-        "submission": "2026-11-20",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "Designing",
-        "abstract": null,
-        "submission": "2026-11-20",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "SWEBOK",
-        "abstract": null,
-        "submission": "2026-11-23",
-        "notification": "2026-12-11",
-        "camera_ready": "2027-01-29",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "ICPC Replications and Negative Results (RENE)",
-        "abstract": "2026-12-11",
-        "submission": "2026-12-18",
-        "notification": null,
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "research",
-        "track_name": "MOBILESoft Research Track",
-        "abstract": null,
-        "submission": "2026-12-11",
-        "notification": "2027-01-08",
-        "camera_ready": null,
         "submission_url": null,
         "rounds": null
       },
@@ -6546,6 +7066,16 @@
         "abstract": null,
         "submission": "2026-11-20",
         "notification": "2026-12-13",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "CASE2Space",
+        "abstract": null,
+        "submission": "2026-11-13",
+        "notification": "2026-12-16",
         "camera_ready": "2027-01-29",
         "submission_url": null,
         "rounds": null
@@ -6571,6 +7101,36 @@
         "rounds": null
       },
       {
+        "track_type": "other",
+        "track_name": "Q-SE",
+        "abstract": null,
+        "submission": "2026-11-13",
+        "notification": "2026-12-18",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "EnCyCriS",
+        "abstract": null,
+        "submission": "2026-11-20",
+        "notification": "2026-12-18",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "SE4ALL",
+        "abstract": null,
+        "submission": "2026-11-20",
+        "notification": "2026-12-18",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
         "track_type": "short",
         "track_name": "Industry Challenge",
         "abstract": null,
@@ -6583,16 +7143,6 @@
       {
         "track_type": "short",
         "track_name": "New Ideas and Emerging Results (NIER)",
-        "abstract": null,
-        "submission": "2026-10-23",
-        "notification": "2026-12-18",
-        "camera_ready": "2027-01-20",
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
-        "track_name": "SE in Society (SEIS)",
         "abstract": null,
         "submission": "2026-10-23",
         "notification": "2026-12-18",
@@ -6622,20 +7172,40 @@
       },
       {
         "track_type": "other",
-        "track_name": "Q-SE",
+        "track_name": "SE in Society (SEIS)",
         "abstract": null,
-        "submission": "2026-11-13",
+        "submission": "2026-10-23",
         "notification": "2026-12-18",
-        "camera_ready": null,
+        "camera_ready": "2027-01-20",
         "submission_url": null,
         "rounds": null
       },
       {
-        "track_type": "research",
-        "track_name": "CHASE Research Track",
-        "abstract": "2026-10-23",
-        "submission": "2026-10-30",
+        "track_type": "other",
+        "track_name": "DTwiSE",
+        "abstract": null,
+        "submission": "2026-11-20",
         "notification": "2026-12-18",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "UISE",
+        "abstract": null,
+        "submission": "2026-11-18",
+        "notification": "2026-12-18",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "ICPC Replications and Negative Results (RENE)",
+        "abstract": "2026-12-11",
+        "submission": "2026-12-18",
+        "notification": null,
         "camera_ready": null,
         "submission_url": null,
         "rounds": null
@@ -6651,12 +7221,32 @@
         "rounds": null
       },
       {
+        "track_type": "research",
+        "track_name": "CHASE Research Track",
+        "abstract": "2026-10-23",
+        "submission": "2026-10-30",
+        "notification": "2026-12-18",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
         "track_type": "short",
         "track_name": "MSR Industry Track",
         "abstract": null,
         "submission": "2026-12-18",
         "notification": "2027-01-11",
         "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "SWEBOK",
+        "abstract": null,
+        "submission": "2026-11-23",
+        "notification": "2026-12-18",
+        "camera_ready": "2027-01-29",
         "submission_url": null,
         "rounds": null
       },
@@ -6711,6 +7301,16 @@
         "rounds": null
       },
       {
+        "track_type": "research",
+        "track_name": "SEAMS Research Track",
+        "abstract": null,
+        "submission": "2026-10-23",
+        "notification": "2026-12-03",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
         "track_type": "tools",
         "track_name": "MSR Data and Tool Showcase Track",
         "abstract": "2026-11-05",
@@ -6722,11 +7322,11 @@
       },
       {
         "track_type": "research",
-        "track_name": "SEAMS Research Track",
-        "abstract": null,
+        "track_name": "MSR Technical Papers",
+        "abstract": "2026-10-20",
         "submission": "2026-10-23",
-        "notification": "2026-12-03",
-        "camera_ready": "2027-01-29",
+        "notification": "2026-12-08",
+        "camera_ready": null,
         "submission_url": null,
         "rounds": null
       },
@@ -6746,6 +7346,16 @@
         "abstract": null,
         "submission": "2027-01-08",
         "notification": "2027-01-29",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "research",
+        "track_name": "MOBILESoft Research Track",
+        "abstract": null,
+        "submission": "2026-12-11",
+        "notification": "2027-01-08",
         "camera_ready": null,
         "submission_url": null,
         "rounds": null
@@ -6792,16 +7402,6 @@
       },
       {
         "track_type": "short",
-        "track_name": "CAIN Posters and Demos",
-        "abstract": null,
-        "submission": "2026-11-06",
-        "notification": "2027-01-11",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "short",
         "track_name": "CAIN Industry Track",
         "abstract": null,
         "submission": "2026-11-06",
@@ -6816,6 +7416,16 @@
         "abstract": null,
         "submission": "2027-01-11",
         "notification": "2027-01-25",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "short",
+        "track_name": "CAIN Posters and Demos",
+        "abstract": null,
+        "submission": "2026-11-06",
+        "notification": "2027-01-11",
         "camera_ready": null,
         "submission_url": null,
         "rounds": null
@@ -6872,16 +7482,6 @@
       },
       {
         "track_type": "other",
-        "track_name": "SEAMS Journal First Track",
-        "abstract": null,
-        "submission": "2027-01-15",
-        "notification": "2027-01-22",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
-      {
-        "track_type": "other",
         "track_name": "SEAMS Community Debate",
         "abstract": null,
         "submission": "2027-01-15",
@@ -6896,6 +7496,26 @@
         "abstract": null,
         "submission": "2027-01-15",
         "notification": "2027-01-24",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "SEAMS Journal First Track",
+        "abstract": null,
+        "submission": "2027-01-15",
+        "notification": "2027-01-22",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "tools",
+        "track_name": "SEAMS Artifact Track",
+        "abstract": "2026-12-05",
+        "submission": "2026-12-07",
+        "notification": "2027-01-15",
         "camera_ready": null,
         "submission_url": null,
         "rounds": null
@@ -6921,6 +7541,26 @@
         "rounds": null
       },
       {
+        "track_type": "other",
+        "track_name": "SE in Practice (SEIP)",
+        "abstract": null,
+        "submission": "2026-10-23",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-20",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "tools",
+        "track_name": "Tool Demonstration and Data Showcase",
+        "abstract": null,
+        "submission": "2026-10-23",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-20",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
         "track_type": "tools",
         "track_name": "Artifact Evaluation",
         "abstract": null,
@@ -6942,6 +7582,16 @@
       },
       {
         "track_type": "doctoral",
+        "track_name": "Doctoral Symposium",
+        "abstract": "2027-01-26",
+        "submission": "2026-11-14",
+        "notification": "2026-12-05",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "doctoral",
         "track_name": "CHASE Doctoral and Early Career Symposium (DECS)",
         "abstract": null,
         "submission": "2027-01-28",
@@ -6952,11 +7602,121 @@
       },
       {
         "track_type": "other",
+        "track_name": "WSESE",
+        "abstract": null,
+        "submission": "2026-11-13",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
         "track_name": "ICPC Vaclav Rajlich Early Career Achievement Award",
         "abstract": null,
         "submission": "2027-01-29",
         "notification": null,
         "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "AGENTVERIFY",
+        "abstract": "2026-11-01",
+        "submission": "2026-11-06",
+        "notification": "2026-12-11",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "ResponsibleSE",
+        "abstract": null,
+        "submission": "2026-11-20",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "NLBSE",
+        "abstract": null,
+        "submission": "2026-11-20",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "Designing",
+        "abstract": null,
+        "submission": "2026-11-20",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "SERP4IoT",
+        "abstract": null,
+        "submission": "2026-11-20",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "Workshops",
+        "abstract": null,
+        "submission": "2026-06-12",
+        "notification": "2026-07-24",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "AIPerf",
+        "abstract": null,
+        "submission": "2026-11-13",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "SERS",
+        "abstract": null,
+        "submission": "2026-11-19",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-29",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "ReCode",
+        "abstract": null,
+        "submission": "2026-11-13",
+        "notification": "2026-12-11",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "RAISE",
+        "abstract": null,
+        "submission": "2026-11-20",
+        "notification": "2026-12-11",
+        "camera_ready": "2027-01-29",
         "submission_url": null,
         "rounds": null
       },
@@ -6976,6 +7736,36 @@
         "abstract": null,
         "submission": "2026-11-23",
         "notification": "2027-03-01",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "CauSE",
+        "abstract": null,
+        "submission": "2026-11-23",
+        "notification": "2026-12-11",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "AMPLIFY",
+        "abstract": null,
+        "submission": "2026-11-13",
+        "notification": "2026-12-11",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "Journal-first Papers",
+        "abstract": null,
+        "submission": "2026-10-30",
+        "notification": "2026-12-11",
         "camera_ready": null,
         "submission_url": null,
         "rounds": null
@@ -7031,7 +7821,7 @@
     "conf_end": "2027-05-21",
     "url": "https://conf.researchr.org/home/icst-2027",
     "dates_url": "https://conf.researchr.org/dates/icst-2027",
-    "last_updated": "2026-12-06T11:10:32.150763",
+    "last_updated": "2026-12-13T16:51:55.299152",
     "submission_url": null,
     "tracks": [
       {
@@ -7175,6 +7965,16 @@
         "rounds": null
       },
       {
+        "track_type": "other",
+        "track_name": "Mutation",
+        "abstract": null,
+        "submission": "2027-02-04",
+        "notification": "2027-03-04",
+        "camera_ready": "2027-03-18",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
         "track_type": "tools",
         "track_name": "Testing Tools and Data Showcase",
         "abstract": null,
@@ -7230,7 +8030,7 @@
         "abstract": null,
         "submission": "2027-03-19",
         "notification": "2027-04-02",
-        "camera_ready": null,
+        "camera_ready": "2027-04-09",
         "submission_url": null,
         "rounds": null
       },
@@ -7255,7 +8055,7 @@
     "conf_end": "2027-05-21",
     "url": "https://conf.researchr.org/home/models-2027",
     "dates_url": "https://conf.researchr.org/dates/models-2027",
-    "last_updated": "2026-12-06T11:10:33.799216",
+    "last_updated": "2026-12-13T16:51:57.401483",
     "submission_url": null,
     "tracks": [
       {
@@ -7281,24 +8081,34 @@
     ]
   },
   {
-    "key": "SPLASH 2027",
+    "key": "VARIABILITY 2027",
     "year": 2027,
-    "full_name": "ACM SIGPLAN Conf. on Systems, Programming, Languages and Applications (incl. OOPSLA)",
-    "location": null,
-    "conf_start": "2027-06-11",
-    "conf_end": "2027-06-11",
-    "url": "https://conf.researchr.org/home/mplr-2027",
-    "dates_url": "https://conf.researchr.org/dates/mplr-2027",
-    "last_updated": "2026-12-06T11:10:37.510158",
-    "submission_url": "https://mplr26.hotcrp.com",
+    "full_name": "Intl. Conf. on Software and Systems Variability (SPLC/VaMoS/ICSR)",
+    "location": "Budapest, Hungary",
+    "conf_start": "2027-05-19",
+    "conf_end": "2027-05-21",
+    "url": "https://conf.researchr.org/home/models-2027",
+    "dates_url": "https://conf.researchr.org/dates/models-2027",
+    "last_updated": "2026-12-13T16:52:04.125688",
+    "submission_url": null,
     "tracks": [
       {
         "track_type": "other",
-        "track_name": "MPLR 2027",
+        "track_name": "VARIABILITY Call for Papers",
         "abstract": null,
-        "submission": "2027-06-11",
-        "notification": null,
+        "submission": "2027-01-07",
+        "notification": "2027-03-01",
         "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "research",
+        "track_name": "Research Papers",
+        "abstract": "2027-03-12",
+        "submission": "2027-03-19",
+        "notification": "2027-06-11",
+        "camera_ready": "2027-07-26",
         "submission_url": null,
         "rounds": null
       }
@@ -7313,19 +8123,9 @@
     "conf_end": "2027-06-18",
     "url": "https://conf.researchr.org/home/ease-2027",
     "dates_url": "https://conf.researchr.org/dates/ease-2027",
-    "last_updated": "2026-12-06T11:10:23.942372",
+    "last_updated": "2026-12-13T16:51:45.518937",
     "submission_url": null,
     "tracks": [
-      {
-        "track_type": "other",
-        "track_name": "Workshops",
-        "abstract": null,
-        "submission": "2026-12-02",
-        "notification": "2026-12-11",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      },
       {
         "track_type": "research",
         "track_name": "Research Papers",
@@ -7372,6 +8172,16 @@
         "abstract": null,
         "submission": "2027-03-01",
         "notification": "2027-04-05",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "Workshops",
+        "abstract": null,
+        "submission": "2026-12-02",
+        "notification": "2026-12-11",
         "camera_ready": null,
         "submission_url": null,
         "rounds": null
@@ -7427,7 +8237,7 @@
     "conf_end": "2027-07-02",
     "url": "https://conf.researchr.org/home/debt-2027",
     "dates_url": "https://conf.researchr.org/dates/debt-2027",
-    "last_updated": "2026-12-06T11:10:20.443404",
+    "last_updated": "2026-12-13T16:51:41.222771",
     "submission_url": null,
     "tracks": []
   },
@@ -7435,21 +8245,205 @@
     "key": "FSE 2027",
     "year": 2027,
     "full_name": "ACM Foundations of Software Engineering (ESEC/FSE)",
-    "location": "Shenzhen, China Track",
+    "location": "Shenzhen, China",
     "conf_start": "2027-07-12",
-    "conf_end": "2027-07-13",
-    "url": "https://conf.researchr.org/home/secdev-2027",
-    "dates_url": "https://conf.researchr.org/dates/secdev-2027",
-    "last_updated": "2026-12-06T11:10:26.146945",
+    "conf_end": "2027-07-16",
+    "url": "https://conf.researchr.org/home/fse-2027",
+    "dates_url": "https://conf.researchr.org/dates/fse-2027",
+    "last_updated": "2026-12-13T16:51:48.675091",
     "submission_url": null,
     "tracks": [
       {
         "track_type": "research",
-        "track_name": "research",
+        "track_name": "Research Papers",
+        "abstract": null,
+        "submission": "2026-10-02",
+        "notification": "2027-01-22",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "short",
+        "track_name": "Industry Papers",
+        "abstract": null,
+        "submission": "2027-01-23",
+        "notification": "2027-03-20",
+        "camera_ready": "2027-04-03",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "tools",
+        "track_name": "Tool Demonstrations",
+        "abstract": null,
+        "submission": "2027-01-26",
+        "notification": "2027-03-17",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "research",
+        "track_name": "SecDev Research Track",
         "abstract": null,
         "submission": "2027-01-29",
         "notification": null,
         "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "Software Engineering Education",
+        "abstract": null,
+        "submission": "2027-01-29",
+        "notification": "2027-03-26",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "Workshops",
+        "abstract": null,
+        "submission": "2026-10-15",
+        "notification": null,
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "short",
+        "track_name": "Ideas, Visions and Reflections",
+        "abstract": null,
+        "submission": "2027-02-12",
+        "notification": "2027-03-12",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "Journal-First Paper",
+        "abstract": null,
+        "submission": "2027-02-25",
+        "notification": "2027-03-25",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "research",
+        "track_name": "AIware Main Track",
+        "abstract": null,
+        "submission": "2027-02-26",
+        "notification": "2027-04-16",
+        "camera_ready": "2027-05-14",
+        "submission_url": null,
+        "rounds": null
+      }
+    ]
+  },
+  {
+    "key": "SSBSE 2027",
+    "year": 2027,
+    "full_name": "Intl. Symposium on Search-Based Software Engineering",
+    "location": "Shenzhen, China",
+    "conf_start": "2027-07-12",
+    "conf_end": "2027-07-16",
+    "url": "https://conf.researchr.org/home/fse-2027",
+    "dates_url": "https://conf.researchr.org/dates/fse-2027",
+    "last_updated": "2026-12-13T16:52:03.402763",
+    "submission_url": null,
+    "tracks": [
+      {
+        "track_type": "research",
+        "track_name": "Research Papers",
+        "abstract": null,
+        "submission": "2026-10-02",
+        "notification": "2027-01-22",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "short",
+        "track_name": "Industry Papers",
+        "abstract": null,
+        "submission": "2027-01-23",
+        "notification": "2027-03-20",
+        "camera_ready": "2027-04-03",
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "tools",
+        "track_name": "Tool Demonstrations",
+        "abstract": null,
+        "submission": "2027-01-26",
+        "notification": "2027-03-17",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "research",
+        "track_name": "SecDev Research Track",
+        "abstract": null,
+        "submission": "2027-01-29",
+        "notification": null,
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "Software Engineering Education",
+        "abstract": null,
+        "submission": "2027-01-29",
+        "notification": "2027-03-26",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "Workshops",
+        "abstract": null,
+        "submission": "2026-10-15",
+        "notification": null,
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "short",
+        "track_name": "Ideas, Visions and Reflections",
+        "abstract": null,
+        "submission": "2027-02-12",
+        "notification": "2027-03-12",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "Journal-First Paper",
+        "abstract": null,
+        "submission": "2027-02-25",
+        "notification": "2027-03-25",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "research",
+        "track_name": "AIware Main Track",
+        "abstract": null,
+        "submission": "2027-02-26",
+        "notification": "2027-04-16",
+        "camera_ready": "2027-05-14",
         "submission_url": null,
         "rounds": null
       }
@@ -7464,7 +8458,7 @@
     "conf_end": "2027-09-11",
     "url": "https://conf.researchr.org/home/icsme-2027",
     "dates_url": "https://conf.researchr.org/dates/icsme-2027",
-    "last_updated": "2026-12-06T11:10:30.371966",
+    "last_updated": "2026-12-13T16:51:53.697799",
     "submission_url": null,
     "tracks": [
       {
@@ -7483,6 +8477,16 @@
         "abstract": "2027-02-19",
         "submission": "2027-02-26",
         "notification": "2027-04-26",
+        "camera_ready": null,
+        "submission_url": null,
+        "rounds": null
+      },
+      {
+        "track_type": "other",
+        "track_name": "Registered Reports",
+        "abstract": null,
+        "submission": "2027-04-28",
+        "notification": "2027-06-15",
         "camera_ready": null,
         "submission_url": null,
         "rounds": null
@@ -7518,7 +8522,7 @@
     "conf_end": "2027-09-10",
     "url": "https://conf.researchr.org/home/issta-2027",
     "dates_url": "https://conf.researchr.org/dates/issta-2027",
-    "last_updated": "2026-12-06T11:10:33.167192",
+    "last_updated": "2026-12-13T16:51:56.605234",
     "submission_url": null,
     "tracks": [
       {
@@ -7534,28 +8538,17 @@
     ]
   },
   {
-    "key": "VARIABILITY 2027",
+    "key": "SPLASH 2027",
     "year": 2027,
-    "full_name": "Intl. Conf. on Software and Systems Variability (SPLC/VaMoS/ICSR)",
+    "full_name": "ACM SIGPLAN Conf. on Systems, Programming, Languages and Applications (incl. OOPSLA)",
     "location": null,
-    "conf_start": "2027-09-28",
-    "conf_end": "2027-10-02",
-    "url": "https://conf.researchr.org/home/variability-2027",
-    "dates_url": "https://conf.researchr.org/dates/variability-2027",
-    "last_updated": "2026-12-06T11:10:38.755332",
+    "conf_start": "2027-10-10",
+    "conf_end": "2027-10-15",
+    "url": "https://conf.researchr.org/home/sas-2027",
+    "dates_url": "https://conf.researchr.org/dates/sas-2027",
+    "last_updated": "2026-12-13T16:51:40.028863",
     "submission_url": null,
-    "tracks": [
-      {
-        "track_type": "other",
-        "track_name": "Call for Papers",
-        "abstract": null,
-        "submission": "2027-01-07",
-        "notification": "2027-03-01",
-        "camera_ready": null,
-        "submission_url": null,
-        "rounds": null
-      }
-    ]
+    "tracks": []
   },
   {
     "key": "ISSRE 2027",
@@ -7566,7 +8559,7 @@
     "conf_end": "2027-10-22",
     "url": "https://conf.researchr.org/home/issre-2027",
     "dates_url": "https://conf.researchr.org/dates/issre-2027",
-    "last_updated": "2026-12-06T11:10:32.654888",
+    "last_updated": "2026-12-13T16:51:56.002615",
     "submission_url": null,
     "tracks": [
       {
@@ -7600,7 +8593,7 @@
     "conf_end": "2027-10-28",
     "url": "https://conf.researchr.org/home/ase-2027",
     "dates_url": "https://conf.researchr.org/dates/ase-2027",
-    "last_updated": "2026-12-06T11:10:22.469139",
+    "last_updated": "2026-12-13T16:51:43.798979",
     "submission_url": null,
     "tracks": [
       {
@@ -7624,7 +8617,7 @@
     "conf_end": "2028-05-07",
     "url": "https://conf.researchr.org/home/icse-2028",
     "dates_url": "https://conf.researchr.org/dates/icse-2028",
-    "last_updated": "2026-12-06T11:10:13.484680",
+    "last_updated": "2026-12-13T16:51:31.709481",
     "submission_url": null,
     "tracks": []
   },
@@ -7637,7 +8630,7 @@
     "conf_end": null,
     "url": "https://conf.researchr.org/home/icsa-2027",
     "dates_url": "https://conf.researchr.org/dates/icsa-2027",
-    "last_updated": "2026-12-06T11:10:28.940873",
+    "last_updated": "2026-12-13T16:51:51.855209",
     "submission_url": "https://easychair.org/my/conference?conf=icsa2027",
     "tracks": [
       {
@@ -7751,18 +8744,5 @@
         "rounds": null
       }
     ]
-  },
-  {
-    "key": "SSBSE 2027",
-    "year": 2027,
-    "full_name": "Intl. Symposium on Search-Based Software Engineering",
-    "location": "Shenzhen, China Tracks  SSBSE No calls yet Organization  SSBSE",
-    "conf_start": null,
-    "conf_end": null,
-    "url": "https://conf.researchr.org/home/ssbse-2027",
-    "dates_url": "https://conf.researchr.org/dates/ssbse-2027",
-    "last_updated": "2026-12-06T11:10:21.104897",
-    "submission_url": null,
-    "tracks": []
   }
 ]
