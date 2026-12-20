@@ -6,28 +6,4 @@ METHOD:PUBLISH
 X-WR-CALNAME:SSBSE deadlines — Research
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:PT12H
-BEGIN:VEVENT
-UID:ssbse-2027-secdev-research-track-r1-submission@se-conferences
-DTSTAMP:20261213T165204Z
-LAST-MODIFIED:20261213T165204Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270129
-DTEND;VALUE=DATE:20270130
-SUMMARY:SSBSE 2027 — SecDev Research Track: submission deadline
-DESCRIPTION:Track: SecDev Research Track\nDeadline: 23:59 AoE (UTC-12)\nLoc
- ation: Shenzhen\, China\nInfo: https://conf.researchr.org/home/fse-2027
-URL:https://conf.researchr.org/home/fse-2027
-END:VEVENT
-BEGIN:VEVENT
-UID:ssbse-2027-aiware-main-track-r1-submission@se-conferences
-DTSTAMP:20261213T165204Z
-LAST-MODIFIED:20261213T165204Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270226
-DTEND;VALUE=DATE:20270227
-SUMMARY:SSBSE 2027 — AIware Main Track: submission deadline
-DESCRIPTION:Track: AIware Main Track\nDeadline: 23:59 AoE (UTC-12)\nLocatio
- n: Shenzhen\, China\nInfo: https://conf.researchr.org/home/fse-2027
-URL:https://conf.researchr.org/home/fse-2027
-END:VEVENT
 END:VCALENDAR

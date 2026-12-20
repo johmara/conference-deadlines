@@ -7,40 +7,27 @@ X-WR-CALNAME:MODELS deadlines
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:models-2027-variability-call-for-papers-r1-submission@se-conferences
-DTSTAMP:20261122T103039Z
-LAST-MODIFIED:20261122T103039Z
+UID:models-2027-call-for-papers-r1-submission@se-conferences
+DTSTAMP:20261220T085258Z
+LAST-MODIFIED:20261220T085258Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:MODELS 2027 — VARIABILITY Call for Papers: submission deadline
-DESCRIPTION:Track: VARIABILITY Call for Papers\nDeadline: 23:59 AoE (UTC-12
- )\nLocation: Budapest\, Hungary\nInfo: https://conf.researchr.org/home/mod
- els-2027
-URL:https://conf.researchr.org/home/models-2027
+SUMMARY:MODELS 2027 — Call for Papers: submission deadline
+DESCRIPTION:Track: Call for Papers\nDeadline: 23:59 AoE (UTC-12)\nInfo: htt
+ ps://conf.researchr.org/home/variability-2027
+URL:https://conf.researchr.org/home/variability-2027
 END:VEVENT
 BEGIN:VEVENT
-UID:models-2027-research-papers-r1-abstract@se-conferences
-DTSTAMP:20261122T103039Z
-LAST-MODIFIED:20261122T103039Z
+UID:models-2027-call-for-workshop-proposals-r1-submission@se-conferences
+DTSTAMP:20261220T085258Z
+LAST-MODIFIED:20261220T085258Z
 SEQUENCE:0
-DTSTART;VALUE=DATE:20270312
-DTEND;VALUE=DATE:20270313
-SUMMARY:MODELS 2027 — Research Papers: abstract deadline
-DESCRIPTION:Track: Research Papers\nDeadline: 23:59 AoE (UTC-12)\nLocation:
-  Budapest\, Hungary\nInfo: https://conf.researchr.org/home/models-2027
-URL:https://conf.researchr.org/home/models-2027
-END:VEVENT
-BEGIN:VEVENT
-UID:models-2027-research-papers-r1-submission@se-conferences
-DTSTAMP:20261122T103039Z
-LAST-MODIFIED:20261122T103039Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270319
-DTEND;VALUE=DATE:20270320
-SUMMARY:MODELS 2027 — Research Papers: submission deadline
-DESCRIPTION:Track: Research Papers\nDeadline: 23:59 AoE (UTC-12)\nLocation:
-  Budapest\, Hungary\nInfo: https://conf.researchr.org/home/models-2027
-URL:https://conf.researchr.org/home/models-2027
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:MODELS 2027 — Call for Workshop Proposals: submission deadline
+DESCRIPTION:Track: Call for Workshop Proposals\nDeadline: 23:59 AoE (UTC-12
+ )\nInfo: https://conf.researchr.org/home/variability-2027
+URL:https://conf.researchr.org/home/variability-2027
 END:VEVENT
 END:VCALENDAR

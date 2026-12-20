@@ -7,36 +7,6 @@ X-WR-CALNAME:MSR deadlines — Research
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:msr-2027-src-acm-student-research-competition-r1-submission@se-conferen
- ces
-DTSTAMP:20261018T073312Z
-LAST-MODIFIED:20261018T073312Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261114
-SUMMARY:MSR 2027 — SRC - ACM Student Research Competition: submission dea
- dline
-DESCRIPTION:Track: SRC - ACM Student Research Competition\nDeadline: 23:59 
- AoE (UTC-12)\nLocation: May in Dublin\, Ireland at the Convention Centre\n
- Info: https://conf.researchr.org/home/icse-2027
-URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
-UID:msr-2027-icpc-early-research-achievements-era-r1-abstract@se-conference
- s
-DTSTAMP:20261018T073312Z
-LAST-MODIFIED:20261018T073312Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-SUMMARY:MSR 2027 — ICPC Early Research Achievements (ERA): abstract deadl
- ine
-DESCRIPTION:Track: ICPC Early Research Achievements (ERA)\nDeadline: 23:59 
- AoE (UTC-12)\nLocation: May in Dublin\, Ireland at the Convention Centre\n
- Info: https://conf.researchr.org/home/icse-2027
-URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
 UID:msr-2027-icpc-early-research-achievements-era-r1-submission@se-conferen
  ces
 DTSTAMP:20261018T073312Z

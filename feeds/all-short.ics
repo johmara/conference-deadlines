@@ -7,26 +7,13 @@ X-WR-CALNAME:SE Conference Deadlines — Short/NIER
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:cain-2027-msr-industry-track-r1-submission@se-conferences
-DTSTAMP:20261206T111038Z
-LAST-MODIFIED:20261206T111038Z
+UID:forge-2027-msr-industry-track-r1-submission@se-conferences
+DTSTAMP:20261220T085258Z
+LAST-MODIFIED:20261220T085258Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:CAIN 2027 — MSR Industry Track: submission deadline
-DESCRIPTION:Track: MSR Industry Track\nDeadline: 23:59 AoE (UTC-12)\nLocati
- on: May in Dublin\, Ireland at the Convention Centre\nInfo: https://conf.r
- esearchr.org/home/icse-2027
-URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
-UID:icpc-2027-msr-industry-track-r1-submission@se-conferences
-DTSTAMP:20261213T165204Z
-LAST-MODIFIED:20261213T165204Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:ICPC 2027 — MSR Industry Track: submission deadline
+SUMMARY:FORGE 2027 — MSR Industry Track: submission deadline
 DESCRIPTION:Track: MSR Industry Track\nDeadline: 23:59 AoE (UTC-12)\nLocati
  on: May in Dublin\, Ireland at the Convention Centre\nInfo: https://conf.r
  esearchr.org/home/icse-2027
@@ -95,26 +82,13 @@ DESCRIPTION:Track: Industry\nDeadline: 23:59 AoE (UTC-12)\nLocation: San Se
 URL:https://conf.researchr.org/home/icst-2027
 END:VEVENT
 BEGIN:VEVENT
-UID:cain-2027-techdebt-industry-track-r1-submission@se-conferences
-DTSTAMP:20261206T111038Z
-LAST-MODIFIED:20261206T111038Z
+UID:forge-2027-techdebt-industry-track-r1-submission@se-conferences
+DTSTAMP:20261220T085258Z
+LAST-MODIFIED:20261220T085258Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-SUMMARY:CAIN 2027 — TechDebt Industry Track: submission deadline
-DESCRIPTION:Track: TechDebt Industry Track\nDeadline: 23:59 AoE (UTC-12)\nL
- ocation: May in Dublin\, Ireland at the Convention Centre\nInfo: https://c
- onf.researchr.org/home/icse-2027
-URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
-UID:icpc-2027-techdebt-industry-track-r1-submission@se-conferences
-DTSTAMP:20261213T165204Z
-LAST-MODIFIED:20261213T165204Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270122
-DTEND;VALUE=DATE:20270123
-SUMMARY:ICPC 2027 — TechDebt Industry Track: submission deadline
+SUMMARY:FORGE 2027 — TechDebt Industry Track: submission deadline
 DESCRIPTION:Track: TechDebt Industry Track\nDeadline: 23:59 AoE (UTC-12)\nL
  ocation: May in Dublin\, Ireland at the Convention Centre\nInfo: https://c
  onf.researchr.org/home/icse-2027
@@ -144,56 +118,6 @@ DESCRIPTION:Track: TechDebt Industry Track\nDeadline: 23:59 AoE (UTC-12)\nL
  ocation: May in Dublin\, Ireland at the Convention Centre\nInfo: https://c
  onf.researchr.org/home/icse-2027
 URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
-UID:fse-2027-industry-papers-r1-submission@se-conferences
-DTSTAMP:20261213T165204Z
-LAST-MODIFIED:20261213T165204Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-SUMMARY:FSE 2027 — Industry Papers: submission deadline
-DESCRIPTION:Track: Industry Papers\nDeadline: 23:59 AoE (UTC-12)\nLocation:
-  Shenzhen\, China\nInfo: https://conf.researchr.org/home/fse-2027
-URL:https://conf.researchr.org/home/fse-2027
-END:VEVENT
-BEGIN:VEVENT
-UID:ssbse-2027-industry-papers-r1-submission@se-conferences
-DTSTAMP:20261213T165204Z
-LAST-MODIFIED:20261213T165204Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-SUMMARY:SSBSE 2027 — Industry Papers: submission deadline
-DESCRIPTION:Track: Industry Papers\nDeadline: 23:59 AoE (UTC-12)\nLocation:
-  Shenzhen\, China\nInfo: https://conf.researchr.org/home/fse-2027
-URL:https://conf.researchr.org/home/fse-2027
-END:VEVENT
-BEGIN:VEVENT
-UID:fse-2027-ideas-visions-and-reflections-r1-submission@se-conferences
-DTSTAMP:20261213T165204Z
-LAST-MODIFIED:20261213T165204Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270212
-DTEND;VALUE=DATE:20270213
-SUMMARY:FSE 2027 — Ideas\, Visions and Reflections: submission deadline
-DESCRIPTION:Track: Ideas\, Visions and Reflections\nDeadline: 23:59 AoE (UT
- C-12)\nLocation: Shenzhen\, China\nInfo: https://conf.researchr.org/home/f
- se-2027
-URL:https://conf.researchr.org/home/fse-2027
-END:VEVENT
-BEGIN:VEVENT
-UID:ssbse-2027-ideas-visions-and-reflections-r1-submission@se-conferences
-DTSTAMP:20261213T165204Z
-LAST-MODIFIED:20261213T165204Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270212
-DTEND;VALUE=DATE:20270213
-SUMMARY:SSBSE 2027 — Ideas\, Visions and Reflections: submission deadline
-DESCRIPTION:Track: Ideas\, Visions and Reflections\nDeadline: 23:59 AoE (UT
- C-12)\nLocation: Shenzhen\, China\nInfo: https://conf.researchr.org/home/f
- se-2027
-URL:https://conf.researchr.org/home/fse-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:ease-2027-industry-papers-r1-abstract@se-conferences

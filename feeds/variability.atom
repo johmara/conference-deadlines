@@ -4,7 +4,7 @@
   <id>https://johan.martinson.phd/conference-deadlines/feeds/variability.atom</id>
   <link rel="self" href="https://johan.martinson.phd/conference-deadlines/feeds/variability.atom"/>
   <link rel="alternate" href="https://johan.martinson.phd/conference-deadlines/"/>
-  <updated>2026-12-13T16:52:04Z</updated>
+  <updated>2026-12-20T08:52:58Z</updated>
   <entry>
     <title>New: 2027-01-07 — VARIABILITY 2027 — VARIABILITY Call for Papers: submission deadline</title>
     <id>https://johan.martinson.phd/conference-deadlines/deadline/variability-2027-variability-call-for-papers-r1-submission@se-conferences/2027-01-07</id>
@@ -12,6 +12,17 @@
     <updated>2026-12-13T16:52:04Z</updated>
     <summary type="text">Deadline: 2027-01-07 (23:59 AoE)
 Track: VARIABILITY Call for Papers
+Deadline: 23:59 AoE (UTC-12)
+Location: Budapest, Hungary
+Info: https://conf.researchr.org/home/models-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-03-01 — VARIABILITY 2027 — VARIABILITY Call for Workshop Proposals: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/variability-2027-variability-call-for-workshop-proposals-r1-submission@se-conferences/2027-03-01</id>
+    <link href="https://conf.researchr.org/home/models-2027"/>
+    <updated>2026-12-20T08:52:58Z</updated>
+    <summary type="text">Deadline: 2027-03-01 (23:59 AoE)
+Track: VARIABILITY Call for Workshop Proposals
 Deadline: 23:59 AoE (UTC-12)
 Location: Budapest, Hungary
 Info: https://conf.researchr.org/home/models-2027</summary>

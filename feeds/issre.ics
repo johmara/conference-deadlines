@@ -31,6 +31,18 @@ DESCRIPTION:Track: Research Track\nDeadline: 23:59 AoE (UTC-12)\nInfo: http
 URL:https://conf.researchr.org/home/issre-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:issre-2027-rene-track-r1-submission@se-conferences
+DTSTAMP:20261220T085258Z
+LAST-MODIFIED:20261220T085258Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:ISSRE 2027 — RENE Track: submission deadline
+DESCRIPTION:Track: RENE Track\nDeadline: 23:59 AoE (UTC-12)\nInfo: https://
+ conf.researchr.org/home/issre-2027
+URL:https://conf.researchr.org/home/issre-2027
+END:VEVENT
+BEGIN:VEVENT
 UID:issre-2027-journal-first-track-r1-submission@se-conferences
 DTSTAMP:20261206T111038Z
 LAST-MODIFIED:20261206T111038Z
