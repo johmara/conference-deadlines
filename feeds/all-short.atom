@@ -4,40 +4,7 @@
   <id>https://johan.martinson.phd/conference-deadlines/feeds/all-short.atom</id>
   <link rel="self" href="https://johan.martinson.phd/conference-deadlines/feeds/all-short.atom"/>
   <link rel="alternate" href="https://johan.martinson.phd/conference-deadlines/"/>
-  <updated>2026-12-20T08:52:58Z</updated>
-  <entry>
-    <title>New: 2026-12-18 — FORGE 2027 — MSR Industry Track: submission deadline</title>
-    <id>https://johan.martinson.phd/conference-deadlines/deadline/forge-2027-msr-industry-track-r1-submission@se-conferences/2026-12-18</id>
-    <link href="https://conf.researchr.org/home/icse-2027"/>
-    <updated>2026-12-20T08:52:58Z</updated>
-    <summary type="text">Deadline: 2026-12-18 (23:59 AoE)
-Track: MSR Industry Track
-Deadline: 23:59 AoE (UTC-12)
-Location: May in Dublin, Ireland at the Convention Centre
-Info: https://conf.researchr.org/home/icse-2027</summary>
-  </entry>
-  <entry>
-    <title>2026-12-18 — ICSE 2027 — MSR Industry Track: submission deadline</title>
-    <id>https://johan.martinson.phd/conference-deadlines/deadline/icse-2027-msr-industry-track-r1-submission@se-conferences/2026-12-18</id>
-    <link href="https://conf.researchr.org/home/icse-2027"/>
-    <updated>2026-10-18T07:33:07Z</updated>
-    <summary type="text">Deadline: 2026-12-18 (23:59 AoE)
-Track: MSR Industry Track
-Deadline: 23:59 AoE (UTC-12)
-Location: Dublin, Ireland
-Info: https://conf.researchr.org/home/icse-2027</summary>
-  </entry>
-  <entry>
-    <title>2026-12-18 — MSR 2027 — MSR Industry Track: submission deadline</title>
-    <id>https://johan.martinson.phd/conference-deadlines/deadline/msr-2027-msr-industry-track-r1-submission@se-conferences/2026-12-18</id>
-    <link href="https://conf.researchr.org/home/icse-2027"/>
-    <updated>2026-10-18T07:33:12Z</updated>
-    <summary type="text">Deadline: 2026-12-18 (23:59 AoE)
-Track: MSR Industry Track
-Deadline: 23:59 AoE (UTC-12)
-Location: May in Dublin, Ireland at the Convention Centre
-Info: https://conf.researchr.org/home/icse-2027</summary>
-  </entry>
+  <updated>2026-12-27T09:39:36Z</updated>
   <entry>
     <title>2026-12-20 — ICSA 2027 — Posters: submission deadline</title>
     <id>https://johan.martinson.phd/conference-deadlines/deadline/icsa-2027-posters-r1-submission@se-conferences/2026-12-20</id>
@@ -50,7 +17,7 @@ Location: Sydney, Australia
 Info: https://conf.researchr.org/home/icsa-2027</summary>
   </entry>
   <entry>
-    <title>New: 2027-01-13 — ICST 2027 — New Ideas and Emerging Results: submission deadline</title>
+    <title>2027-01-13 — ICST 2027 — New Ideas and Emerging Results: submission deadline</title>
     <id>https://johan.martinson.phd/conference-deadlines/deadline/icst-2027-new-ideas-and-emerging-results-r1-submission@se-conferences/2027-01-13</id>
     <link href="https://conf.researchr.org/home/icst-2027"/>
     <updated>2026-12-06T11:10:38Z</updated>
@@ -61,7 +28,7 @@ Location: San Sebastian, Basque Country
 Info: https://conf.researchr.org/home/icst-2027</summary>
   </entry>
   <entry>
-    <title>New: 2027-01-21 — ICST 2027 — Industry: submission deadline</title>
+    <title>2027-01-21 — ICST 2027 — Industry: submission deadline</title>
     <id>https://johan.martinson.phd/conference-deadlines/deadline/icst-2027-industry-r1-submission@se-conferences/2027-01-21</id>
     <link href="https://conf.researchr.org/home/icst-2027"/>
     <updated>2026-12-06T11:10:38Z</updated>
@@ -70,6 +37,17 @@ Track: Industry
 Deadline: 23:59 AoE (UTC-12)
 Location: San Sebastian, Basque Country
 Info: https://conf.researchr.org/home/icst-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-01-22 — CAIN 2027 — TechDebt Industry Track: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/cain-2027-techdebt-industry-track-r1-submission@se-conferences/2027-01-22</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-27T09:39:36Z</updated>
+    <summary type="text">Deadline: 2027-01-22 (23:59 AoE)
+Track: TechDebt Industry Track
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
   </entry>
   <entry>
     <title>New: 2027-01-22 — FORGE 2027 — TechDebt Industry Track: submission deadline</title>
@@ -103,6 +81,50 @@ Track: TechDebt Industry Track
 Deadline: 23:59 AoE (UTC-12)
 Location: May in Dublin, Ireland at the Convention Centre
 Info: https://conf.researchr.org/home/icse-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-01-23 — FSE 2027 — Industry Papers: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/fse-2027-industry-papers-r1-submission@se-conferences/2027-01-23</id>
+    <link href="https://conf.researchr.org/home/fse-2027"/>
+    <updated>2026-12-27T09:39:36Z</updated>
+    <summary type="text">Deadline: 2027-01-23 (23:59 AoE)
+Track: Industry Papers
+Deadline: 23:59 AoE (UTC-12)
+Location: Shenzhen, China
+Info: https://conf.researchr.org/home/fse-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-01-23 — SSBSE 2027 — Industry Papers: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/ssbse-2027-industry-papers-r1-submission@se-conferences/2027-01-23</id>
+    <link href="https://conf.researchr.org/home/fse-2027"/>
+    <updated>2026-12-27T09:39:36Z</updated>
+    <summary type="text">Deadline: 2027-01-23 (23:59 AoE)
+Track: Industry Papers
+Deadline: 23:59 AoE (UTC-12)
+Location: Shenzhen, China
+Info: https://conf.researchr.org/home/fse-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-02-12 — FSE 2027 — Ideas, Visions and Reflections: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/fse-2027-ideas-visions-and-reflections-r1-submission@se-conferences/2027-02-12</id>
+    <link href="https://conf.researchr.org/home/fse-2027"/>
+    <updated>2026-12-27T09:39:36Z</updated>
+    <summary type="text">Deadline: 2027-02-12 (23:59 AoE)
+Track: Ideas, Visions and Reflections
+Deadline: 23:59 AoE (UTC-12)
+Location: Shenzhen, China
+Info: https://conf.researchr.org/home/fse-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-02-12 — SSBSE 2027 — Ideas, Visions and Reflections: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/ssbse-2027-ideas-visions-and-reflections-r1-submission@se-conferences/2027-02-12</id>
+    <link href="https://conf.researchr.org/home/fse-2027"/>
+    <updated>2026-12-27T09:39:36Z</updated>
+    <summary type="text">Deadline: 2027-02-12 (23:59 AoE)
+Track: Ideas, Visions and Reflections
+Deadline: 23:59 AoE (UTC-12)
+Location: Shenzhen, China
+Info: https://conf.researchr.org/home/fse-2027</summary>
   </entry>
   <entry>
     <title>2027-02-22 — EASE 2027 — Industry Papers: abstract deadline</title>
@@ -149,7 +171,7 @@ Location: Hanoi, Vietnam
 Info: https://conf.researchr.org/home/ease-2027</summary>
   </entry>
   <entry>
-    <title>New: 2027-03-06 — ICST 2027 — Posters: submission deadline</title>
+    <title>2027-03-06 — ICST 2027 — Posters: submission deadline</title>
     <id>https://johan.martinson.phd/conference-deadlines/deadline/icst-2027-posters-r1-submission@se-conferences/2027-03-06</id>
     <link href="https://conf.researchr.org/home/icst-2027"/>
     <updated>2026-12-06T11:10:38Z</updated>
@@ -171,12 +193,11 @@ Location: Hanoi, Vietnam
 Info: https://conf.researchr.org/home/ease-2027</summary>
   </entry>
   <entry>
-    <title>Moved: 2027-05-31 — ICSME 2027 — Posters: submission deadline</title>
+    <title>2027-05-31 — ICSME 2027 — Posters: submission deadline</title>
     <id>https://johan.martinson.phd/conference-deadlines/deadline/icsme-2027-posters-r1-submission@se-conferences/2027-05-31</id>
     <link href="https://conf.researchr.org/home/icsme-2027"/>
     <updated>2026-12-06T11:10:38Z</updated>
-    <summary type="text">Moved from 2027-06-04 to 2027-05-31.
-Deadline: 2027-05-31 (23:59 AoE)
+    <summary type="text">Deadline: 2027-05-31 (23:59 AoE)
 Track: Posters
 Deadline: 23:59 AoE (UTC-12)
 Location: Dynamic City of Toronto, Canada

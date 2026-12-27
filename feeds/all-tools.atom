@@ -4,7 +4,7 @@
   <id>https://johan.martinson.phd/conference-deadlines/feeds/all-tools.atom</id>
   <link rel="self" href="https://johan.martinson.phd/conference-deadlines/feeds/all-tools.atom"/>
   <link rel="alternate" href="https://johan.martinson.phd/conference-deadlines/"/>
-  <updated>2026-12-20T08:52:58Z</updated>
+  <updated>2026-12-27T09:39:36Z</updated>
   <entry>
     <title>2026-12-20 — ICSA 2027 — Artifacts Evaluation: submission deadline</title>
     <id>https://johan.martinson.phd/conference-deadlines/deadline/icsa-2027-artifacts-evaluation-r1-submission@se-conferences/2026-12-20</id>
@@ -26,6 +26,17 @@ Track: Software Architecture Showcase
 Deadline: 23:59 AoE (UTC-12)
 Location: Sydney, Australia
 Info: https://conf.researchr.org/home/icsa-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-01-22 — CAIN 2027 — Artifact Evaluation: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/cain-2027-artifact-evaluation-r1-submission@se-conferences/2027-01-22</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-27T09:39:36Z</updated>
+    <summary type="text">Deadline: 2027-01-22 (23:59 AoE)
+Track: Artifact Evaluation
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
   </entry>
   <entry>
     <title>New: 2027-01-22 — FORGE 2027 — Artifact Evaluation: submission deadline</title>
@@ -56,6 +67,39 @@ Info: https://conf.researchr.org/home/icse-2027</summary>
     <updated>2026-10-18T07:33:12Z</updated>
     <summary type="text">Deadline: 2027-01-22 (23:59 AoE)
 Track: Artifact Evaluation
+Deadline: 23:59 AoE (UTC-12)
+Location: May in Dublin, Ireland at the Convention Centre
+Info: https://conf.researchr.org/home/icse-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-01-26 — FSE 2027 — Tool Demonstrations: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/fse-2027-tool-demonstrations-r1-submission@se-conferences/2027-01-26</id>
+    <link href="https://conf.researchr.org/home/fse-2027"/>
+    <updated>2026-12-27T09:39:36Z</updated>
+    <summary type="text">Deadline: 2027-01-26 (23:59 AoE)
+Track: Tool Demonstrations
+Deadline: 23:59 AoE (UTC-12)
+Location: Shenzhen, China
+Info: https://conf.researchr.org/home/fse-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-01-26 — SSBSE 2027 — Tool Demonstrations: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/ssbse-2027-tool-demonstrations-r1-submission@se-conferences/2027-01-26</id>
+    <link href="https://conf.researchr.org/home/fse-2027"/>
+    <updated>2026-12-27T09:39:36Z</updated>
+    <summary type="text">Deadline: 2027-01-26 (23:59 AoE)
+Track: Tool Demonstrations
+Deadline: 23:59 AoE (UTC-12)
+Location: Shenzhen, China
+Info: https://conf.researchr.org/home/fse-2027</summary>
+  </entry>
+  <entry>
+    <title>New: 2027-01-31 — CAIN 2027 — TechDebt Tool Track: submission deadline</title>
+    <id>https://johan.martinson.phd/conference-deadlines/deadline/cain-2027-techdebt-tool-track-r1-submission@se-conferences/2027-01-31</id>
+    <link href="https://conf.researchr.org/home/icse-2027"/>
+    <updated>2026-12-27T09:39:36Z</updated>
+    <summary type="text">Deadline: 2027-01-31 (23:59 AoE)
+Track: TechDebt Tool Track
 Deadline: 23:59 AoE (UTC-12)
 Location: May in Dublin, Ireland at the Convention Centre
 Info: https://conf.researchr.org/home/icse-2027</summary>
@@ -94,7 +138,7 @@ Location: May in Dublin, Ireland at the Convention Centre
 Info: https://conf.researchr.org/home/icse-2027</summary>
   </entry>
   <entry>
-    <title>New: 2027-02-12 — ICST 2027 — Testing Tools and Data Showcase: submission deadline</title>
+    <title>2027-02-12 — ICST 2027 — Testing Tools and Data Showcase: submission deadline</title>
     <id>https://johan.martinson.phd/conference-deadlines/deadline/icst-2027-testing-tools-and-data-showcase-r1-submission@se-conferences/2027-02-12</id>
     <link href="https://conf.researchr.org/home/icst-2027"/>
     <updated>2026-12-06T11:10:38Z</updated>

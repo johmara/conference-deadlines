@@ -6,18 +6,4 @@ METHOD:PUBLISH
 X-WR-CALNAME:ICPC deadlines — Research
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:PT12H
-BEGIN:VEVENT
-UID:icpc-2027-early-research-achievements-era-r1-submission@se-conferences
-DTSTAMP:20261220T085258Z
-LAST-MODIFIED:20261220T085258Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-SUMMARY:ICPC 2027 — Early Research Achievements (ERA): submission deadlin
- e
-DESCRIPTION:Track: Early Research Achievements (ERA)\nDeadline: 23:59 AoE (
- UTC-12)\nLocation: Dublin\, Ireland\nInfo: https://conf.researchr.org/home
- /icpc-2027
-URL:https://conf.researchr.org/home/icpc-2027
-END:VEVENT
 END:VCALENDAR
